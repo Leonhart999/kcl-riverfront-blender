@@ -1,0 +1,19 @@
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Local agent / bridge state
+.agent-bridge/
+
+# Large binary Blender archives & raw spatial datasets (hero .blend and video live in GitHub Releases)
+versions/
+dot_kcl_20261215/
+*.blend
+*.blend1
+*.blend2
+
+# Raw walk-preview PNG frame sequences & verbose Blender render logs
+renders/*_walk_preview/
+renders/**/*.log

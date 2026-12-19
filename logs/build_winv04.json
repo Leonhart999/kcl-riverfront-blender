@@ -1,0 +1,23 @@
+{
+  "blend": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_winv04.blend",
+  "objects": 136,
+  "mesh_polygons": 1053421,
+  "cameras": [
+    "CAM_01_Quadrangle",
+    "CAM_02_Arch",
+    "CAM_03_Terrace",
+    "CAM_04_Embankment",
+    "CAM_05_River",
+    "CAM_06_Walk",
+    "CAM_07_ToWaterloo",
+    "CAM_08_BridgeReturn",
+    "CAM_09_Surrey",
+    "CAM_10_StrandLane"
+  ],
+  "device": "GPU",
+  "features": {
+    "detailed_architecture": true,
+    "lookdev": true,
+    "walkthrough": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "filepath": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_winv02.blend",
+  "cameras": [
+    "CAM_01_Quadrangle",
+    "CAM_02_Arch",
+    "CAM_03_Terrace",
+    "CAM_04_Embankment",
+    "CAM_05_River",
+    "CAM_06_Walk",
+    "CAM_07_ToWaterloo",
+    "CAM_08_BridgeReturn"
+  ],
+  "objects": 104,
+  "fps": 24,
+  "master_camera": "CAM_01_Quadrangle",
+  "route": {
+    "camera": "CAM_06_Walk",
+    "frame_start": 1,
+    "frame_end": 3067,
+    "samples": 1023,
+    "snapshot": 1,
+    "geometry_nearby": 26,
+    "distance_m": 171.182,
+    "duration_s": 127.75,
+    "max_speed_mps": 1.351,
+    "peak_yaw_deg_s": 19.66,
+    "eye_clearance_m": [
+      1.635,
+      1.638
+    ],
+    "supports": {
+      "Terrain construction / paving": 586,
+      "King\u2019s Quadrangle \u2022 contemporary aggregate deck": 437
+    },
+    "flags": {},
+    "examples": [],
+    "manual_geometry": [],
+    "images": {
+      "missing": [],
+      "external": [],
+      "manual_check": []
+    },
+    "sample_checks_pass": true
+  },
+  "images": {
+    "missing": [],
+    "external": [],
+    "manual_check": []
+  },
+  "secondary_route": {
+    "camera": "CAM_07_ToWaterloo",
+    "frame_start": 1,
+    "frame_end": 3067,
+    "samples": 1023,
+    "snapshot": 1,
+    "geometry_nearby": 26,
+    "distance_m": 184.587,
+    "duration_s": 127.75,
+    "max_speed_mps": 1.456,
+    "peak_yaw_deg_s": 24.05,
+    "eye_clearance_m": [
+      1.589,
+      1.677
+    ],
+    "supports": {
+      "Context proxy / concrete": 588,
+      "Terrain construction / paving": 389,
+      "Context proxy / paving": 46
+    },
+    "flags": {},
+    "examples": [],
+    "manual_geometry": [],
+    "images": {
+      "missing": [],
+      "external": [],
+      "manual_check": []
+    },
+    "sample_checks_pass": true
+  }
+}

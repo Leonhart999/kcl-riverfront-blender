@@ -1,0 +1,5 @@
+R255B_REOPEN_OK {"active_scene": "R255b | Golden Hour After Rain - Dramatic", "active_camera": "CAM_R253_River_85mm_GodRays", "scene_count": 89, "architecture": [2244, "2f4b69eb17d6f833334b297cc5def44ce8453466f58c63f49c5c1a191fdd78af"], "samples": 64, "denoising": true, "engine": "CYCLES", "device": "GPU", "dimensions": [1600, 900], "blend_bytes": 207879108, "stills": {"01_River_85mm_GoldenDramatic.png": {"bytes": 1852789, "sha256": "2b1581e9d0fd70a2fad4bf7ea55dcf9cce53b38a65ff5b39b2b0b216129ebb0f"}, "02_Embankment_50mm_GoldenDramatic.png": {"bytes": 2230672, "sha256": "8a6346094e11e7b926dcbf5fa2d5ef3e4d3f52aff13d20d8a3e9e40551f87820"}}}
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 03:35:23)
+Read blend: "D:\modeling\KCL_Riverfront_20261214\versions\KCL_Riverfront_dotR255b_GoldenHourDramatic.blend"
+
+Blender quit

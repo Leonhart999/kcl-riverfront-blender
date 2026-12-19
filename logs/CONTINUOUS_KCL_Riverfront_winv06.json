@@ -1,0 +1,58 @@
+{
+  "file": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_winv06.blend",
+  "stills": [
+    "CAM_09_Surrey",
+    "CAM_10_StrandLane",
+    "CAM_11_TerraceBridgeJunction",
+    "CAM_01_Quadrangle",
+    "CAM_02_Arch",
+    "CAM_03_Terrace",
+    "CAM_04_Embankment",
+    "CAM_05_River",
+    "CAM_08_BridgeReturn"
+  ],
+  "bridge_splice": {
+    "source_matrix_delta": [
+      0.0,
+      0.0
+    ],
+    "joined_matrix_delta": [
+      0.0,
+      0.0
+    ],
+    "splice_frame": 3067
+  },
+  "full_frames": 6133,
+  "walk_seconds": 255.5,
+  "audit": {
+    "camera": "CAM_12_Continuous",
+    "frame_start": 1,
+    "frame_end": 6133,
+    "samples": 6133,
+    "snapshot": 3067,
+    "geometry_nearby": 47,
+    "distance_m": 355.769,
+    "duration_s": 255.5,
+    "max_speed_mps": 1.456,
+    "peak_yaw_deg_s": 24.05,
+    "eye_clearance_m": [
+      1.61,
+      1.677
+    ],
+    "supports": {
+      "Terrain construction / paving": 2922,
+      "Context proxy / paving": 1900,
+      "King’s Quadrangle • contemporary aggregate deck": 1310,
+      "Context proxy / granite": 1
+    },
+    "flags": {},
+    "examples": [],
+    "manual_geometry": [],
+    "images": {
+      "missing": [],
+      "external": [],
+      "manual_check": []
+    },
+    "sample_checks_pass": true
+  }
+}
