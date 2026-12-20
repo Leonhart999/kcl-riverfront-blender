@@ -1,0 +1,188 @@
+{
+  "rank": 1,
+  "osm_id": "148523757",
+  "label": "10 London | 148523757 Route",
+  "zip_key": "mesh/846.json",
+  "dist_from_kcl_m": 151.3,
+  "center_xy": [
+    -106.31,
+    129.15
+  ],
+  "lat_lon": [
+    51.511441,
+    -0.118268
+  ],
+  "osm_tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "level": "0",
+    "name": "Route"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Strand"
+  ],
+  "orig_faces": 40,
+  "z_current_min": 11.25,
+  "z_current_max": 30.84,
+  "z_ground_min": 11.61,
+  "z_ground_max": 12.01,
+  "z_ground_avg": 11.78,
+  "lidar_p50": 30.16,
+  "lidar_p75": 31.78,
+  "lidar_p95": 34.93,
+  "polygons": [
+    {
+      "area": 83.47,
+      "exterior": [
+        [
+          -109.192,
+          137.26
+        ],
+        [
+          -108.268,
+          120.57
+        ],
+        [
+          -104.162,
+          120.66
+        ],
+        [
+          -103.428,
+          120.775
+        ],
+        [
+          -104.133,
+          137.637
+        ],
+        [
+          -109.192,
+          137.26
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -109.192,
+            137.26
+          ],
+          "p1": [
+            -108.268,
+            120.57
+          ],
+          "length": 16.716,
+          "dir": [
+            0.05528,
+            -0.99847
+          ],
+          "normal": [
+            -0.99847,
+            -0.05528
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 13.62,
+          "z_ground_0": 12.01,
+          "z_ground_1": 11.606
+        },
+        {
+          "p0": [
+            -108.268,
+            120.57
+          ],
+          "p1": [
+            -104.162,
+            120.66
+          ],
+          "length": 4.107,
+          "dir": [
+            0.99976,
+            0.02191
+          ],
+          "normal": [
+            0.02191,
+            -0.99976
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 21.95,
+          "z_ground_0": 11.606,
+          "z_ground_1": 11.626
+        },
+        {
+          "p0": [
+            -104.162,
+            120.66
+          ],
+          "p1": [
+            -103.428,
+            120.775
+          ],
+          "length": 0.743,
+          "dir": [
+            0.98795,
+            0.15479
+          ],
+          "normal": [
+            0.15479,
+            -0.98795
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 21.88,
+          "z_ground_0": 11.626,
+          "z_ground_1": 11.652
+        },
+        {
+          "p0": [
+            -103.428,
+            120.775
+          ],
+          "p1": [
+            -104.133,
+            137.637
+          ],
+          "length": 16.877,
+          "dir": [
+            -0.04177,
+            0.99913
+          ],
+          "normal": [
+            0.99913,
+            0.04177
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 13.39,
+          "z_ground_0": 11.652,
+          "z_ground_1": 12.01
+        },
+        {
+          "p0": [
+            -104.133,
+            137.637
+          ],
+          "p1": [
+            -109.192,
+            137.26
+          ],
+          "length": 5.073,
+          "dir": [
+            -0.99723,
+            -0.07431
+          ],
+          "normal": [
+            -0.07431,
+            0.99723
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 5.11,
+          "z_ground_0": 12.01,
+          "z_ground_1": 12.01
+        }
+      ]
+    }
+  ]
+}

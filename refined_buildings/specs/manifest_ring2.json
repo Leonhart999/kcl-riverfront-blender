@@ -1,0 +1,368 @@
+[
+  {
+    "rank": 19,
+    "osm_id": "196659508",
+    "label": "10 London | 196659508 Franco Manca",
+    "lat_lon": [
+      51.51209,
+      -0.11948
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "Catherine Street",
+      "Exeter Street",
+      "Strand Underpass",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 15.52,
+    "z_ground_max": 16.39,
+    "z_current_max": 34.83,
+    "lidar_p75": 35.36,
+    "total_area": 134.5
+  },
+  {
+    "rank": 20,
+    "osm_id": "99952230",
+    "label": "10 London | 99952230 yes",
+    "lat_lon": [
+      51.511369,
+      -0.119629
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "Lancaster Place",
+      "Savoy Place",
+      "Savoy Street",
+      "Strand",
+      "Strand Underpass"
+    ],
+    "z_ground_min": 12.38,
+    "z_ground_max": 12.96,
+    "z_current_max": 36.05,
+    "lidar_p75": 35.76,
+    "total_area": 173.6
+  },
+  {
+    "rank": 21,
+    "osm_id": "1375842872",
+    "label": "10 London | 1375842872 yes",
+    "lat_lon": [
+      51.512148,
+      -0.11268
+    ],
+    "nearby_streets": [
+      "Essex Street",
+      "Milford Lane",
+      "Tweezers Alley"
+    ],
+    "z_ground_min": 3.46,
+    "z_ground_max": 9.28,
+    "z_current_max": 28.6,
+    "lidar_p75": 28.93,
+    "total_area": 2274.0
+  },
+  {
+    "rank": 22,
+    "osm_id": "123314481",
+    "label": "10 London | 123314481 commercial",
+    "lat_lon": [
+      51.513305,
+      -0.11824
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "Drury Lane",
+      "Kean Street",
+      "Kingsway",
+      "Strand Underpass"
+    ],
+    "z_ground_min": 17.05,
+    "z_ground_max": 18.44,
+    "z_current_max": 54.09,
+    "lidar_p75": 54.36,
+    "total_area": 2126.4
+  },
+  {
+    "rank": 23,
+    "osm_id": "309585532",
+    "label": "10 London | 309585532 university",
+    "lat_lon": [
+      51.513663,
+      -0.115085
+    ],
+    "nearby_streets": [
+      "Clement's Inn"
+    ],
+    "z_ground_min": 12.94,
+    "z_ground_max": 14.07,
+    "z_current_max": 58.74,
+    "lidar_p75": 57.91,
+    "total_area": 404.0
+  },
+  {
+    "rank": 24,
+    "osm_id": "322465230",
+    "label": "10 London | 322465230 Novello",
+    "lat_lon": [
+      51.51243,
+      -0.119377
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "Catherine Street",
+      "Exeter Street",
+      "Strand Underpass",
+      "Tavistock Street"
+    ],
+    "z_ground_min": 15.35,
+    "z_ground_max": 17.82,
+    "z_current_max": 37.99,
+    "lidar_p75": 36.37,
+    "total_area": 1038.8
+  },
+  {
+    "rank": 25,
+    "osm_id": "484870412",
+    "label": "10 London | 484870412 The Waldorf Hilton, London",
+    "lat_lon": [
+      51.512767,
+      -0.119093
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "India Place",
+      "Strand Underpass",
+      "Tavistock Street"
+    ],
+    "z_ground_min": 15.69,
+    "z_ground_max": 18.51,
+    "z_current_max": 50.3,
+    "lidar_p75": 48.83,
+    "total_area": 2484.3
+  },
+  {
+    "rank": 26,
+    "osm_id": "99952332",
+    "label": "10 London | 99952332 Lyceum Tavern",
+    "lat_lon": [
+      51.511313,
+      -0.119741
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "Burleigh Street",
+      "Lancaster Place",
+      "Savoy Place",
+      "Savoy Street",
+      "Strand"
+    ],
+    "z_ground_min": 12.63,
+    "z_ground_max": 14.08,
+    "z_current_max": 27.37,
+    "lidar_p75": 27.51,
+    "total_area": 123.3
+  },
+  {
+    "rank": 27,
+    "osm_id": "148386208",
+    "label": "10 London | 148386208 Aldwych Theatre",
+    "lat_lon": [
+      51.513072,
+      -0.118829
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "Drury Lane",
+      "Kean Street",
+      "Tavistock Street"
+    ],
+    "z_ground_min": 16.77,
+    "z_ground_max": 19.08,
+    "z_current_max": 37.57,
+    "lidar_p75": 34.05,
+    "total_area": 1047.7
+  },
+  {
+    "rank": 28,
+    "osm_id": "196657752",
+    "label": "10 London | 196657752 Christopher's",
+    "lat_lon": [
+      51.511987,
+      -0.119755
+    ],
+    "nearby_streets": [
+      "Aldwych",
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 16.01,
+    "z_ground_max": 17.06,
+    "z_current_max": 38.29,
+    "lidar_p75": 37.6,
+    "total_area": 308.1
+  },
+  {
+    "rank": 29,
+    "osm_id": "309585529",
+    "label": "10 London | 309585529 university",
+    "lat_lon": [
+      51.513808,
+      -0.115414
+    ],
+    "nearby_streets": [
+      "Clement's Inn",
+      "Grange Court"
+    ],
+    "z_ground_min": 12.79,
+    "z_ground_max": 14.12,
+    "z_current_max": 58.77,
+    "lidar_p75": 57.95,
+    "total_area": 417.6
+  },
+  {
+    "rank": 30,
+    "osm_id": "219799643",
+    "label": "10 London | 219799643 Duchess Theatre",
+    "lat_lon": [
+      51.512155,
+      -0.119755
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 15.98,
+    "z_ground_max": 17.53,
+    "z_current_max": 30.87,
+    "lidar_p75": 29.79,
+    "total_area": 464.6
+  },
+  {
+    "rank": 31,
+    "osm_id": "244884785",
+    "label": "10 London | 244884785 The Edgar Wallace",
+    "lat_lon": [
+      51.512722,
+      -0.112775
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Little Essex Street",
+      "New Court"
+    ],
+    "z_ground_min": 8.55,
+    "z_ground_max": 9.07,
+    "z_current_max": 22.33,
+    "lidar_p75": 22.26,
+    "total_area": 86.5
+  },
+  {
+    "rank": 32,
+    "osm_id": "244884789",
+    "label": "10 London | 244884789 yes",
+    "lat_lon": [
+      51.512855,
+      -0.112905
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Little Essex Street",
+      "New Court",
+      "Strand"
+    ],
+    "z_ground_min": 9.45,
+    "z_ground_max": 10.25,
+    "z_current_max": 23.65,
+    "lidar_p75": 23.63,
+    "total_area": 48.7
+  },
+  {
+    "rank": 33,
+    "osm_id": "244884787",
+    "label": "10 London | 244884787 Your Dental Practice",
+    "lat_lon": [
+      51.512893,
+      -0.112945
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Little Essex Street",
+      "New Court",
+      "Strand"
+    ],
+    "z_ground_min": 9.72,
+    "z_ground_max": 10.4,
+    "z_current_max": 26.93,
+    "lidar_p75": 26.76,
+    "total_area": 47.6
+  },
+  {
+    "rank": 34,
+    "osm_id": "244884782",
+    "label": "10 London | 244884782 office",
+    "lat_lon": [
+      51.512782,
+      -0.112818
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Little Essex Street",
+      "New Court"
+    ],
+    "z_ground_min": 8.93,
+    "z_ground_max": 9.38,
+    "z_current_max": 24.0,
+    "lidar_p75": 23.96,
+    "total_area": 55.1
+  },
+  {
+    "rank": 35,
+    "osm_id": "244884791",
+    "label": "10 London | 244884791 yes",
+    "lat_lon": [
+      51.512819,
+      -0.112855
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Little Essex Street",
+      "New Court",
+      "Strand"
+    ],
+    "z_ground_min": 9.14,
+    "z_ground_max": 9.89,
+    "z_current_max": 22.1,
+    "lidar_p75": 22.24,
+    "total_area": 59.0
+  },
+  {
+    "rank": 36,
+    "osm_id": "428744489",
+    "label": "10 London | 428744489 Temple Brew House",
+    "lat_lon": [
+      51.512967,
+      -0.113019
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Little Essex Street",
+      "Strand"
+    ],
+    "z_ground_min": 9.92,
+    "z_ground_max": 11.63,
+    "z_current_max": 28.11,
+    "lidar_p75": 28.37,
+    "total_area": 143.0
+  }
+]

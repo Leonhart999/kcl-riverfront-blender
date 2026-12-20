@@ -1,0 +1,158 @@
+{
+  "rank": 50,
+  "osm_id": "670986547",
+  "label": "10 London | 670986547 commercial",
+  "zip_key": "mesh/27.json",
+  "dist_from_kcl_m": 277.1,
+  "center_xy": [
+    -6.19,
+    349.05
+  ],
+  "lat_lon": [
+    51.513613,
+    -0.118223
+  ],
+  "osm_tags": {
+    "building": "commercial"
+  },
+  "nearby_streets": [
+    "Kean Street",
+    "Kingsway",
+    "Strand Underpass"
+  ],
+  "orig_faces": 146,
+  "z_current_min": 17.21,
+  "z_current_max": 50.57,
+  "z_ground_min": 17.57,
+  "z_ground_max": 18.48,
+  "z_ground_avg": 18.03,
+  "lidar_p50": 47.41,
+  "lidar_p75": 49.99,
+  "lidar_p95": 51.37,
+  "polygons": [
+    {
+      "area": 403.23,
+      "exterior": [
+        [
+          -21.56,
+          355.762
+        ],
+        [
+          -21.543,
+          342.411
+        ],
+        [
+          9.078,
+          342.331
+        ],
+        [
+          9.18,
+          355.265
+        ],
+        [
+          -21.56,
+          355.762
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -21.56,
+            355.762
+          ],
+          "p1": [
+            -21.543,
+            342.411
+          ],
+          "length": 13.351,
+          "dir": [
+            0.00127,
+            -1.0
+          ],
+          "normal": [
+            -1.0,
+            -0.00127
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 5.96,
+          "z_ground_0": 18.48,
+          "z_ground_1": 18.407
+        },
+        {
+          "p0": [
+            -21.543,
+            342.411
+          ],
+          "p1": [
+            9.078,
+            342.331
+          ],
+          "length": 30.621,
+          "dir": [
+            1.0,
+            -0.00261
+          ],
+          "normal": [
+            -0.00261,
+            -1.0
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Kingsway",
+          "street_dist": 19.01,
+          "z_ground_0": 18.407,
+          "z_ground_1": 17.574
+        },
+        {
+          "p0": [
+            9.078,
+            342.331
+          ],
+          "p1": [
+            9.18,
+            355.265
+          ],
+          "length": 12.934,
+          "dir": [
+            0.00789,
+            0.99997
+          ],
+          "normal": [
+            0.99997,
+            -0.00789
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kingsway",
+          "street_dist": 3.71,
+          "z_ground_0": 17.574,
+          "z_ground_1": 17.648
+        },
+        {
+          "p0": [
+            9.18,
+            355.265
+          ],
+          "p1": [
+            -21.56,
+            355.762
+          ],
+          "length": 30.744,
+          "dir": [
+            -0.99987,
+            0.01617
+          ],
+          "normal": [
+            0.01617,
+            0.99987
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Kingsway",
+          "street_dist": 19.1,
+          "z_ground_0": 17.648,
+          "z_ground_1": 18.48
+        }
+      ]
+    }
+  ]
+}

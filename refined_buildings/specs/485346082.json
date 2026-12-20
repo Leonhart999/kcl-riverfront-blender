@@ -1,0 +1,163 @@
+{
+  "rank": 56,
+  "osm_id": "485346082",
+  "label": "10 London | 485346082 apartments",
+  "zip_key": "mesh/889.json",
+  "dist_from_kcl_m": 281.7,
+  "center_xy": [
+    313.5,
+    32.96
+  ],
+  "lat_lon": [
+    51.512168,
+    -0.112177
+  ],
+  "osm_tags": {
+    "building": "apartments",
+    "building:levels": "5",
+    "building:material": "brick",
+    "roof:levels": "2",
+    "roof:shape": "saltbox"
+  },
+  "nearby_streets": [
+    "Essex Street",
+    "Fountain Court",
+    "Garden Court",
+    "Milford Lane"
+  ],
+  "orig_faces": 149,
+  "z_current_min": 4.05,
+  "z_current_max": 30.42,
+  "z_ground_min": 4.41,
+  "z_ground_max": 7.65,
+  "z_ground_avg": 6.24,
+  "lidar_p50": 26.74,
+  "lidar_p75": 30.06,
+  "lidar_p95": 32.4,
+  "polygons": [
+    {
+      "area": 441.58,
+      "exterior": [
+        [
+          303.76,
+          44.928
+        ],
+        [
+          305.964,
+          19.776
+        ],
+        [
+          323.317,
+          21.043
+        ],
+        [
+          321.339,
+          46.157
+        ],
+        [
+          303.76,
+          44.928
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            303.76,
+            44.928
+          ],
+          "p1": [
+            305.964,
+            19.776
+          ],
+          "length": 25.248,
+          "dir": [
+            0.08729,
+            -0.99618
+          ],
+          "normal": [
+            -0.99618,
+            -0.08729
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 5.89,
+          "z_ground_0": 7.655,
+          "z_ground_1": 7.496
+        },
+        {
+          "p0": [
+            305.964,
+            19.776
+          ],
+          "p1": [
+            323.317,
+            21.043
+          ],
+          "length": 17.399,
+          "dir": [
+            0.99735,
+            0.07282
+          ],
+          "normal": [
+            0.07282,
+            -0.99735
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 14.56,
+          "z_ground_0": 7.496,
+          "z_ground_1": 4.415
+        },
+        {
+          "p0": [
+            323.317,
+            21.043
+          ],
+          "p1": [
+            321.339,
+            46.157
+          ],
+          "length": 25.192,
+          "dir": [
+            -0.07852,
+            0.99691
+          ],
+          "normal": [
+            0.99691,
+            0.07852
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Garden Court",
+          "street_dist": 15.54,
+          "z_ground_0": 4.415,
+          "z_ground_1": 5.382
+        },
+        {
+          "p0": [
+            321.339,
+            46.157
+          ],
+          "p1": [
+            303.76,
+            44.928
+          ],
+          "length": 17.622,
+          "dir": [
+            -0.99757,
+            -0.06974
+          ],
+          "normal": [
+            -0.06974,
+            0.99757
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 14.73,
+          "z_ground_0": 5.382,
+          "z_ground_1": 7.655
+        }
+      ]
+    }
+  ]
+}

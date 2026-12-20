@@ -1,0 +1,190 @@
+{
+  "rank": 49,
+  "osm_id": "670920485",
+  "label": "10 London | 670920485 yes",
+  "zip_key": "mesh/507.json",
+  "dist_from_kcl_m": 277.0,
+  "center_xy": [
+    -170.97,
+    260.21
+  ],
+  "lat_lon": [
+    51.512286,
+    -0.11988
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "brick",
+    "roof:levels": "1"
+  },
+  "nearby_streets": [
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 30,
+  "z_current_min": 16.89,
+  "z_current_max": 35.18,
+  "z_ground_min": 17.25,
+  "z_ground_max": 17.66,
+  "z_ground_avg": 17.46,
+  "lidar_p50": 34.78,
+  "lidar_p75": 35.29,
+  "lidar_p95": 35.92,
+  "polygons": [
+    {
+      "area": 32.3,
+      "exterior": [
+        [
+          -175.189,
+          262.228
+        ],
+        [
+          -173.848,
+          257.045
+        ],
+        [
+          -166.793,
+          259.704
+        ],
+        [
+          -168.818,
+          262.708
+        ],
+        [
+          -170.146,
+          263.292
+        ],
+        [
+          -175.189,
+          262.228
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -175.189,
+            262.228
+          ],
+          "p1": [
+            -173.848,
+            257.045
+          ],
+          "length": 5.354,
+          "dir": [
+            0.25048,
+            -0.96812
+          ],
+          "normal": [
+            -0.96812,
+            -0.25048
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 10.0,
+          "z_ground_0": 17.655,
+          "z_ground_1": 17.528
+        },
+        {
+          "p0": [
+            -173.848,
+            257.045
+          ],
+          "p1": [
+            -166.793,
+            259.704
+          ],
+          "length": 7.539,
+          "dir": [
+            0.93574,
+            0.35268
+          ],
+          "normal": [
+            0.35268,
+            -0.93574
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 11.3,
+          "z_ground_0": 17.528,
+          "z_ground_1": 17.249
+        },
+        {
+          "p0": [
+            -166.793,
+            259.704
+          ],
+          "p1": [
+            -168.818,
+            262.708
+          ],
+          "length": 3.623,
+          "dir": [
+            -0.55896,
+            0.82919
+          ],
+          "normal": [
+            0.82919,
+            0.55896
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.62,
+          "z_ground_0": 17.249,
+          "z_ground_1": 17.398
+        },
+        {
+          "p0": [
+            -168.818,
+            262.708
+          ],
+          "p1": [
+            -170.146,
+            263.292
+          ],
+          "length": 1.451,
+          "dir": [
+            -0.9154,
+            0.40255
+          ],
+          "normal": [
+            0.40255,
+            0.9154
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 7.81,
+          "z_ground_0": 17.398,
+          "z_ground_1": 17.465
+        },
+        {
+          "p0": [
+            -170.146,
+            263.292
+          ],
+          "p1": [
+            -175.189,
+            262.228
+          ],
+          "length": 5.154,
+          "dir": [
+            -0.97846,
+            -0.20644
+          ],
+          "normal": [
+            -0.20644,
+            0.97846
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 7.35,
+          "z_ground_0": 17.465,
+          "z_ground_1": 17.655
+        }
+      ]
+    }
+  ]
+}

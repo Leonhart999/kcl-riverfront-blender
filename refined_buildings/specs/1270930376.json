@@ -1,0 +1,273 @@
+{
+  "rank": 37,
+  "osm_id": "1270930376",
+  "label": "10 London | 1270930376 National Trust (London offices)",
+  "zip_key": "mesh/973.json",
+  "dist_from_kcl_m": 269.6,
+  "center_xy": [
+    -232.28,
+    39.89
+  ],
+  "lat_lon": [
+    51.510251,
+    -0.119412
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "name": "National Trust (London offices)"
+  },
+  "nearby_streets": [
+    "Savoy Hill",
+    "Savoy Place",
+    "Savoy Steps",
+    "Savoy Street",
+    "Savoy Way"
+  ],
+  "orig_faces": 451,
+  "z_current_min": 2.97,
+  "z_current_max": 27.87,
+  "z_ground_min": 3.33,
+  "z_ground_max": 5.84,
+  "z_ground_avg": 4.6,
+  "lidar_p50": 25.82,
+  "lidar_p75": 28.18,
+  "lidar_p95": 30.22,
+  "polygons": [
+    {
+      "area": 697.64,
+      "exterior": [
+        [
+          -253.939,
+          48.899
+        ],
+        [
+          -252.959,
+          28.538
+        ],
+        [
+          -239.545,
+          29.301
+        ],
+        [
+          -239.781,
+          35.201
+        ],
+        [
+          -218.237,
+          36.717
+        ],
+        [
+          -210.615,
+          36.903
+        ],
+        [
+          -211.17,
+          51.171
+        ],
+        [
+          -236.132,
+          50.162
+        ],
+        [
+          -253.939,
+          48.899
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -253.939,
+            48.899
+          ],
+          "p1": [
+            -252.959,
+            28.538
+          ],
+          "length": 20.385,
+          "dir": [
+            0.04808,
+            -0.99884
+          ],
+          "normal": [
+            -0.99884,
+            -0.04808
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 12.95,
+          "z_ground_0": 5.051,
+          "z_ground_1": 3.329
+        },
+        {
+          "p0": [
+            -252.959,
+            28.538
+          ],
+          "p1": [
+            -239.545,
+            29.301
+          ],
+          "length": 13.436,
+          "dir": [
+            0.99839,
+            0.05679
+          ],
+          "normal": [
+            0.05679,
+            -0.99839
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 19.02,
+          "z_ground_0": 3.329,
+          "z_ground_1": 3.87
+        },
+        {
+          "p0": [
+            -239.545,
+            29.301
+          ],
+          "p1": [
+            -239.781,
+            35.201
+          ],
+          "length": 5.905,
+          "dir": [
+            -0.03997,
+            0.9992
+          ],
+          "normal": [
+            0.9992,
+            0.03997
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 25.94,
+          "z_ground_0": 3.87,
+          "z_ground_1": 3.859
+        },
+        {
+          "p0": [
+            -239.781,
+            35.201
+          ],
+          "p1": [
+            -218.237,
+            36.717
+          ],
+          "length": 21.597,
+          "dir": [
+            0.99753,
+            0.07019
+          ],
+          "normal": [
+            0.07019,
+            -0.99753
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 23.67,
+          "z_ground_0": 3.859,
+          "z_ground_1": 4.834
+        },
+        {
+          "p0": [
+            -218.237,
+            36.717
+          ],
+          "p1": [
+            -210.615,
+            36.903
+          ],
+          "length": 7.624,
+          "dir": [
+            0.9997,
+            0.0244
+          ],
+          "normal": [
+            0.0244,
+            -0.9997
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Savoy Street",
+          "street_dist": 9.59,
+          "z_ground_0": 4.834,
+          "z_ground_1": 4.789
+        },
+        {
+          "p0": [
+            -210.615,
+            36.903
+          ],
+          "p1": [
+            -211.17,
+            51.171
+          ],
+          "length": 14.279,
+          "dir": [
+            -0.03887,
+            0.99924
+          ],
+          "normal": [
+            0.99924,
+            0.03887
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Street",
+          "street_dist": 5.62,
+          "z_ground_0": 4.789,
+          "z_ground_1": 5.836
+        },
+        {
+          "p0": [
+            -211.17,
+            51.171
+          ],
+          "p1": [
+            -236.132,
+            50.162
+          ],
+          "length": 24.982,
+          "dir": [
+            -0.99918,
+            -0.04039
+          ],
+          "normal": [
+            -0.04039,
+            0.99918
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 9.03,
+          "z_ground_0": 5.836,
+          "z_ground_1": 5.206
+        },
+        {
+          "p0": [
+            -236.132,
+            50.162
+          ],
+          "p1": [
+            -253.939,
+            48.899
+          ],
+          "length": 17.852,
+          "dir": [
+            -0.99749,
+            -0.07075
+          ],
+          "normal": [
+            -0.07075,
+            0.99749
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 9.57,
+          "z_ground_0": 5.206,
+          "z_ground_1": 5.051
+        }
+      ]
+    }
+  ]
+}

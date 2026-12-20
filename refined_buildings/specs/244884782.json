@@ -1,0 +1,189 @@
+{
+  "rank": 34,
+  "osm_id": "244884782",
+  "label": "10 London | 244884782 office",
+  "zip_key": "mesh/1022.json",
+  "dist_from_kcl_m": 268.0,
+  "center_xy": [
+    300.25,
+    113.36
+  ],
+  "lat_lon": [
+    51.512782,
+    -0.112818
+  ],
+  "osm_tags": {
+    "building": "office",
+    "building:levels": "4",
+    "building:material": "brick"
+  },
+  "nearby_streets": [
+    "Devereux Court",
+    "Essex Street",
+    "Little Essex Street",
+    "New Court"
+  ],
+  "orig_faces": 44,
+  "z_current_min": 8.56,
+  "z_current_max": 24.0,
+  "z_ground_min": 8.93,
+  "z_ground_max": 9.38,
+  "z_ground_avg": 9.12,
+  "lidar_p50": 23.34,
+  "lidar_p75": 23.96,
+  "lidar_p95": 24.46,
+  "polygons": [
+    {
+      "area": 55.1,
+      "exterior": [
+        [
+          294.276,
+          115.109
+        ],
+        [
+          294.969,
+          110.405
+        ],
+        [
+          304.136,
+          111.188
+        ],
+        [
+          306.214,
+          111.55
+        ],
+        [
+          305.625,
+          116.318
+        ],
+        [
+          294.276,
+          115.109
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            294.276,
+            115.109
+          ],
+          "p1": [
+            294.969,
+            110.405
+          ],
+          "length": 4.755,
+          "dir": [
+            0.14575,
+            -0.98932
+          ],
+          "normal": [
+            -0.98932,
+            -0.14575
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 3.82,
+          "z_ground_0": 9.141,
+          "z_ground_1": 8.925
+        },
+        {
+          "p0": [
+            294.969,
+            110.405
+          ],
+          "p1": [
+            304.136,
+            111.188
+          ],
+          "length": 9.2,
+          "dir": [
+            0.99637,
+            0.08511
+          ],
+          "normal": [
+            0.08511,
+            -0.99637
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 8.39,
+          "z_ground_0": 8.925,
+          "z_ground_1": 9.065
+        },
+        {
+          "p0": [
+            304.136,
+            111.188
+          ],
+          "p1": [
+            306.214,
+            111.55
+          ],
+          "length": 2.109,
+          "dir": [
+            0.98516,
+            0.17162
+          ],
+          "normal": [
+            0.17162,
+            -0.98516
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Devereux Court",
+          "street_dist": 11.9,
+          "z_ground_0": 9.065,
+          "z_ground_1": 9.102
+        },
+        {
+          "p0": [
+            306.214,
+            111.55
+          ],
+          "p1": [
+            305.625,
+            116.318
+          ],
+          "length": 4.804,
+          "dir": [
+            -0.1226,
+            0.99246
+          ],
+          "normal": [
+            0.99246,
+            0.1226
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 12.53,
+          "z_ground_0": 9.102,
+          "z_ground_1": 9.382
+        },
+        {
+          "p0": [
+            305.625,
+            116.318
+          ],
+          "p1": [
+            294.276,
+            115.109
+          ],
+          "length": 11.413,
+          "dir": [
+            -0.99437,
+            -0.10593
+          ],
+          "normal": [
+            -0.10593,
+            0.99437
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 9.54,
+          "z_ground_0": 9.382,
+          "z_ground_1": 9.141
+        }
+      ]
+    }
+  ]
+}

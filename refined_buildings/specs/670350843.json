@@ -1,0 +1,163 @@
+{
+  "rank": 54,
+  "osm_id": "670350843",
+  "label": "10 London | 670350843 Viola's Food & Wine",
+  "zip_key": "mesh/813.json",
+  "dist_from_kcl_m": 280.4,
+  "center_xy": [
+    -180.51,
+    254.33
+  ],
+  "lat_lon": [
+    51.512203,
+    -0.119972
+  ],
+  "osm_tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "Viola's Food & Wine"
+  },
+  "nearby_streets": [
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 36,
+  "z_current_min": 16.97,
+  "z_current_max": 31.79,
+  "z_ground_min": 17.33,
+  "z_ground_max": 17.89,
+  "z_ground_avg": 17.62,
+  "lidar_p50": 31.06,
+  "lidar_p75": 31.59,
+  "lidar_p95": 32.08,
+  "polygons": [
+    {
+      "area": 66.11,
+      "exterior": [
+        [
+          -184.406,
+          260.191
+        ],
+        [
+          -181.368,
+          247.238
+        ],
+        [
+          -176.595,
+          248.846
+        ],
+        [
+          -179.424,
+          261.343
+        ],
+        [
+          -184.406,
+          260.191
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -184.406,
+            260.191
+          ],
+          "p1": [
+            -181.368,
+            247.238
+          ],
+          "length": 13.304,
+          "dir": [
+            0.22834,
+            -0.97358
+          ],
+          "normal": [
+            -0.97358,
+            -0.22834
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 13.95,
+          "z_ground_0": 17.891,
+          "z_ground_1": 17.459
+        },
+        {
+          "p0": [
+            -181.368,
+            247.238
+          ],
+          "p1": [
+            -176.595,
+            248.846
+          ],
+          "length": 5.037,
+          "dir": [
+            0.94767,
+            0.31926
+          ],
+          "normal": [
+            0.31926,
+            -0.94767
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 20.34,
+          "z_ground_0": 17.459,
+          "z_ground_1": 17.331
+        },
+        {
+          "p0": [
+            -176.595,
+            248.846
+          ],
+          "p1": [
+            -179.424,
+            261.343
+          ],
+          "length": 12.813,
+          "dir": [
+            -0.22079,
+            0.97532
+          ],
+          "normal": [
+            0.97532,
+            0.22079
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 13.67,
+          "z_ground_0": 17.331,
+          "z_ground_1": 17.78
+        },
+        {
+          "p0": [
+            -179.424,
+            261.343
+          ],
+          "p1": [
+            -184.406,
+            260.191
+          ],
+          "length": 5.113,
+          "dir": [
+            -0.97429,
+            -0.22529
+          ],
+          "normal": [
+            -0.22529,
+            0.97429
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 7.28,
+          "z_ground_0": 17.78,
+          "z_ground_1": 17.891
+        }
+      ]
+    }
+  ]
+}

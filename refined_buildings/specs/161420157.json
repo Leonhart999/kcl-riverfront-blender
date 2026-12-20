@@ -1,0 +1,247 @@
+{
+  "rank": 67,
+  "osm_id": "161420157",
+  "label": "10 London | 161420157 Soho Coffee Co.",
+  "zip_key": "mesh/665.json",
+  "dist_from_kcl_m": 290.9,
+  "center_xy": [
+    313.49,
+    159.0
+  ],
+  "lat_lon": [
+    51.513205,
+    -0.112907
+  ],
+  "osm_tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "building:levels": "6",
+    "level": "0",
+    "name": "Soho Coffee Co."
+  },
+  "nearby_streets": [
+    "Devereux Court",
+    "Essex Street",
+    "Outer Temple",
+    "Strand"
+  ],
+  "orig_faces": 147,
+  "z_current_min": 11.46,
+  "z_current_max": 34.76,
+  "z_ground_min": 11.82,
+  "z_ground_max": 11.99,
+  "z_ground_avg": 11.91,
+  "lidar_p50": 33.36,
+  "lidar_p75": 34.04,
+  "lidar_p95": 36.73,
+  "polygons": [
+    {
+      "area": 170.35,
+      "exterior": [
+        [
+          307.653,
+          166.042
+        ],
+        [
+          307.27,
+          164.654
+        ],
+        [
+          308.943,
+          154.221
+        ],
+        [
+          310.447,
+          150.619
+        ],
+        [
+          319.718,
+          151.915
+        ],
+        [
+          319.432,
+          159.515
+        ],
+        [
+          318.651,
+          167.332
+        ],
+        [
+          307.653,
+          166.042
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            307.653,
+            166.042
+          ],
+          "p1": [
+            307.27,
+            164.654
+          ],
+          "length": 1.44,
+          "dir": [
+            -0.266,
+            -0.96397
+          ],
+          "normal": [
+            -0.96397,
+            0.266
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 1.31,
+          "z_ground_0": 11.988,
+          "z_ground_1": 11.993
+        },
+        {
+          "p0": [
+            307.27,
+            164.654
+          ],
+          "p1": [
+            308.943,
+            154.221
+          ],
+          "length": 10.566,
+          "dir": [
+            0.15833,
+            -0.98739
+          ],
+          "normal": [
+            -0.98739,
+            -0.15833
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 0.56,
+          "z_ground_0": 11.993,
+          "z_ground_1": 11.97
+        },
+        {
+          "p0": [
+            308.943,
+            154.221
+          ],
+          "p1": [
+            310.447,
+            150.619
+          ],
+          "length": 3.903,
+          "dir": [
+            0.38531,
+            -0.92279
+          ],
+          "normal": [
+            -0.92279,
+            -0.38531
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 0.47,
+          "z_ground_0": 11.97,
+          "z_ground_1": 11.933
+        },
+        {
+          "p0": [
+            310.447,
+            150.619
+          ],
+          "p1": [
+            319.718,
+            151.915
+          ],
+          "length": 9.361,
+          "dir": [
+            0.99037,
+            0.13844
+          ],
+          "normal": [
+            0.13844,
+            -0.99037
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Devereux Court",
+          "street_dist": 5.44,
+          "z_ground_0": 11.933,
+          "z_ground_1": 11.82
+        },
+        {
+          "p0": [
+            319.718,
+            151.915
+          ],
+          "p1": [
+            319.432,
+            159.515
+          ],
+          "length": 7.605,
+          "dir": [
+            -0.0376,
+            0.99929
+          ],
+          "normal": [
+            0.99929,
+            0.0376
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 10.85,
+          "z_ground_0": 11.82,
+          "z_ground_1": 11.825
+        },
+        {
+          "p0": [
+            319.432,
+            159.515
+          ],
+          "p1": [
+            318.651,
+            167.332
+          ],
+          "length": 7.856,
+          "dir": [
+            -0.09942,
+            0.99505
+          ],
+          "normal": [
+            0.99505,
+            0.09942
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Devereux Court",
+          "street_dist": 12.12,
+          "z_ground_0": 11.825,
+          "z_ground_1": 11.835
+        },
+        {
+          "p0": [
+            318.651,
+            167.332
+          ],
+          "p1": [
+            307.653,
+            166.042
+          ],
+          "length": 11.073,
+          "dir": [
+            -0.99319,
+            -0.1165
+          ],
+          "normal": [
+            -0.1165,
+            0.99319
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 7.15,
+          "z_ground_0": 11.835,
+          "z_ground_1": 11.988
+        }
+      ]
+    }
+  ]
+}

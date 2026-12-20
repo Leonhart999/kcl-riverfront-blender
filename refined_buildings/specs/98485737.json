@@ -1,0 +1,413 @@
+{
+  "rank": 17,
+  "osm_id": "98485737",
+  "label": "10 London | 98485737 yes",
+  "zip_key": "mesh/930.json",
+  "dist_from_kcl_m": 239.0,
+  "center_xy": [
+    269.17,
+    122.8
+  ],
+  "lat_lon": [
+    51.512747,
+    -0.113282
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:levels": "6"
+  },
+  "nearby_streets": [
+    "Devereux Court",
+    "Essex Street",
+    "Little Essex Street",
+    "Milford Lane",
+    "Strand"
+  ],
+  "orig_faces": 759,
+  "z_current_min": 8.28,
+  "z_current_max": 29.09,
+  "z_ground_min": 8.64,
+  "z_ground_max": 11.0,
+  "z_ground_avg": 10.01,
+  "lidar_p50": 25.27,
+  "lidar_p75": 27.9,
+  "lidar_p95": 30.77,
+  "polygons": [
+    {
+      "area": 1510.39,
+      "exterior": [
+        [
+          250.799,
+          140.237
+        ],
+        [
+          251.552,
+          122.966
+        ],
+        [
+          256.113,
+          95.392
+        ],
+        [
+          264.317,
+          96.452
+        ],
+        [
+          264.14,
+          99.07
+        ],
+        [
+          278.874,
+          101.111
+        ],
+        [
+          279.464,
+          98.519
+        ],
+        [
+          287.533,
+          99.736
+        ],
+        [
+          282.254,
+          138.878
+        ],
+        [
+          281.36,
+          149.115
+        ],
+        [
+          279.302,
+          150.214
+        ],
+        [
+          265.749,
+          144.614
+        ],
+        [
+          252.285,
+          142.926
+        ],
+        [
+          250.799,
+          140.237
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            250.799,
+            140.237
+          ],
+          "p1": [
+            251.552,
+            122.966
+          ],
+          "length": 17.287,
+          "dir": [
+            0.04356,
+            -0.99905
+          ],
+          "normal": [
+            -0.99905,
+            -0.04356
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 4.53,
+          "z_ground_0": 10.667,
+          "z_ground_1": 11.003
+        },
+        {
+          "p0": [
+            251.552,
+            122.966
+          ],
+          "p1": [
+            256.113,
+            95.392
+          ],
+          "length": 27.949,
+          "dir": [
+            0.16319,
+            -0.98659
+          ],
+          "normal": [
+            -0.98659,
+            -0.16319
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 4.58,
+          "z_ground_0": 11.003,
+          "z_ground_1": 9.54
+        },
+        {
+          "p0": [
+            256.113,
+            95.392
+          ],
+          "p1": [
+            264.317,
+            96.452
+          ],
+          "length": 8.272,
+          "dir": [
+            0.99176,
+            0.12814
+          ],
+          "normal": [
+            0.12814,
+            -0.99176
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Little Essex Street",
+          "street_dist": 2.08,
+          "z_ground_0": 9.54,
+          "z_ground_1": 9.401
+        },
+        {
+          "p0": [
+            264.317,
+            96.452
+          ],
+          "p1": [
+            264.14,
+            99.07
+          ],
+          "length": 2.624,
+          "dir": [
+            -0.06745,
+            0.99772
+          ],
+          "normal": [
+            0.99772,
+            0.06745
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Little Essex Street",
+          "street_dist": 3.39,
+          "z_ground_0": 9.401,
+          "z_ground_1": 9.597
+        },
+        {
+          "p0": [
+            264.14,
+            99.07
+          ],
+          "p1": [
+            278.874,
+            101.111
+          ],
+          "length": 14.875,
+          "dir": [
+            0.99054,
+            0.13721
+          ],
+          "normal": [
+            0.13721,
+            -0.99054
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Little Essex Street",
+          "street_dist": 4.77,
+          "z_ground_0": 9.597,
+          "z_ground_1": 9.083
+        },
+        {
+          "p0": [
+            278.874,
+            101.111
+          ],
+          "p1": [
+            279.464,
+            98.519
+          ],
+          "length": 2.658,
+          "dir": [
+            0.22195,
+            -0.97506
+          ],
+          "normal": [
+            -0.97506,
+            -0.22195
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Little Essex Street",
+          "street_dist": 3.51,
+          "z_ground_0": 9.083,
+          "z_ground_1": 8.925
+        },
+        {
+          "p0": [
+            279.464,
+            98.519
+          ],
+          "p1": [
+            287.533,
+            99.736
+          ],
+          "length": 8.16,
+          "dir": [
+            0.98882,
+            0.14914
+          ],
+          "normal": [
+            0.14914,
+            -0.98882
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Little Essex Street",
+          "street_dist": 2.28,
+          "z_ground_0": 8.925,
+          "z_ground_1": 8.639
+        },
+        {
+          "p0": [
+            287.533,
+            99.736
+          ],
+          "p1": [
+            282.254,
+            138.878
+          ],
+          "length": 39.496,
+          "dir": [
+            -0.13366,
+            0.99103
+          ],
+          "normal": [
+            0.99103,
+            0.13366
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 4.79,
+          "z_ground_0": 8.639,
+          "z_ground_1": 10.642
+        },
+        {
+          "p0": [
+            282.254,
+            138.878
+          ],
+          "p1": [
+            281.36,
+            149.115
+          ],
+          "length": 10.276,
+          "dir": [
+            -0.087,
+            0.99621
+          ],
+          "normal": [
+            0.99621,
+            0.087
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 4.06,
+          "z_ground_0": 10.642,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            281.36,
+            149.115
+          ],
+          "p1": [
+            279.302,
+            150.214
+          ],
+          "length": 2.333,
+          "dir": [
+            -0.8821,
+            0.47106
+          ],
+          "normal": [
+            0.47106,
+            0.8821
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 4.65,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            279.302,
+            150.214
+          ],
+          "p1": [
+            265.749,
+            144.614
+          ],
+          "length": 14.664,
+          "dir": [
+            -0.92421,
+            -0.38188
+          ],
+          "normal": [
+            -0.38188,
+            0.92421
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 4.28,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            265.749,
+            144.614
+          ],
+          "p1": [
+            252.285,
+            142.926
+          ],
+          "length": 13.569,
+          "dir": [
+            -0.99223,
+            -0.1244
+          ],
+          "normal": [
+            -0.1244,
+            0.99223
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 4.2,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            252.285,
+            142.926
+          ],
+          "p1": [
+            250.799,
+            140.237
+          ],
+          "length": 3.072,
+          "dir": [
+            -0.48368,
+            -0.87525
+          ],
+          "normal": [
+            -0.87525,
+            0.48368
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 4.53,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.667
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "rank": 55,
+    "osm_id": "161420189",
+    "label": "10 London | 161420189 The George",
+    "lat_lon": [
+      51.513133,
+      -0.113001
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Strand"
+    ],
+    "z_ground_min": 11.05,
+    "z_ground_max": 12.11,
+    "z_current_max": 24.83,
+    "lidar_p75": 25.19,
+    "total_area": 170.8
+  },
+  {
+    "rank": 56,
+    "osm_id": "485346082",
+    "label": "10 London | 485346082 apartments",
+    "lat_lon": [
+      51.512168,
+      -0.112177
+    ],
+    "nearby_streets": [
+      "Essex Street",
+      "Fountain Court",
+      "Garden Court",
+      "Milford Lane"
+    ],
+    "z_ground_min": 4.41,
+    "z_ground_max": 7.65,
+    "z_current_max": 30.42,
+    "lidar_p75": 30.06,
+    "total_area": 441.6
+  },
+  {
+    "rank": 57,
+    "osm_id": "244884788",
+    "label": "10 London | 244884788 yes",
+    "lat_lon": [
+      51.512958,
+      -0.112748
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Little Essex Street",
+      "New Court",
+      "Strand"
+    ],
+    "z_ground_min": 9.53,
+    "z_ground_max": 11.27,
+    "z_current_max": 22.86,
+    "lidar_p75": 25.57,
+    "total_area": 234.8
+  },
+  {
+    "rank": 58,
+    "osm_id": "98485772",
+    "label": "10 London | 98485772 residential",
+    "lat_lon": [
+      51.5123,
+      -0.112218
+    ],
+    "nearby_streets": [
+      "Essex Street",
+      "Fountain Court",
+      "Garden Court",
+      "New Court"
+    ],
+    "z_ground_min": 3.23,
+    "z_ground_max": 9.2,
+    "z_current_max": 24.85,
+    "lidar_p75": 24.44,
+    "total_area": 2314.8
+  },
+  {
+    "rank": 59,
+    "osm_id": "196657751",
+    "label": "10 London | 196657751 yes",
+    "lat_lon": [
+      51.512056,
+      -0.120076
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.5,
+    "z_ground_max": 17.59,
+    "z_current_max": 34.3,
+    "lidar_p75": 34.68,
+    "total_area": 15.7
+  },
+  {
+    "rank": 60,
+    "osm_id": "196657756",
+    "label": "10 London | 196657756 yes",
+    "lat_lon": [
+      51.512159,
+      -0.120062
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.38,
+    "z_ground_max": 17.97,
+    "z_current_max": 32.4,
+    "lidar_p75": 31.95,
+    "total_area": 143.0
+  },
+  {
+    "rank": 61,
+    "osm_id": "99952327",
+    "label": "10 London | 99952327 Be At One",
+    "lat_lon": [
+      51.511788,
+      -0.120173
+    ],
+    "nearby_streets": [
+      "Burleigh Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 16.57,
+    "z_ground_max": 16.97,
+    "z_current_max": 30.36,
+    "lidar_p75": 30.46,
+    "total_area": 82.0
+  },
+  {
+    "rank": 62,
+    "osm_id": "148386198",
+    "label": "10 London | 148386198 Aram",
+    "lat_lon": [
+      51.513442,
+      -0.11879
+    ],
+    "nearby_streets": [
+      "Drury Lane",
+      "Kean Street",
+      "Tavistock Street"
+    ],
+    "z_ground_min": 18.53,
+    "z_ground_max": 19.51,
+    "z_current_max": 38.16,
+    "lidar_p75": 37.27,
+    "total_area": 494.8
+  },
+  {
+    "rank": 63,
+    "osm_id": "244884784",
+    "label": "10 London | 244884784 The Devereux",
+    "lat_lon": [
+      51.512824,
+      -0.11256
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Court",
+      "Essex Street",
+      "Fountain Court",
+      "Little Essex Street",
+      "New Court"
+    ],
+    "z_ground_min": 8.91,
+    "z_ground_max": 9.7,
+    "z_current_max": 23.43,
+    "lidar_p75": 22.28,
+    "total_area": 146.9
+  },
+  {
+    "rank": 64,
+    "osm_id": "196657749",
+    "label": "10 London | 196657749 Aguamiel",
+    "lat_lon": [
+      51.512079,
+      -0.120108
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.56,
+    "z_ground_max": 17.76,
+    "z_current_max": 34.65,
+    "lidar_p75": 34.97,
+    "total_area": 67.9
+  },
+  {
+    "rank": 65,
+    "osm_id": "181939031",
+    "label": "10 London | 181939031 office",
+    "lat_lon": [
+      51.513947,
+      -0.117478
+    ],
+    "nearby_streets": [
+      "Kingsway",
+      "Portugal Street",
+      "Strand Underpass"
+    ],
+    "z_ground_min": 17.49,
+    "z_ground_max": 17.96,
+    "z_current_max": 53.07,
+    "lidar_p75": 52.24,
+    "total_area": 1272.7
+  },
+  {
+    "rank": 66,
+    "osm_id": "485346071",
+    "label": "10 London | 485346071 commercial",
+    "lat_lon": [
+      51.513083,
+      -0.112774
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "New Court",
+      "Outer Temple",
+      "Strand"
+    ],
+    "z_ground_min": 10.15,
+    "z_ground_max": 11.91,
+    "z_current_max": 26.77,
+    "lidar_p75": 26.81,
+    "total_area": 112.6
+  },
+  {
+    "rank": 67,
+    "osm_id": "161420157",
+    "label": "10 London | 161420157 Soho Coffee Co.",
+    "lat_lon": [
+      51.513205,
+      -0.112907
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Outer Temple",
+      "Strand"
+    ],
+    "z_ground_min": 11.82,
+    "z_ground_max": 11.99,
+    "z_current_max": 34.76,
+    "lidar_p75": 34.04,
+    "total_area": 170.3
+  },
+  {
+    "rank": 68,
+    "osm_id": "196657757",
+    "label": "10 London | 196657757 yes",
+    "lat_lon": [
+      51.512125,
+      -0.120182
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.77,
+    "z_ground_max": 18.01,
+    "z_current_max": 32.11,
+    "lidar_p75": 32.35,
+    "total_area": 60.8
+  },
+  {
+    "rank": 69,
+    "osm_id": "99952271",
+    "label": "10 London | 99952271 yes",
+    "lat_lon": [
+      51.511747,
+      -0.120305
+    ],
+    "nearby_streets": [
+      "Burleigh Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 16.49,
+    "z_ground_max": 17.03,
+    "z_current_max": 29.56,
+    "lidar_p75": 29.69,
+    "total_area": 52.4
+  },
+  {
+    "rank": 70,
+    "osm_id": "1374681344",
+    "label": "10 London | 1374681344 commercial",
+    "lat_lon": [
+      51.513093,
+      -0.11269
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Court",
+      "Essex Street",
+      "New Court",
+      "Outer Temple",
+      "Strand"
+    ],
+    "z_ground_min": 9.68,
+    "z_ground_max": 11.65,
+    "z_current_max": 22.3,
+    "lidar_p75": 23.47,
+    "total_area": 56.2
+  },
+  {
+    "rank": 71,
+    "osm_id": "81071475",
+    "label": "10 London | 81071475 residential",
+    "lat_lon": [
+      51.51289,
+      -0.119725
+    ],
+    "nearby_streets": [
+      "Tavistock Street"
+    ],
+    "z_ground_min": 18.19,
+    "z_ground_max": 18.73,
+    "z_current_max": 34.12,
+    "lidar_p75": 34.25,
+    "total_area": 353.5
+  },
+  {
+    "rank": 72,
+    "osm_id": "196657758",
+    "label": "10 London | 196657758 yes",
+    "lat_lon": [
+      51.512094,
+      -0.120259
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.76,
+    "z_ground_max": 18.05,
+    "z_current_max": 33.59,
+    "lidar_p75": 33.59,
+    "total_area": 51.8
+  }
+]

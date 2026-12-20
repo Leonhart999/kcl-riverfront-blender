@@ -1,0 +1,2680 @@
+{
+  "replaced_count": 72,
+  "total_faces": 1220069,
+  "buildings": [
+    {
+      "osm_id": "148523757",
+      "label": "10 London | 148523757 Route",
+      "vertices": 8955,
+      "faces": 2236,
+      "materials": [
+        "stock",
+        "granite_dark",
+        "stone_dark",
+        "stone",
+        "stone_warm",
+        "trim",
+        "shopfront_dark",
+        "bronze",
+        "ivory",
+        "timber_dark",
+        "glass_clear",
+        "window_warm",
+        "iron",
+        "brick_red",
+        "pane",
+        "lead",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        11.01,
+        34.07
+      ],
+      "xy_size": [
+        6.01,
+        17.67
+      ]
+    },
+    {
+      "osm_id": "372843086",
+      "label": "10 London | 372843086 Hotel Strand Continental",
+      "vertices": 26279,
+      "faces": 6564,
+      "materials": [
+        "stock",
+        "granite_dark",
+        "stone_warm",
+        "brick_red",
+        "shopfront_dark",
+        "glass_clear",
+        "window_warm",
+        "timber_dark",
+        "pane",
+        "gold",
+        "ivory",
+        "iron",
+        "trim",
+        "stone_dark",
+        "slate_dark",
+        "lead",
+        "slate",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        10.85,
+        37.07
+      ],
+      "xy_size": [
+        12.52,
+        18.52
+      ]
+    },
+    {
+      "osm_id": "390047512",
+      "label": "10 London | 390047512 apartments",
+      "vertices": 94114,
+      "faces": 23526,
+      "materials": [
+        "stone_dark",
+        "brick_dark",
+        "paving",
+        "granite_dark",
+        "stone",
+        "stone_warm",
+        "glass_clear",
+        "bronze",
+        "window_warm",
+        "timber_dark",
+        "brick_red",
+        "pane",
+        "iron",
+        "lead",
+        "slate_dark",
+        "zinc",
+        "grey",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        3.52,
+        37.67
+      ],
+      "xy_size": [
+        17.59,
+        27.11
+      ]
+    },
+    {
+      "osm_id": "148523754",
+      "label": "10 London | 148523754 yes",
+      "vertices": 39461,
+      "faces": 9865,
+      "materials": [
+        "stock",
+        "stone_warm",
+        "granite_dark",
+        "stone_dark",
+        "trim",
+        "pane",
+        "ivory",
+        "iron",
+        "window_warm",
+        "brick_red",
+        "brick_dark",
+        "shopfront_dark",
+        "gold",
+        "bronze",
+        "timber_dark",
+        "glass_clear",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "zinc",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        6.86,
+        39.37
+      ],
+      "xy_size": [
+        21.99,
+        26.73
+      ]
+    },
+    {
+      "osm_id": "390047503",
+      "label": "10 London | 390047503 apartments",
+      "vertices": 77793,
+      "faces": 19451,
+      "materials": [
+        "stone_warm",
+        "gravel",
+        "stone",
+        "granite_dark",
+        "stone_dark",
+        "glass_clear",
+        "bronze",
+        "trim",
+        "window_warm",
+        "pane",
+        "slate_dark",
+        "zinc",
+        "lead",
+        "skylight",
+        "grey"
+      ],
+      "z_range": [
+        5.06,
+        44.07
+      ],
+      "xy_size": [
+        28.22,
+        34.15
+      ]
+    },
+    {
+      "osm_id": "148523755",
+      "label": "10 London | 148523755 yes",
+      "vertices": 49604,
+      "faces": 12392,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "stone_dark",
+        "pane",
+        "ivory",
+        "stone",
+        "stone_warm",
+        "shopfront_dark",
+        "glass_clear",
+        "bronze",
+        "timber_dark",
+        "window_warm",
+        "gold",
+        "brick_red",
+        "terracotta_glazed",
+        "iron",
+        "brick",
+        "slate_dark",
+        "lead",
+        "verdigris",
+        "skylight",
+        "gravel",
+        "grey",
+        "terracotta"
+      ],
+      "z_range": [
+        5.56,
+        35.12
+      ],
+      "xy_size": [
+        23.91,
+        26.88
+      ]
+    },
+    {
+      "osm_id": "390047510",
+      "label": "10 London | 390047510 apartments",
+      "vertices": 87174,
+      "faces": 21797,
+      "materials": [
+        "granite_dark",
+        "stone_warm",
+        "stone_dark",
+        "window_warm",
+        "bronze",
+        "trim",
+        "glass_clear",
+        "shopfront_dark",
+        "stone",
+        "iron",
+        "pane",
+        "slate_dark",
+        "lead",
+        "zinc",
+        "gravel",
+        "skylight",
+        "steel"
+      ],
+      "z_range": [
+        8.68,
+        44.02
+      ],
+      "xy_size": [
+        48.64,
+        27.54
+      ]
+    },
+    {
+      "osm_id": "390047505",
+      "label": "10 London | 390047505 apartments",
+      "vertices": 73979,
+      "faces": 18502,
+      "materials": [
+        "granite_dark",
+        "stone_warm",
+        "stone_dark",
+        "stone",
+        "trim",
+        "bronze",
+        "shopfront_dark",
+        "glass_clear",
+        "window_warm",
+        "pane",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "gravel"
+      ],
+      "z_range": [
+        10.05,
+        40.25
+      ],
+      "xy_size": [
+        43.13,
+        24.35
+      ]
+    },
+    {
+      "osm_id": "390047507",
+      "label": "10 London | 390047507 apartments",
+      "vertices": 52068,
+      "faces": 13019,
+      "materials": [
+        "granite_dark",
+        "trim",
+        "stone",
+        "stone_warm",
+        "window_warm",
+        "bronze",
+        "pane",
+        "iron",
+        "stone_dark",
+        "lead",
+        "gravel",
+        "slate_dark",
+        "lawn",
+        "zinc",
+        "glass_clear",
+        "skylight",
+        "steel"
+      ],
+      "z_range": [
+        9.5,
+        41.8
+      ],
+      "xy_size": [
+        30.67,
+        24.55
+      ]
+    },
+    {
+      "osm_id": "390047501",
+      "label": "10 London | 390047501 apartments",
+      "vertices": 79848,
+      "faces": 19970,
+      "materials": [
+        "granite_dark",
+        "stone",
+        "stone_dark",
+        "trim",
+        "shopfront_dark",
+        "bronze",
+        "glass_clear",
+        "pane",
+        "window_warm",
+        "stone_warm",
+        "stock",
+        "slate_dark",
+        "lead",
+        "gravel",
+        "skylight",
+        "zinc"
+      ],
+      "z_range": [
+        5.09,
+        40.75
+      ],
+      "xy_size": [
+        32.95,
+        33.58
+      ]
+    },
+    {
+      "osm_id": "309558915",
+      "label": "10 London | 309558915 university",
+      "vertices": 44761,
+      "faces": 11057,
+      "materials": [
+        "granite_dark",
+        "stone",
+        "lead",
+        "trim",
+        "slate_dark",
+        "stone_warm",
+        "pane",
+        "bronze",
+        "window_warm",
+        "shopfront_dark",
+        "iron",
+        "glass_clear",
+        "skylight",
+        "grey",
+        "steel",
+        "terracotta"
+      ],
+      "z_range": [
+        10.45,
+        48.22
+      ],
+      "xy_size": [
+        37.92,
+        39.96
+      ]
+    },
+    {
+      "osm_id": "372771195",
+      "label": "10 London | 372771195 95 Aldwych",
+      "vertices": 40823,
+      "faces": 10205,
+      "materials": [
+        "granite_dark",
+        "stone_warm",
+        "trim",
+        "stone",
+        "shopfront_dark",
+        "glass_clear",
+        "window_warm",
+        "bronze",
+        "lead",
+        "gold",
+        "iron",
+        "pane",
+        "slate_dark",
+        "slate",
+        "felt",
+        "zinc",
+        "skylight",
+        "timber_dark",
+        "lawn",
+        "terracotta"
+      ],
+      "z_range": [
+        12.03,
+        47.27
+      ],
+      "xy_size": [
+        30.4,
+        34.42
+      ]
+    },
+    {
+      "osm_id": "183993052",
+      "label": "10 London | 183993052 Brettenham House",
+      "vertices": 74996,
+      "faces": 18772,
+      "materials": [
+        "stone",
+        "paving",
+        "trim",
+        "granite_dark",
+        "glass_clear",
+        "shopfront_dark",
+        "pane",
+        "bronze",
+        "window_warm",
+        "gold",
+        "stone_warm",
+        "gravel",
+        "leaf1",
+        "leaf2",
+        "lead",
+        "zinc",
+        "skylight"
+      ],
+      "z_range": [
+        2.22,
+        47.4
+      ],
+      "xy_size": [
+        26.12,
+        108.82
+      ]
+    },
+    {
+      "osm_id": "2335558",
+      "label": "10 London | 2335558 yes",
+      "vertices": 89308,
+      "faces": 22345,
+      "materials": [
+        "granite_dark",
+        "stone",
+        "paving",
+        "pane",
+        "trim",
+        "stone_dark",
+        "stone_warm",
+        "shopfront_dark",
+        "glass_clear",
+        "bronze",
+        "ivory",
+        "iron",
+        "window_warm",
+        "skylight",
+        "slate_dark",
+        "lead",
+        "slate",
+        "zinc",
+        "steel",
+        "terracotta"
+      ],
+      "z_range": [
+        11.95,
+        49.42
+      ],
+      "xy_size": [
+        73.19,
+        76.85
+      ]
+    },
+    {
+      "osm_id": "148523746",
+      "label": "10 London | 148523746 yes",
+      "vertices": 83010,
+      "faces": 20756,
+      "materials": [
+        "stone_warm",
+        "stone",
+        "stone_dark",
+        "granite_dark",
+        "bronze",
+        "shopfront_dark",
+        "glass_clear",
+        "trim",
+        "pane",
+        "iron",
+        "window_warm",
+        "lead",
+        "york",
+        "slate_dark",
+        "skylight",
+        "terracotta",
+        "brick_dark"
+      ],
+      "z_range": [
+        2.22,
+        44.42
+      ],
+      "xy_size": [
+        24.42,
+        32.38
+      ]
+    },
+    {
+      "osm_id": "309558916",
+      "label": "10 London | 309558916 Covington & Burling",
+      "vertices": 92286,
+      "faces": 23106,
+      "materials": [
+        "granite_dark",
+        "stone",
+        "brick_red",
+        "stone_dark",
+        "trim",
+        "stone_warm",
+        "glass_clear",
+        "shopfront_dark",
+        "pane",
+        "ivory",
+        "window_warm",
+        "bronze",
+        "iron",
+        "skylight",
+        "slate_dark",
+        "lead",
+        "zinc",
+        "gravel",
+        "steel",
+        "terracotta"
+      ],
+      "z_range": [
+        10.08,
+        43.92
+      ],
+      "xy_size": [
+        38.83,
+        52.89
+      ]
+    },
+    {
+      "osm_id": "98485737",
+      "label": "10 London | 98485737 yes",
+      "vertices": 96995,
+      "faces": 24240,
+      "materials": [
+        "granite_dark",
+        "stone_dark",
+        "stone",
+        "brick_red",
+        "trim",
+        "window_warm",
+        "ivory",
+        "pane",
+        "timber_dark",
+        "bronze",
+        "iron",
+        "shopfront_dark",
+        "glass_clear",
+        "stone_warm",
+        "gold",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "zinc",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        8.04,
+        31.27
+      ],
+      "xy_size": [
+        37.55,
+        55.65
+      ]
+    },
+    {
+      "osm_id": "244895534",
+      "label": "10 London | 244895534 The Wellington",
+      "vertices": 26694,
+      "faces": 6660,
+      "materials": [
+        "brick_dark",
+        "granite_dark",
+        "brick_red",
+        "terracotta_glazed",
+        "stone_warm",
+        "timber_dark",
+        "shopfront_dark",
+        "window_warm",
+        "gold",
+        "ivory",
+        "iron",
+        "pane",
+        "lamp_glow",
+        "slate_dark",
+        "lead",
+        "copper",
+        "terracotta",
+        "skylight"
+      ],
+      "z_range": [
+        11.79,
+        36.41
+      ],
+      "xy_size": [
+        8.8,
+        20.97
+      ]
+    },
+    {
+      "osm_id": "196659508",
+      "label": "10 London | 196659508 Franco Manca",
+      "vertices": 28290,
+      "faces": 7060,
+      "materials": [
+        "stone_dark",
+        "lead",
+        "stone",
+        "trim",
+        "granite_dark",
+        "stone_warm",
+        "shopfront_dark",
+        "window_warm",
+        "timber_dark",
+        "gold",
+        "iron",
+        "pane",
+        "ivory",
+        "verdigris",
+        "copper",
+        "stock",
+        "slate_dark",
+        "skylight",
+        "terracotta",
+        "steel",
+        "zinc"
+      ],
+      "z_range": [
+        14.92,
+        37.37
+      ],
+      "xy_size": [
+        15.88,
+        12.99
+      ]
+    },
+    {
+      "osm_id": "99952230",
+      "label": "10 London | 99952230 yes",
+      "vertices": 23814,
+      "faces": 5950,
+      "materials": [
+        "umber",
+        "lead",
+        "concrete",
+        "stock",
+        "trim",
+        "granite_dark",
+        "stone",
+        "window_warm",
+        "glass_clear",
+        "shopfront_dark",
+        "bronze",
+        "gold",
+        "timber_dark",
+        "pane",
+        "ivory",
+        "iron",
+        "stone_warm",
+        "stone_dark",
+        "slate_dark",
+        "skylight",
+        "brick",
+        "terracotta",
+        "zinc"
+      ],
+      "z_range": [
+        11.78,
+        37.57
+      ],
+      "xy_size": [
+        12.37,
+        21.45
+      ]
+    },
+    {
+      "osm_id": "1375842872",
+      "label": "10 London | 1375842872 yes",
+      "vertices": 78689,
+      "faces": 19658,
+      "materials": [
+        "brick",
+        "granite_dark",
+        "brick_dark",
+        "stock",
+        "trim",
+        "window_warm",
+        "ivory",
+        "pane",
+        "stone_dark",
+        "smoke",
+        "stone_warm",
+        "brick_red",
+        "stone",
+        "shopfront_dark",
+        "lead",
+        "york",
+        "iron",
+        "glass_clear",
+        "timber_dark",
+        "bronze",
+        "slate_dark",
+        "terracotta",
+        "skylight",
+        "zinc"
+      ],
+      "z_range": [
+        2.86,
+        31.67
+      ],
+      "xy_size": [
+        47.06,
+        101.7
+      ]
+    },
+    {
+      "osm_id": "123314481",
+      "label": "10 London | 123314481 commercial",
+      "vertices": 90655,
+      "faces": 22662,
+      "materials": [
+        "stone_warm",
+        "brick",
+        "granite_dark",
+        "trim",
+        "stone",
+        "pane",
+        "shopfront_dark",
+        "lead",
+        "bronze",
+        "window_warm",
+        "leaf0",
+        "gold",
+        "stone_dark",
+        "slate_dark",
+        "gravel",
+        "glass_clear",
+        "plaza_warm",
+        "lawn",
+        "terracotta",
+        "steel"
+      ],
+      "z_range": [
+        16.45,
+        55.32
+      ],
+      "xy_size": [
+        61.81,
+        49.51
+      ]
+    },
+    {
+      "osm_id": "309585532",
+      "label": "10 London | 309585532 university",
+      "vertices": 73230,
+      "faces": 18329,
+      "materials": [
+        "granite_dark",
+        "concrete",
+        "glass_clear",
+        "shopfront_dark",
+        "pane",
+        "bronze",
+        "stone_dark",
+        "stone_warm",
+        "trim",
+        "window_warm",
+        "smoke",
+        "zinc",
+        "gravel",
+        "felt",
+        "steel",
+        "iron",
+        "skylight"
+      ],
+      "z_range": [
+        12.34,
+        59.75
+      ],
+      "xy_size": [
+        21.38,
+        32.63
+      ]
+    },
+    {
+      "osm_id": "322465230",
+      "label": "10 London | 322465230 Novello",
+      "vertices": 71862,
+      "faces": 17830,
+      "materials": [
+        "stone",
+        "stock",
+        "stone_dark",
+        "granite_dark",
+        "shopfront_dark",
+        "glass_clear",
+        "bronze",
+        "trim",
+        "window_warm",
+        "lead",
+        "gold",
+        "iron",
+        "pane",
+        "ivory",
+        "stone_warm",
+        "timber_dark",
+        "smoke",
+        "slate",
+        "skylight",
+        "brick",
+        "terracotta",
+        "grey",
+        "zinc"
+      ],
+      "z_range": [
+        14.75,
+        40.55
+      ],
+      "xy_size": [
+        47.96,
+        55.09
+      ]
+    },
+    {
+      "osm_id": "484870412",
+      "label": "10 London | 484870412 The Waldorf Hilton, London",
+      "vertices": 100006,
+      "faces": 24940,
+      "materials": [
+        "stone_warm",
+        "brick",
+        "stone",
+        "lead",
+        "granite_dark",
+        "trim",
+        "window_warm",
+        "timber_dark",
+        "pane",
+        "ivory",
+        "iron",
+        "gold",
+        "bronze",
+        "glass_clear",
+        "shopfront_dark",
+        "slate",
+        "slate_dark",
+        "skylight",
+        "terracotta",
+        "zinc"
+      ],
+      "z_range": [
+        15.09,
+        52.57
+      ],
+      "xy_size": [
+        76.63,
+        74.2
+      ]
+    },
+    {
+      "osm_id": "99952332",
+      "label": "10 London | 99952332 Lyceum Tavern",
+      "vertices": 18654,
+      "faces": 4639,
+      "materials": [
+        "stock",
+        "granite_dark",
+        "stone_dark",
+        "timber_dark",
+        "shopfront_dark",
+        "gold",
+        "window_warm",
+        "iron",
+        "lamp_glow",
+        "leaf1",
+        "red",
+        "render_cream",
+        "stone",
+        "trim",
+        "pane",
+        "ivory",
+        "brick_dark",
+        "brick_red",
+        "glass_clear",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "zinc",
+        "steel",
+        "terracotta"
+      ],
+      "z_range": [
+        12.03,
+        30.82
+      ],
+      "xy_size": [
+        9.91,
+        18.39
+      ]
+    },
+    {
+      "osm_id": "148386208",
+      "label": "10 London | 148386208 Aldwych Theatre",
+      "vertices": 67923,
+      "faces": 16903,
+      "materials": [
+        "stock",
+        "granite_dark",
+        "stone_warm",
+        "pane",
+        "ivory",
+        "trim",
+        "stone",
+        "window_warm",
+        "shopfront_dark",
+        "bronze",
+        "gold",
+        "iron",
+        "lead",
+        "lamp_glow",
+        "brick_red",
+        "timber_dark",
+        "slate_dark",
+        "verdigris",
+        "copper",
+        "skylight",
+        "zinc",
+        "terracotta"
+      ],
+      "z_range": [
+        16.17,
+        38.4
+      ],
+      "xy_size": [
+        49.27,
+        57.1
+      ]
+    },
+    {
+      "osm_id": "196657752",
+      "label": "10 London | 196657752 Christopher's",
+      "vertices": 57024,
+      "faces": 14235,
+      "materials": [
+        "stone_dark",
+        "stock",
+        "granite_dark",
+        "stone_warm",
+        "window_warm",
+        "shopfront_dark",
+        "trim",
+        "iron",
+        "render_cream",
+        "ivory",
+        "pane",
+        "timber_dark",
+        "gold",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        15.41,
+        38.67
+      ],
+      "xy_size": [
+        32.57,
+        15.1
+      ]
+    },
+    {
+      "osm_id": "309585529",
+      "label": "10 London | 309585529 university",
+      "vertices": 47598,
+      "faces": 11906,
+      "materials": [
+        "stone_dark",
+        "concrete",
+        "granite_dark",
+        "trim",
+        "glass_clear",
+        "shopfront_dark",
+        "iron",
+        "pane",
+        "window_warm",
+        "glass",
+        "zinc",
+        "red",
+        "bronze",
+        "steel",
+        "gravel",
+        "felt",
+        "skylight"
+      ],
+      "z_range": [
+        12.19,
+        59.8
+      ],
+      "xy_size": [
+        32.83,
+        26.31
+      ]
+    },
+    {
+      "osm_id": "219799643",
+      "label": "10 London | 219799643 Duchess Theatre",
+      "vertices": 24896,
+      "faces": 6246,
+      "materials": [
+        "stone_dark",
+        "granite_dark",
+        "stone",
+        "stone_warm",
+        "trim",
+        "timber_dark",
+        "bronze",
+        "lamp_glow",
+        "window_warm",
+        "gold",
+        "iron",
+        "pane",
+        "glass_clear",
+        "shopfront_dark",
+        "lead",
+        "brick_dark",
+        "stock",
+        "brick",
+        "felt",
+        "zinc",
+        "skylight",
+        "grey",
+        "terracotta"
+      ],
+      "z_range": [
+        15.38,
+        30.94
+      ],
+      "xy_size": [
+        37.04,
+        26.5
+      ]
+    },
+    {
+      "osm_id": "244884785",
+      "label": "10 London | 244884785 The Edgar Wallace",
+      "vertices": 13972,
+      "faces": 3486,
+      "materials": [
+        "brick_dark",
+        "concrete",
+        "granite_dark",
+        "shopfront_dark",
+        "gold",
+        "window_warm",
+        "timber_dark",
+        "lead",
+        "iron",
+        "lamp_glow",
+        "brick_red",
+        "stone_warm",
+        "pane",
+        "ivory",
+        "stock",
+        "slate_dark",
+        "skylight",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        7.95,
+        23.47
+      ],
+      "xy_size": [
+        11.36,
+        10.56
+      ]
+    },
+    {
+      "osm_id": "244884789",
+      "label": "10 London | 244884789 yes",
+      "vertices": 11932,
+      "faces": 2979,
+      "materials": [
+        "brick_dark",
+        "felt",
+        "granite_dark",
+        "shopfront_dark",
+        "gold",
+        "stone_warm",
+        "timber_dark",
+        "window_warm",
+        "ivory",
+        "glass_clear",
+        "lead",
+        "brick",
+        "brick_red",
+        "pane",
+        "iron",
+        "stock",
+        "stone_dark",
+        "trim",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        8.85,
+        25.77
+      ],
+      "xy_size": [
+        11.0,
+        6.03
+      ]
+    },
+    {
+      "osm_id": "244884787",
+      "label": "10 London | 244884787 Your Dental Practice",
+      "vertices": 7372,
+      "faces": 1841,
+      "materials": [
+        "brick_dark",
+        "granite_dark",
+        "render_cream",
+        "stone_warm",
+        "window_warm",
+        "ivory",
+        "iron",
+        "shopfront_dark",
+        "timber_dark",
+        "gold",
+        "brick",
+        "brick_red",
+        "pane",
+        "lead",
+        "slate_dark",
+        "terracotta",
+        "skylight"
+      ],
+      "z_range": [
+        9.12,
+        27.74
+      ],
+      "xy_size": [
+        10.73,
+        6.19
+      ]
+    },
+    {
+      "osm_id": "244884782",
+      "label": "10 London | 244884782 office",
+      "vertices": 11790,
+      "faces": 2948,
+      "materials": [
+        "brick_dark",
+        "granite_dark",
+        "stone_warm",
+        "timber_dark",
+        "shopfront_dark",
+        "window_warm",
+        "gold",
+        "ivory",
+        "bronze",
+        "iron",
+        "pane",
+        "brick_red",
+        "stock",
+        "trim",
+        "slate_dark",
+        "lead",
+        "terracotta",
+        "skylight",
+        "zinc"
+      ],
+      "z_range": [
+        8.33,
+        25.35
+      ],
+      "xy_size": [
+        12.54,
+        6.13
+      ]
+    },
+    {
+      "osm_id": "244884791",
+      "label": "10 London | 244884791 yes",
+      "vertices": 13438,
+      "faces": 3353,
+      "materials": [
+        "brick_dark",
+        "felt",
+        "granite_dark",
+        "render_cream",
+        "stone_warm",
+        "shopfront_dark",
+        "timber_dark",
+        "gold",
+        "ivory",
+        "window_warm",
+        "brick_red",
+        "iron",
+        "brick",
+        "pane",
+        "lead",
+        "stock",
+        "stone_dark",
+        "trim",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        8.54,
+        23.59
+      ],
+      "xy_size": [
+        12.79,
+        6.52
+      ]
+    },
+    {
+      "osm_id": "428744489",
+      "label": "10 London | 428744489 Temple Brew House",
+      "vertices": 18724,
+      "faces": 4667,
+      "materials": [
+        "brick_red",
+        "granite_dark",
+        "stone_warm",
+        "timber_dark",
+        "window_warm",
+        "ivory",
+        "stone",
+        "shopfront_dark",
+        "gold",
+        "iron",
+        "bronze",
+        "lamp_glow",
+        "pane",
+        "lead",
+        "stock",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        9.32,
+        30.32
+      ],
+      "xy_size": [
+        12.16,
+        15.84
+      ]
+    },
+    {
+      "osm_id": "1270930376",
+      "label": "10 London | 1270930376 National Trust (London offices)",
+      "vertices": 77900,
+      "faces": 19466,
+      "materials": [
+        "stock",
+        "granite_dark",
+        "stone_dark",
+        "stone",
+        "trim",
+        "brick_red",
+        "pane",
+        "shopfront_dark",
+        "window_warm",
+        "iron",
+        "ivory",
+        "stone_warm",
+        "brick_dark",
+        "bronze",
+        "gold",
+        "lamp_glow",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "deck",
+        "glass_clear",
+        "leaf2",
+        "gravel",
+        "zinc",
+        "steel",
+        "grey",
+        "terracotta"
+      ],
+      "z_range": [
+        1.83,
+        30.32
+      ],
+      "xy_size": [
+        44.2,
+        23.07
+      ]
+    },
+    {
+      "osm_id": "161420166",
+      "label": "10 London | 161420166 Brunel the Sandwich Shop",
+      "vertices": 16432,
+      "faces": 4106,
+      "materials": [
+        "brick_dark",
+        "concrete",
+        "granite_dark",
+        "shopfront_dark",
+        "gold",
+        "window_warm",
+        "ivory",
+        "lead",
+        "brick_red",
+        "stone_warm",
+        "pane",
+        "stock",
+        "timber_dark",
+        "iron",
+        "lamp_glow",
+        "slate_dark",
+        "skylight",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        10.65,
+        27.82
+      ],
+      "xy_size": [
+        7.63,
+        7.72
+      ]
+    },
+    {
+      "osm_id": "244884781",
+      "label": "10 London | 244884781 Daly's Wine Bar",
+      "vertices": 22020,
+      "faces": 5500,
+      "materials": [
+        "stone_dark",
+        "concrete",
+        "granite_dark",
+        "timber_dark",
+        "gold",
+        "shopfront_dark",
+        "window_warm",
+        "lead",
+        "sand",
+        "stone_warm",
+        "pane",
+        "ivory",
+        "iron",
+        "lamp_glow",
+        "stock",
+        "slate_dark",
+        "skylight",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        10.04,
+        29.42
+      ],
+      "xy_size": [
+        13.51,
+        11.47
+      ]
+    },
+    {
+      "osm_id": "161487163",
+      "label": "10 London | 161487163 yes",
+      "vertices": 101546,
+      "faces": 25399,
+      "materials": [
+        "stock",
+        "paving",
+        "granite_dark",
+        "stone_dark",
+        "stone_warm",
+        "shopfront_dark",
+        "trim",
+        "stone",
+        "pane",
+        "iron",
+        "window_warm",
+        "glass_clear",
+        "bronze",
+        "zinc",
+        "gravel",
+        "lead",
+        "slate_dark",
+        "steel",
+        "skylight"
+      ],
+      "z_range": [
+        7.64,
+        43.4
+      ],
+      "xy_size": [
+        32.97,
+        24.11
+      ]
+    },
+    {
+      "osm_id": "98479924",
+      "label": "10 London | 98479924 Institution of Engineering and Techno",
+      "vertices": 104864,
+      "faces": 26181,
+      "materials": [
+        "stone_dark",
+        "lead",
+        "granite_dark",
+        "stone",
+        "stone_warm",
+        "brick_red",
+        "trim",
+        "pane",
+        "ivory",
+        "iron",
+        "window_warm",
+        "bronze",
+        "gold",
+        "brick",
+        "steel",
+        "glass_clear",
+        "slate_dark",
+        "deck",
+        "zinc",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        1.58,
+        28.82
+      ],
+      "xy_size": [
+        44.54,
+        44.32
+      ]
+    },
+    {
+      "osm_id": "99952321",
+      "label": "10 London | 99952321 yes",
+      "vertices": 60833,
+      "faces": 15202,
+      "materials": [
+        "stock",
+        "granite_dark",
+        "stone_dark",
+        "shopfront_dark",
+        "stone",
+        "trim",
+        "glass",
+        "bronze",
+        "window_warm",
+        "render_cream",
+        "pane",
+        "ivory",
+        "iron",
+        "glass_clear",
+        "timber_dark",
+        "gold",
+        "brick",
+        "brick_dark",
+        "brick_red",
+        "slate_dark",
+        "lead",
+        "york",
+        "steel",
+        "gravel",
+        "soil",
+        "leaf2",
+        "zinc",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        11.92,
+        37.05
+      ],
+      "xy_size": [
+        33.78,
+        19.95
+      ]
+    },
+    {
+      "osm_id": "670920470",
+      "label": "10 London | 670920470 Yori",
+      "vertices": 4212,
+      "faces": 1050,
+      "materials": [
+        "brick_dark",
+        "concrete",
+        "stock",
+        "stone_warm",
+        "granite_dark",
+        "shopfront_dark",
+        "gold",
+        "timber_dark",
+        "window_warm",
+        "lead",
+        "iron",
+        "lamp_glow",
+        "pane",
+        "ivory",
+        "brick_red",
+        "slate_dark",
+        "skylight",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        15.54,
+        35.97
+      ],
+      "xy_size": [
+        9.86,
+        7.1
+      ]
+    },
+    {
+      "osm_id": "309585526",
+      "label": "10 London | 309585526 university",
+      "vertices": 85476,
+      "faces": 21379,
+      "materials": [
+        "stone_dark",
+        "concrete",
+        "granite_dark",
+        "window_warm",
+        "shopfront_dark",
+        "bronze",
+        "pane",
+        "glass_clear",
+        "stone_warm",
+        "red",
+        "zinc",
+        "trim",
+        "smoke",
+        "iron",
+        "gravel",
+        "felt",
+        "steel",
+        "skylight"
+      ],
+      "z_range": [
+        10.04,
+        59.2
+      ],
+      "xy_size": [
+        22.38,
+        34.34
+      ]
+    },
+    {
+      "osm_id": "27163672",
+      "label": "10 London | 27163672 Lyceum Theatre",
+      "vertices": 95700,
+      "faces": 23747,
+      "materials": [
+        "stone_dark",
+        "lead",
+        "granite_dark",
+        "stone",
+        "trim",
+        "stone_warm",
+        "render_cream",
+        "shopfront_dark",
+        "window_warm",
+        "timber_dark",
+        "gold",
+        "ivory",
+        "pane",
+        "iron",
+        "glass_clear",
+        "slate_dark",
+        "stock",
+        "brick",
+        "skylight",
+        "steel",
+        "zinc",
+        "terracotta"
+      ],
+      "z_range": [
+        10.92,
+        39.55
+      ],
+      "xy_size": [
+        64.14,
+        42.75
+      ]
+    },
+    {
+      "osm_id": "244884783",
+      "label": "10 London | 244884783 Sykes & Son Limited",
+      "vertices": 13194,
+      "faces": 3295,
+      "materials": [
+        "brick_dark",
+        "felt",
+        "stock",
+        "stone_warm",
+        "granite_dark",
+        "brick",
+        "ivory",
+        "timber_dark",
+        "shopfront_dark",
+        "gold",
+        "window_warm",
+        "lead",
+        "brick_red",
+        "iron",
+        "pane",
+        "stone_dark",
+        "trim",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        7.22,
+        23.99
+      ],
+      "xy_size": [
+        7.02,
+        10.36
+      ]
+    },
+    {
+      "osm_id": "196657754",
+      "label": "10 London | 196657754 yes",
+      "vertices": 7570,
+      "faces": 1889,
+      "materials": [
+        "stone_dark",
+        "stock",
+        "granite_dark",
+        "shopfront_dark",
+        "timber_dark",
+        "gold",
+        "window_warm",
+        "ivory",
+        "trim",
+        "render_cream",
+        "iron",
+        "pane",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        15.52,
+        36.21
+      ],
+      "xy_size": [
+        12.34,
+        7.86
+      ]
+    },
+    {
+      "osm_id": "161420159",
+      "label": "10 London | 161420159 BK News",
+      "vertices": 12250,
+      "faces": 3061,
+      "materials": [
+        "brick_dark",
+        "concrete",
+        "stock",
+        "stone_warm",
+        "timber_dark",
+        "pane",
+        "ivory",
+        "iron",
+        "granite_dark",
+        "shopfront_dark",
+        "gold",
+        "window_warm",
+        "lead",
+        "brick_red",
+        "slate_dark",
+        "skylight",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        10.6,
+        28.12
+      ],
+      "xy_size": [
+        7.18,
+        7.42
+      ]
+    },
+    {
+      "osm_id": "670920485",
+      "label": "10 London | 670920485 yes",
+      "vertices": 12689,
+      "faces": 3167,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "trim",
+        "shopfront_dark",
+        "timber_dark",
+        "window_warm",
+        "gold",
+        "lead",
+        "ivory",
+        "iron",
+        "pane",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        15.75,
+        35.89
+      ],
+      "xy_size": [
+        8.79,
+        6.64
+      ]
+    },
+    {
+      "osm_id": "670986547",
+      "label": "10 London | 670986547 commercial",
+      "vertices": 37810,
+      "faces": 9440,
+      "materials": [
+        "stock",
+        "stone_warm",
+        "granite_dark",
+        "stone_dark",
+        "stone",
+        "shopfront_dark",
+        "window_warm",
+        "trim",
+        "iron",
+        "glass_clear",
+        "pane",
+        "ivory",
+        "bronze",
+        "gold",
+        "slate_dark",
+        "lead",
+        "zinc",
+        "concrete",
+        "gravel",
+        "steel",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        16.07,
+        51.07
+      ],
+      "xy_size": [
+        32.63,
+        13.73
+      ]
+    },
+    {
+      "osm_id": "196659509",
+      "label": "10 London | 196659509 Band:",
+      "vertices": 7225,
+      "faces": 1805,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "trim",
+        "pane",
+        "ivory",
+        "brick_red",
+        "shopfront_dark",
+        "timber_dark",
+        "window_warm",
+        "gold",
+        "lead",
+        "iron",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        15.65,
+        33.45
+      ],
+      "xy_size": [
+        6.91,
+        15.44
+      ]
+    },
+    {
+      "osm_id": "244884790",
+      "label": "10 London | 244884790 yes",
+      "vertices": 13932,
+      "faces": 3477,
+      "materials": [
+        "brick_dark",
+        "felt",
+        "stock",
+        "stone_warm",
+        "granite_dark",
+        "brick",
+        "shopfront_dark",
+        "timber_dark",
+        "gold",
+        "ivory",
+        "window_warm",
+        "brick_red",
+        "iron",
+        "pane",
+        "lead",
+        "stone_dark",
+        "trim",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        7.3,
+        24.22
+      ],
+      "xy_size": [
+        5.89,
+        6.42
+      ]
+    },
+    {
+      "osm_id": "99952348",
+      "label": "10 London | 99952348 Campagne + Fromage",
+      "vertices": 14390,
+      "faces": 3595,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "shopfront_dark",
+        "trim",
+        "timber_dark",
+        "window_warm",
+        "iron",
+        "gold",
+        "brick_red",
+        "stone_warm",
+        "ivory",
+        "pane",
+        "slate_dark",
+        "lead",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        15.7,
+        35.67
+      ],
+      "xy_size": [
+        14.74,
+        8.56
+      ]
+    },
+    {
+      "osm_id": "670350843",
+      "label": "10 London | 670350843 Viola's Food & Wine",
+      "vertices": 6484,
+      "faces": 1616,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "trim",
+        "shopfront_dark",
+        "timber_dark",
+        "gold",
+        "window_warm",
+        "ivory",
+        "lead",
+        "red",
+        "iron",
+        "brick_red",
+        "pane",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        15.83,
+        32.0
+      ],
+      "xy_size": [
+        8.02,
+        14.52
+      ]
+    },
+    {
+      "osm_id": "161420189",
+      "label": "10 London | 161420189 The George",
+      "vertices": 24208,
+      "faces": 5968,
+      "materials": [
+        "granite_dark",
+        "shopfront_dark",
+        "timber_dark",
+        "pane",
+        "bronze",
+        "window_warm",
+        "gold",
+        "smoke",
+        "ivory",
+        "stone_warm",
+        "leaf1",
+        "leaf2",
+        "leaf0",
+        "lamp_glow",
+        "glass",
+        "glass_clear",
+        "iron",
+        "render_cream",
+        "slate_dark",
+        "stone_dark",
+        "lead",
+        "chalk",
+        "stock",
+        "trim",
+        "brick_red",
+        "brick_dark",
+        "brick",
+        "slate",
+        "zinc",
+        "skylight",
+        "terracotta",
+        "terracotta_glazed"
+      ],
+      "z_range": [
+        9.55,
+        28.01
+      ],
+      "xy_size": [
+        11.47,
+        25.68
+      ]
+    },
+    {
+      "osm_id": "485346082",
+      "label": "10 London | 485346082 apartments",
+      "vertices": 27193,
+      "faces": 6797,
+      "materials": [
+        "granite_dark",
+        "brick_dark",
+        "ivory",
+        "trim",
+        "pane",
+        "stone_warm",
+        "brick_red",
+        "glass",
+        "smoke",
+        "stone_dark",
+        "timber_dark",
+        "stone",
+        "bronze",
+        "gold",
+        "brick",
+        "glass_clear",
+        "iron",
+        "lead",
+        "concrete",
+        "slate_dark",
+        "slate",
+        "zinc",
+        "terracotta",
+        "york",
+        "stock",
+        "skylight",
+        "steel"
+      ],
+      "z_range": [
+        2.91,
+        32.43
+      ],
+      "xy_size": [
+        19.9,
+        26.39
+      ]
+    },
+    {
+      "osm_id": "244884788",
+      "label": "10 London | 244884788 yes",
+      "vertices": 55799,
+      "faces": 13949,
+      "materials": [
+        "stone_warm",
+        "granite_dark",
+        "stone_dark",
+        "shopfront_dark",
+        "window_warm",
+        "ivory",
+        "brick_red",
+        "iron",
+        "timber_dark",
+        "gold",
+        "brick",
+        "pane",
+        "stock",
+        "trim",
+        "york",
+        "felt",
+        "lead",
+        "skylight",
+        "slate_dark",
+        "terracotta"
+      ],
+      "z_range": [
+        8.03,
+        27.19
+      ],
+      "xy_size": [
+        22.32,
+        25.9
+      ]
+    },
+    {
+      "osm_id": "98485772",
+      "label": "10 London | 98485772 residential",
+      "vertices": 102678,
+      "faces": 25618,
+      "materials": [
+        "stone_dark",
+        "trim",
+        "sand",
+        "ivory",
+        "pane",
+        "stone_warm",
+        "stone",
+        "stock",
+        "azure",
+        "smoke",
+        "window_warm",
+        "shopfront_dark",
+        "timber_dark",
+        "bronze",
+        "gold",
+        "glass",
+        "iron",
+        "umber",
+        "brick",
+        "brick_red",
+        "brick_dark",
+        "lead",
+        "zinc",
+        "felt",
+        "slate",
+        "slate_dark",
+        "york",
+        "cobble",
+        "paving",
+        "gravel",
+        "skylight",
+        "terracotta_glazed"
+      ],
+      "z_range": [
+        1.73,
+        29.56
+      ],
+      "xy_size": [
+        35.65,
+        105.79
+      ]
+    },
+    {
+      "osm_id": "196657751",
+      "label": "10 London | 196657751 yes",
+      "vertices": 5769,
+      "faces": 1441,
+      "materials": [
+        "granite_dark",
+        "stone_dark",
+        "stone_warm",
+        "shopfront_dark",
+        "bronze",
+        "timber_dark",
+        "iron",
+        "gold",
+        "trim",
+        "render_cream",
+        "window_warm",
+        "stock",
+        "ivory",
+        "pane",
+        "glass",
+        "brick_red",
+        "lead",
+        "slate_dark",
+        "slate",
+        "skylight",
+        "brick",
+        "zinc"
+      ],
+      "z_range": [
+        16.0,
+        35.4
+      ],
+      "xy_size": [
+        12.84,
+        3.84
+      ]
+    },
+    {
+      "osm_id": "196657756",
+      "label": "10 London | 196657756 yes",
+      "vertices": 16381,
+      "faces": 4021,
+      "materials": [
+        "granite_dark",
+        "shopfront_dark",
+        "gold",
+        "window_warm",
+        "glass",
+        "smoke",
+        "bronze",
+        "timber_dark",
+        "pane",
+        "render_cream",
+        "ivory",
+        "trim",
+        "sand",
+        "stock",
+        "iron",
+        "stone_dark",
+        "stone_warm",
+        "azure",
+        "brick_dark",
+        "slate",
+        "lead",
+        "zinc",
+        "felt",
+        "slate_dark",
+        "skylight",
+        "terracotta"
+      ],
+      "z_range": [
+        15.88,
+        33.95
+      ],
+      "xy_size": [
+        14.82,
+        15.94
+      ]
+    },
+    {
+      "osm_id": "99952327",
+      "label": "10 London | 99952327 Be At One",
+      "vertices": 20272,
+      "faces": 5262,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "shopfront_dark",
+        "iron",
+        "stone_dark",
+        "gold",
+        "pane",
+        "bronze",
+        "smoke",
+        "lead",
+        "stone",
+        "ivory",
+        "stone_warm",
+        "window_warm",
+        "timber_dark",
+        "brick",
+        "render_cream",
+        "glass",
+        "azure",
+        "felt",
+        "zinc",
+        "skylight",
+        "terracotta",
+        "steel"
+      ],
+      "z_range": [
+        15.07,
+        34.47
+      ],
+      "xy_size": [
+        15.2,
+        9.28
+      ]
+    },
+    {
+      "osm_id": "148386198",
+      "label": "10 London | 148386198 Aram",
+      "vertices": 37763,
+      "faces": 9582,
+      "materials": [
+        "concrete",
+        "stone",
+        "shopfront_dark",
+        "glass",
+        "bronze",
+        "trim",
+        "sand",
+        "stone_warm",
+        "lamp_glow",
+        "iron",
+        "steel",
+        "ivory",
+        "verdigris",
+        "pane",
+        "stone_dark",
+        "smoke",
+        "ochre",
+        "chalk",
+        "red",
+        "felt",
+        "gravel",
+        "stock",
+        "brick",
+        "zinc",
+        "lead",
+        "skylight",
+        "glass_clear",
+        "brick_dark",
+        "slate_dark",
+        "granite_dark",
+        "brick_red",
+        "umber",
+        "slate",
+        "roof_pale",
+        "grey"
+      ],
+      "z_range": [
+        17.03,
+        38.37
+      ],
+      "xy_size": [
+        33.09,
+        29.71
+      ]
+    },
+    {
+      "osm_id": "244884784",
+      "label": "10 London | 244884784 The Devereux",
+      "vertices": 30332,
+      "faces": 7581,
+      "materials": [
+        "brick_dark",
+        "felt",
+        "stone_dark",
+        "stock",
+        "trim",
+        "pane",
+        "ivory",
+        "stone_warm",
+        "brick",
+        "timber_dark",
+        "iron",
+        "lead",
+        "shopfront_dark",
+        "sand",
+        "chalk",
+        "gold",
+        "window_warm",
+        "leaf0",
+        "leaf2",
+        "render_cream",
+        "brick_red",
+        "lamp_glow",
+        "slate_dark",
+        "skylight",
+        "zinc",
+        "terracotta"
+      ],
+      "z_range": [
+        7.41,
+        23.19
+      ],
+      "xy_size": [
+        14.07,
+        14.94
+      ]
+    },
+    {
+      "osm_id": "196657749",
+      "label": "10 London | 196657749 Aguamiel",
+      "vertices": 11237,
+      "faces": 2795,
+      "materials": [
+        "granite_dark",
+        "red",
+        "brick_dark",
+        "render_cream",
+        "terracotta_glazed",
+        "timber_dark",
+        "stone_warm",
+        "gold",
+        "stone_dark",
+        "window_warm",
+        "smoke",
+        "bronze",
+        "glass",
+        "iron",
+        "ivory",
+        "stock",
+        "trim",
+        "pane",
+        "brick",
+        "shopfront_dark",
+        "lead",
+        "skylight",
+        "felt",
+        "slate_dark",
+        "zinc",
+        "slate",
+        "terracotta",
+        "umber"
+      ],
+      "z_range": [
+        16.06,
+        35.6
+      ],
+      "xy_size": [
+        16.5,
+        7.67
+      ]
+    },
+    {
+      "osm_id": "181939031",
+      "label": "10 London | 181939031 office",
+      "vertices": 89518,
+      "faces": 22385,
+      "materials": [
+        "granite_dark",
+        "stone",
+        "trim",
+        "stone_dark",
+        "shopfront_dark",
+        "glass_clear",
+        "pane",
+        "bronze",
+        "window_warm",
+        "ivory",
+        "iron",
+        "stone_warm",
+        "lead",
+        "stock",
+        "timber_dark",
+        "gold",
+        "skylight",
+        "concrete",
+        "slate_dark",
+        "slate",
+        "zinc",
+        "gravel",
+        "terracotta"
+      ],
+      "z_range": [
+        15.99,
+        53.25
+      ],
+      "xy_size": [
+        33.77,
+        40.92
+      ]
+    },
+    {
+      "osm_id": "485346071",
+      "label": "10 London | 485346071 commercial",
+      "vertices": 15040,
+      "faces": 3729,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "stone_dark",
+        "brick_dark",
+        "timber_dark",
+        "bronze",
+        "steel",
+        "shopfront_dark",
+        "smoke",
+        "brick_red",
+        "stone_warm",
+        "glass",
+        "trim",
+        "lead",
+        "iron",
+        "stone",
+        "window_warm",
+        "ivory",
+        "gold",
+        "glass_clear",
+        "azure",
+        "pane",
+        "zinc",
+        "slate_dark",
+        "skylight",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        8.65,
+        29.09
+      ],
+      "xy_size": [
+        8.96,
+        17.56
+      ]
+    },
+    {
+      "osm_id": "161420157",
+      "label": "10 London | 161420157 Soho Coffee Co.",
+      "vertices": 17042,
+      "faces": 4237,
+      "materials": [
+        "concrete",
+        "granite_dark",
+        "stone_warm",
+        "trim",
+        "shopfront_dark",
+        "window_warm",
+        "ivory",
+        "pane",
+        "smoke",
+        "stone",
+        "glass",
+        "stock",
+        "stone_dark",
+        "timber_dark",
+        "glass_clear",
+        "bronze",
+        "gold",
+        "brick",
+        "render_cream",
+        "iron",
+        "lead",
+        "slate_dark",
+        "zinc",
+        "felt",
+        "skylight",
+        "steel"
+      ],
+      "z_range": [
+        10.32,
+        36.73
+      ],
+      "xy_size": [
+        12.73,
+        17.2
+      ]
+    },
+    {
+      "osm_id": "196657757",
+      "label": "10 London | 196657757 yes",
+      "vertices": 8802,
+      "faces": 2157,
+      "materials": [
+        "granite_dark",
+        "stone_dark",
+        "shopfront_dark",
+        "iron",
+        "smoke",
+        "steel",
+        "zinc",
+        "bronze",
+        "stock",
+        "sand",
+        "chalk",
+        "glass_clear",
+        "glass",
+        "skylight",
+        "lead",
+        "ivory",
+        "timber_dark",
+        "pane",
+        "trim",
+        "slate_dark",
+        "soil",
+        "leaf0",
+        "leaf3",
+        "leaf1",
+        "umber",
+        "slate",
+        "stone",
+        "brick",
+        "terracotta"
+      ],
+      "z_range": [
+        16.27,
+        34.61
+      ],
+      "xy_size": [
+        7.74,
+        11.47
+      ]
+    },
+    {
+      "osm_id": "99952271",
+      "label": "10 London | 99952271 yes",
+      "vertices": 8616,
+      "faces": 2115,
+      "materials": [
+        "granite_dark",
+        "lead",
+        "stone_dark",
+        "slate",
+        "stock",
+        "umber",
+        "terracotta",
+        "iron",
+        "zinc",
+        "skylight",
+        "azure",
+        "slate_dark",
+        "pane",
+        "glass",
+        "smoke",
+        "gold",
+        "bronze",
+        "shopfront_dark",
+        "steel",
+        "sand",
+        "stone",
+        "ivory",
+        "render_cream",
+        "trim",
+        "glass_clear",
+        "timber_dark"
+      ],
+      "z_range": [
+        14.99,
+        31.29
+      ],
+      "xy_size": [
+        7.58,
+        9.34
+      ]
+    },
+    {
+      "osm_id": "1374681344",
+      "label": "10 London | 1374681344 commercial",
+      "vertices": 5616,
+      "faces": 1400,
+      "materials": [
+        "concrete",
+        "granite_dark",
+        "shopfront_dark",
+        "stone_dark",
+        "bronze",
+        "timber_dark",
+        "glass",
+        "glass_clear",
+        "york",
+        "gold",
+        "iron",
+        "window_warm",
+        "lead",
+        "stock",
+        "stone_warm",
+        "ivory",
+        "pane",
+        "brick",
+        "terracotta_glazed",
+        "zinc",
+        "skylight",
+        "slate_dark",
+        "slate",
+        "brick_dark",
+        "terracotta"
+      ],
+      "z_range": [
+        8.18,
+        26.49
+      ],
+      "xy_size": [
+        6.03,
+        13.8
+      ]
+    },
+    {
+      "osm_id": "81071475",
+      "label": "10 London | 81071475 residential",
+      "vertices": 42240,
+      "faces": 10527,
+      "materials": [
+        "brick",
+        "stone_dark",
+        "stone_warm",
+        "timber_dark",
+        "bronze",
+        "gold",
+        "ivory",
+        "window_warm",
+        "trim",
+        "stone",
+        "brick_dark",
+        "pane",
+        "brick_red",
+        "glass_clear",
+        "iron",
+        "smoke",
+        "york",
+        "slate",
+        "slate_dark",
+        "lead",
+        "terracotta"
+      ],
+      "z_range": [
+        16.64,
+        35.5
+      ],
+      "xy_size": [
+        35.66,
+        32.46
+      ]
+    },
+    {
+      "osm_id": "196657758",
+      "label": "10 London | 196657758 yes",
+      "vertices": 21194,
+      "faces": 5253,
+      "materials": [
+        "granite_dark",
+        "stock",
+        "stone_dark",
+        "shopfront_dark",
+        "window_warm",
+        "ivory",
+        "timber_dark",
+        "bronze",
+        "gold",
+        "trim",
+        "umber",
+        "render_cream",
+        "brick_dark",
+        "stone_warm",
+        "glass",
+        "iron",
+        "brick",
+        "brick_red",
+        "pane",
+        "lead",
+        "zinc",
+        "slate_dark",
+        "skylight",
+        "terracotta",
+        "terracotta_glazed"
+      ],
+      "z_range": [
+        16.26,
+        34.33
+      ],
+      "xy_size": [
+        8.43,
+        11.27
+      ]
+    }
+  ]
+}

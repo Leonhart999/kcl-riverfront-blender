@@ -1,0 +1,328 @@
+{
+  "rank": 62,
+  "osm_id": "148386198",
+  "label": "10 London | 148386198 Aram",
+  "zip_key": "mesh/358.json",
+  "dist_from_kcl_m": 285.4,
+  "center_xy": [
+    -49.93,
+    347.5
+  ],
+  "lat_lon": [
+    51.513442,
+    -0.11879
+  ],
+  "osm_tags": {
+    "building": "retail",
+    "building:levels": "5",
+    "name": "Aram"
+  },
+  "nearby_streets": [
+    "Drury Lane",
+    "Kean Street",
+    "Tavistock Street"
+  ],
+  "orig_faces": 209,
+  "z_current_min": 18.17,
+  "z_current_max": 38.16,
+  "z_ground_min": 18.53,
+  "z_ground_max": 19.51,
+  "z_ground_avg": 19.0,
+  "lidar_p50": 36.43,
+  "lidar_p75": 37.27,
+  "lidar_p95": 38.33,
+  "polygons": [
+    {
+      "area": 494.76,
+      "exterior": [
+        [
+          -66.116,
+          342.78
+        ],
+        [
+          -59.864,
+          333.603
+        ],
+        [
+          -57.504,
+          332.845
+        ],
+        [
+          -43.089,
+          342.89
+        ],
+        [
+          -34.046,
+          349.415
+        ],
+        [
+          -33.751,
+          361.753
+        ],
+        [
+          -50.344,
+          362.23
+        ],
+        [
+          -50.192,
+          358.347
+        ],
+        [
+          -52.699,
+          356.752
+        ],
+        [
+          -50.358,
+          353.243
+        ],
+        [
+          -66.116,
+          342.78
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -66.116,
+            342.78
+          ],
+          "p1": [
+            -59.864,
+            333.603
+          ],
+          "length": 11.104,
+          "dir": [
+            0.56303,
+            -0.82644
+          ],
+          "normal": [
+            -0.82644,
+            -0.56303
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Drury Lane",
+          "street_dist": 1.01,
+          "z_ground_0": 19.114,
+          "z_ground_1": 18.606
+        },
+        {
+          "p0": [
+            -59.864,
+            333.603
+          ],
+          "p1": [
+            -57.504,
+            332.845
+          ],
+          "length": 2.479,
+          "dir": [
+            0.9521,
+            -0.3058
+          ],
+          "normal": [
+            -0.3058,
+            -0.9521
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Drury Lane",
+          "street_dist": 1.43,
+          "z_ground_0": 18.606,
+          "z_ground_1": 18.529
+        },
+        {
+          "p0": [
+            -57.504,
+            332.845
+          ],
+          "p1": [
+            -43.089,
+            342.89
+          ],
+          "length": 17.57,
+          "dir": [
+            0.82045,
+            0.57172
+          ],
+          "normal": [
+            0.57172,
+            -0.82045
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 7.17,
+          "z_ground_0": 18.529,
+          "z_ground_1": 18.608
+        },
+        {
+          "p0": [
+            -43.089,
+            342.89
+          ],
+          "p1": [
+            -34.046,
+            349.415
+          ],
+          "length": 11.151,
+          "dir": [
+            0.81094,
+            0.58513
+          ],
+          "normal": [
+            0.58513,
+            -0.81094
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 7.09,
+          "z_ground_0": 18.608,
+          "z_ground_1": 18.631
+        },
+        {
+          "p0": [
+            -34.046,
+            349.415
+          ],
+          "p1": [
+            -33.751,
+            361.753
+          ],
+          "length": 12.342,
+          "dir": [
+            0.0239,
+            0.99971
+          ],
+          "normal": [
+            0.99971,
+            -0.0239
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 6.46,
+          "z_ground_0": 18.631,
+          "z_ground_1": 18.796
+        },
+        {
+          "p0": [
+            -33.751,
+            361.753
+          ],
+          "p1": [
+            -50.344,
+            362.23
+          ],
+          "length": 16.6,
+          "dir": [
+            -0.99959,
+            0.02874
+          ],
+          "normal": [
+            0.02874,
+            0.99959
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Kean Street",
+          "street_dist": 14.68,
+          "z_ground_0": 18.796,
+          "z_ground_1": 19.512
+        },
+        {
+          "p0": [
+            -50.344,
+            362.23
+          ],
+          "p1": [
+            -50.192,
+            358.347
+          ],
+          "length": 3.886,
+          "dir": [
+            0.03912,
+            -0.99923
+          ],
+          "normal": [
+            -0.99923,
+            -0.03912
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 22.88,
+          "z_ground_0": 19.512,
+          "z_ground_1": 19.426
+        },
+        {
+          "p0": [
+            -50.192,
+            358.347
+          ],
+          "p1": [
+            -52.699,
+            356.752
+          ],
+          "length": 2.971,
+          "dir": [
+            -0.84372,
+            -0.53679
+          ],
+          "normal": [
+            -0.53679,
+            0.84372
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Drury Lane",
+          "street_dist": 21.69,
+          "z_ground_0": 19.426,
+          "z_ground_1": 19.469
+        },
+        {
+          "p0": [
+            -52.699,
+            356.752
+          ],
+          "p1": [
+            -50.358,
+            353.243
+          ],
+          "length": 4.218,
+          "dir": [
+            0.55497,
+            -0.83187
+          ],
+          "normal": [
+            -0.83187,
+            -0.55497
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Drury Lane",
+          "street_dist": 20.13,
+          "z_ground_0": 19.469,
+          "z_ground_1": 19.276
+        },
+        {
+          "p0": [
+            -50.358,
+            353.243
+          ],
+          "p1": [
+            -66.116,
+            342.78
+          ],
+          "length": 18.915,
+          "dir": [
+            -0.83308,
+            -0.55315
+          ],
+          "normal": [
+            -0.55315,
+            0.83308
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Drury Lane",
+          "street_dist": 10.61,
+          "z_ground_0": 19.276,
+          "z_ground_1": 19.114
+        }
+      ]
+    }
+  ]
+}

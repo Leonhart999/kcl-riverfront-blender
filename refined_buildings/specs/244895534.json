@@ -1,0 +1,195 @@
+{
+  "rank": 18,
+  "osm_id": "244895534",
+  "label": "10 London | 244895534 The Wellington",
+  "zip_key": "mesh/531.json",
+  "dist_from_kcl_m": 239.1,
+  "center_xy": [
+    -188.13,
+    160.8
+  ],
+  "lat_lon": [
+    51.511405,
+    -0.11953
+  ],
+  "osm_tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "building:levels": "5",
+    "building:material": "brick",
+    "level": "0",
+    "name": "The Wellington",
+    "roof:levels": "1"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Lancaster Place",
+    "Savoy Place",
+    "Savoy Street",
+    "Strand",
+    "Strand Underpass"
+  ],
+  "orig_faces": 80,
+  "z_current_min": 12.03,
+  "z_current_max": 35.03,
+  "z_ground_min": 12.39,
+  "z_ground_max": 13.61,
+  "z_ground_avg": 12.83,
+  "lidar_p50": 33.91,
+  "lidar_p75": 35.32,
+  "lidar_p95": 36.31,
+  "polygons": [
+    {
+      "area": 111.29,
+      "exterior": [
+        [
+          -192.234,
+          170.265
+        ],
+        [
+          -189.972,
+          150.629
+        ],
+        [
+          -185.012,
+          151.523
+        ],
+        [
+          -184.117,
+          153.803
+        ],
+        [
+          -187.149,
+          171.031
+        ],
+        [
+          -192.234,
+          170.265
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -192.234,
+            170.265
+          ],
+          "p1": [
+            -189.972,
+            150.629
+          ],
+          "length": 19.766,
+          "dir": [
+            0.11444,
+            -0.99343
+          ],
+          "normal": [
+            -0.99343,
+            -0.11444
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 10.86,
+          "z_ground_0": 13.606,
+          "z_ground_1": 12.787
+        },
+        {
+          "p0": [
+            -189.972,
+            150.629
+          ],
+          "p1": [
+            -185.012,
+            151.523
+          ],
+          "length": 5.04,
+          "dir": [
+            0.98414,
+            0.17738
+          ],
+          "normal": [
+            0.17738,
+            -0.98414
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 1.22,
+          "z_ground_0": 12.787,
+          "z_ground_1": 12.429
+        },
+        {
+          "p0": [
+            -185.012,
+            151.523
+          ],
+          "p1": [
+            -184.117,
+            153.803
+          ],
+          "length": 2.449,
+          "dir": [
+            0.3654,
+            0.93085
+          ],
+          "normal": [
+            0.93085,
+            -0.3654
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 2.35,
+          "z_ground_0": 12.429,
+          "z_ground_1": 12.389
+        },
+        {
+          "p0": [
+            -184.117,
+            153.803
+          ],
+          "p1": [
+            -187.149,
+            171.031
+          ],
+          "length": 17.493,
+          "dir": [
+            -0.17333,
+            0.98486
+          ],
+          "normal": [
+            0.98486,
+            0.17333
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 12.05,
+          "z_ground_0": 12.389,
+          "z_ground_1": 12.937
+        },
+        {
+          "p0": [
+            -187.149,
+            171.031
+          ],
+          "p1": [
+            -192.234,
+            170.265
+          ],
+          "length": 5.142,
+          "dir": [
+            -0.98884,
+            -0.14896
+          ],
+          "normal": [
+            -0.14896,
+            0.98884
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 14.52,
+          "z_ground_0": 12.937,
+          "z_ground_1": 13.606
+        }
+      ]
+    }
+  ]
+}

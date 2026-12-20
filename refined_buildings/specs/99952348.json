@@ -1,0 +1,217 @@
+{
+  "rank": 53,
+  "osm_id": "99952348",
+  "label": "10 London | 99952348 Campagne + Fromage",
+  "zip_key": "mesh/550.json",
+  "dist_from_kcl_m": 279.9,
+  "center_xy": [
+    -192.04,
+    238.72
+  ],
+  "lat_lon": [
+    51.512032,
+    -0.120033
+  ],
+  "osm_tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Campagne + Fromage"
+  },
+  "nearby_streets": [
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 59,
+  "z_current_min": 16.84,
+  "z_current_max": 35.1,
+  "z_ground_min": 17.2,
+  "z_ground_max": 17.54,
+  "z_ground_avg": 17.36,
+  "lidar_p50": 34.41,
+  "lidar_p75": 35.11,
+  "lidar_p95": 35.64,
+  "polygons": [
+    {
+      "area": 68.71,
+      "exterior": [
+        [
+          -199.149,
+          240.459
+        ],
+        [
+          -195.538,
+          234.643
+        ],
+        [
+          -184.854,
+          236.824
+        ],
+        [
+          -185.453,
+          239.069
+        ],
+        [
+          -187.723,
+          238.633
+        ],
+        [
+          -188.408,
+          242.822
+        ],
+        [
+          -199.149,
+          240.459
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -199.149,
+            240.459
+          ],
+          "p1": [
+            -195.538,
+            234.643
+          ],
+          "length": 6.846,
+          "dir": [
+            0.52748,
+            -0.84957
+          ],
+          "normal": [
+            -0.84957,
+            -0.52748
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 7.98,
+          "z_ground_0": 17.536,
+          "z_ground_1": 17.288
+        },
+        {
+          "p0": [
+            -195.538,
+            234.643
+          ],
+          "p1": [
+            -184.854,
+            236.824
+          ],
+          "length": 10.904,
+          "dir": [
+            0.97979,
+            0.20001
+          ],
+          "normal": [
+            0.20001,
+            -0.97979
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 12.95,
+          "z_ground_0": 17.288,
+          "z_ground_1": 17.198
+        },
+        {
+          "p0": [
+            -184.854,
+            236.824
+          ],
+          "p1": [
+            -185.453,
+            239.069
+          ],
+          "length": 2.324,
+          "dir": [
+            -0.2578,
+            0.9662
+          ],
+          "normal": [
+            0.9662,
+            0.2578
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 18.38,
+          "z_ground_0": 17.198,
+          "z_ground_1": 17.289
+        },
+        {
+          "p0": [
+            -185.453,
+            239.069
+          ],
+          "p1": [
+            -187.723,
+            238.633
+          ],
+          "length": 2.311,
+          "dir": [
+            -0.98205,
+            -0.18862
+          ],
+          "normal": [
+            -0.18862,
+            0.98205
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 17.68,
+          "z_ground_0": 17.289,
+          "z_ground_1": 17.341
+        },
+        {
+          "p0": [
+            -187.723,
+            238.633
+          ],
+          "p1": [
+            -188.408,
+            242.822
+          ],
+          "length": 4.245,
+          "dir": [
+            -0.16138,
+            0.98689
+          ],
+          "normal": [
+            0.98689,
+            0.16138
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 17.47,
+          "z_ground_0": 17.341,
+          "z_ground_1": 17.515
+        },
+        {
+          "p0": [
+            -188.408,
+            242.822
+          ],
+          "p1": [
+            -199.149,
+            240.459
+          ],
+          "length": 10.998,
+          "dir": [
+            -0.97664,
+            -0.21486
+          ],
+          "normal": [
+            -0.21486,
+            0.97664
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 13.2,
+          "z_ground_0": 17.515,
+          "z_ground_1": 17.536
+        }
+      ]
+    }
+  ]
+}

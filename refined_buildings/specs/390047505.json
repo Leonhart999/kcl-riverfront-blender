@@ -1,0 +1,247 @@
+{
+  "rank": 8,
+  "osm_id": "390047505",
+  "label": "10 London | 390047505 apartments",
+  "zip_key": "mesh/188.json",
+  "dist_from_kcl_m": 197.4,
+  "center_xy": [
+    222.28,
+    137.29
+  ],
+  "lat_lon": [
+    51.512697,
+    -0.113984
+  ],
+  "osm_tags": {
+    "building": "apartments",
+    "building:levels": "7",
+    "building:material": "sandstone",
+    "roof:levels": "2",
+    "roof:shape": "mansard"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Arundel Street",
+    "Milford Lane",
+    "Strand"
+  ],
+  "orig_faces": 259,
+  "z_current_min": 10.29,
+  "z_current_max": 39.75,
+  "z_ground_min": 10.65,
+  "z_ground_max": 11.46,
+  "z_ground_avg": 10.86,
+  "lidar_p50": 39.61,
+  "lidar_p75": 39.66,
+  "lidar_p95": 40.23,
+  "polygons": [
+    {
+      "area": 757.61,
+      "exterior": [
+        [
+          203.102,
+          149.1
+        ],
+        [
+          201.209,
+          128.192
+        ],
+        [
+          243.361,
+          125.387
+        ],
+        [
+          241.866,
+          142.366
+        ],
+        [
+          233.339,
+          142.626
+        ],
+        [
+          224.855,
+          144.362
+        ],
+        [
+          215.298,
+          147.835
+        ],
+        [
+          203.102,
+          149.1
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            203.102,
+            149.1
+          ],
+          "p1": [
+            201.209,
+            128.192
+          ],
+          "length": 20.994,
+          "dir": [
+            -0.09017,
+            -0.99593
+          ],
+          "normal": [
+            -0.99593,
+            0.09017
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 10.97,
+          "z_ground_0": 10.65,
+          "z_ground_1": 11.461
+        },
+        {
+          "p0": [
+            201.209,
+            128.192
+          ],
+          "p1": [
+            243.361,
+            125.387
+          ],
+          "length": 42.245,
+          "dir": [
+            0.99779,
+            -0.0664
+          ],
+          "normal": [
+            -0.0664,
+            -0.99779
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 19.87,
+          "z_ground_0": 11.461,
+          "z_ground_1": 11.283
+        },
+        {
+          "p0": [
+            243.361,
+            125.387
+          ],
+          "p1": [
+            241.866,
+            142.366
+          ],
+          "length": 17.045,
+          "dir": [
+            -0.08771,
+            0.99615
+          ],
+          "normal": [
+            0.99615,
+            0.08771
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 3.82,
+          "z_ground_0": 11.283,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            241.866,
+            142.366
+          ],
+          "p1": [
+            233.339,
+            142.626
+          ],
+          "length": 8.531,
+          "dir": [
+            -0.99954,
+            0.03048
+          ],
+          "normal": [
+            0.03048,
+            0.99954
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 2.29,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            233.339,
+            142.626
+          ],
+          "p1": [
+            224.855,
+            144.362
+          ],
+          "length": 8.66,
+          "dir": [
+            -0.9797,
+            0.20047
+          ],
+          "normal": [
+            0.20047,
+            0.9797
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 1.92,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            224.855,
+            144.362
+          ],
+          "p1": [
+            215.298,
+            147.835
+          ],
+          "length": 10.168,
+          "dir": [
+            -0.93987,
+            0.34155
+          ],
+          "normal": [
+            0.34155,
+            0.93987
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 1.98,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.65
+        },
+        {
+          "p0": [
+            215.298,
+            147.835
+          ],
+          "p1": [
+            203.102,
+            149.1
+          ],
+          "length": 12.261,
+          "dir": [
+            -0.99466,
+            0.10317
+          ],
+          "normal": [
+            0.10317,
+            0.99466
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 2.23,
+          "z_ground_0": 10.65,
+          "z_ground_1": 10.65
+        }
+      ]
+    }
+  ]
+}

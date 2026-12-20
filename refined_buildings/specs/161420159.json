@@ -1,0 +1,190 @@
+{
+  "rank": 48,
+  "osm_id": "161420159",
+  "label": "10 London | 161420159 BK News",
+  "zip_key": "mesh/964.json",
+  "dist_from_kcl_m": 275.8,
+  "center_xy": [
+    296.36,
+    162.94
+  ],
+  "lat_lon": [
+    51.513176,
+    -0.113156
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "building:material": "brick",
+    "name": "BK News",
+    "roof:levels": "0"
+  },
+  "nearby_streets": [
+    "Devereux Court",
+    "Essex Street",
+    "Strand"
+  ],
+  "orig_faces": 35,
+  "z_current_min": 11.74,
+  "z_current_max": 27.02,
+  "z_ground_min": 12.1,
+  "z_ground_max": 12.19,
+  "z_ground_avg": 12.14,
+  "lidar_p50": 26.95,
+  "lidar_p75": 27.02,
+  "lidar_p95": 27.64,
+  "polygons": [
+    {
+      "area": 28.69,
+      "exterior": [
+        [
+          293.003,
+          162.019
+        ],
+        [
+          295.212,
+          159.504
+        ],
+        [
+          299.773,
+          160.197
+        ],
+        [
+          298.765,
+          166.376
+        ],
+        [
+          294.958,
+          164.258
+        ],
+        [
+          293.003,
+          162.019
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            293.003,
+            162.019
+          ],
+          "p1": [
+            295.212,
+            159.504
+          ],
+          "length": 3.347,
+          "dir": [
+            0.65992,
+            -0.75134
+          ],
+          "normal": [
+            -0.75134,
+            -0.65992
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 3.54,
+          "z_ground_0": 12.191,
+          "z_ground_1": 12.161
+        },
+        {
+          "p0": [
+            295.212,
+            159.504
+          ],
+          "p1": [
+            299.773,
+            160.197
+          ],
+          "length": 4.613,
+          "dir": [
+            0.98865,
+            0.15022
+          ],
+          "normal": [
+            0.15022,
+            -0.98865
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 5.81,
+          "z_ground_0": 12.161,
+          "z_ground_1": 12.097
+        },
+        {
+          "p0": [
+            299.773,
+            160.197
+          ],
+          "p1": [
+            298.765,
+            166.376
+          ],
+          "length": 6.261,
+          "dir": [
+            -0.161,
+            0.98695
+          ],
+          "normal": [
+            0.98695,
+            0.161
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 3.45,
+          "z_ground_0": 12.097,
+          "z_ground_1": 12.111
+        },
+        {
+          "p0": [
+            298.765,
+            166.376
+          ],
+          "p1": [
+            294.958,
+            164.258
+          ],
+          "length": 4.357,
+          "dir": [
+            -0.87386,
+            -0.48617
+          ],
+          "normal": [
+            -0.48617,
+            0.87386
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 0.59,
+          "z_ground_0": 12.111,
+          "z_ground_1": 12.164
+        },
+        {
+          "p0": [
+            294.958,
+            164.258
+          ],
+          "p1": [
+            293.003,
+            162.019
+          ],
+          "length": 2.972,
+          "dir": [
+            -0.65772,
+            -0.75326
+          ],
+          "normal": [
+            -0.75326,
+            0.65772
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 1.34,
+          "z_ground_0": 12.164,
+          "z_ground_1": 12.191
+        }
+      ]
+    }
+  ]
+}

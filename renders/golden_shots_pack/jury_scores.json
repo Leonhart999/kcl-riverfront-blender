@@ -1,0 +1,2174 @@
+{
+  "judges": [
+    {
+      "judge_id": "J1_Cinematography",
+      "judge_role": "电影摄影与运镜节奏评委",
+      "overall_notes": "整组 14 个镜头覆盖了高空俯移、桥面掠飞、中轴俯冲、环绕地标与低空街巷等多种运镜类型，其中斜向大拉远（#14）、越桥抬升（#4）与河岸侧移揭示（#13）在空间层次推进与起落幅戏剧张力上最为成熟。主要共性短板集中在环绕与贴近类镜头（#6、#7、#8）的净空控制不足，多次出现前景平屋顶切入画面或教堂尖顶裁切，造成明显节奏断层；街巷类镜头（#10、#11）则存在单调直线前推与落幅顶墙的问题，建议通过抬升转折或优化收束视点加以改善。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 7.3,
+          "strength": "高空俯移匀速流畅，建筑几何肌理与街区地标依次展开，空间连贯性强。",
+          "weakness": "纯水平匀速平移缺乏高度与焦段变化，起落幅缺少戏剧收束，略显地图感。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 7.8,
+          "strength": "垂直拉升叠加轻柔旋转，由封闭中庭逐层打开至街区全貌，空间张力自然。",
+          "weakness": "起幅前两帧空旷灰暗中庭缺乏视觉锚点，末两帧尺度扩张节奏略有放缓。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 7.1,
+          "strength": "低空贴水滑行结合前景驳船视差，前半段水面倒影与古典立面动势优雅。",
+          "weakness": "运镜偏单一横向平推，后半段落于平庸现代方楼，戏剧张力明显高开低走。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 9,
+          "strength": "桥面纵深引导衔接抬升越顶，三段式空间推进流畅且屋顶雕像掠过具电影感。",
+          "weakness": "前两帧沿桥推进略偏缓，落幅停在略显杂乱的屋顶群，缺少明确视觉地标。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 8.6,
+          "strength": "借双教堂形成前景压迫与豁然开朗的节奏释放，第3帧贴墙掠过速度感极强。",
+          "weakness": "第3帧贴近立面略显紧绷，第6帧圣克莱门特教堂尖顶被上边缘轻微裁切。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 6.4,
+          "strength": "环绕巴洛克教堂形成立体视差与光影明暗过渡，主体建筑结构交代较清晰。",
+          "weakness": "第3帧前景屋顶女儿墙横切遮挡下半画面，第6帧右侧屋顶侵入致节奏断层。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 6.2,
+          "strength": "大角度高位环绕完整呈现教堂与皇家司法院的空间关系，后段层次较丰富。",
+          "weakness": "前5帧尖顶持续被上画框裁切，且第3帧遭前景平屋顶大面积遮挡破坏流畅度。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 7.6,
+          "strength": "沿新月街区弧线大跨度掠飞，后段顺势带出街道峡谷与教堂远景，动势舒展。",
+          "weakness": "第4帧左下角突发屋顶遮挡打断弧线节奏，前半段轨迹略显绕楼平移感。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 8,
+          "strength": "沿中轴线直推并顺势掠过布什大厦屋顶，前景遮挡与远景天际线衔接明确。",
+          "weakness": "后三帧高度略低，大片灰白平屋顶占据前景，削弱了飞越至河岸的开阔感。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 6,
+          "strength": "低空贴街推进强化了红砖窄巷的纵深透视与路灯节奏，街区沉浸感较好。",
+          "weakness": "全程单调直线前推且画面偏暗，落幅顶向封闭拱门，未兑现向河岸开阔预期。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 5.8,
+          "strength": "起幅利用转角暖光立面与街道曲线建立柔和推进感，中段街铺视差较自然。",
+          "weakness": "运镜速度平淡缺乏高低起伏，后两帧直面大块死黑背光墙体导致落幅憋闷。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 8.3,
+          "strength": "贴近错落屋顶与红烟囱斜向掠飞，尾段顺势转出哥特立面，空间揭示感强。",
+          "weakness": "前两帧前景平顶占比偏大，第4至第5帧转向幅度稍急，节奏过渡略紧。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 8.8,
+          "strength": "由大桥斜线起幅并侧移微升，将萨默塞特府至河岸校区立面连贯展开。",
+          "weakness": "整体运镜偏稳健克制，中后段缺少明显速度起伏或视点转折，爆发力略弱。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 9.3,
+          "strength": "由河岸建筑群特写斜向拉升至全区全景，加速曲线平滑，史诗收尾张力十足。",
+          "weakness": "末两帧拉远速度略趋平缓，若收尾略微抬头留出更多天空，气势会更圆满。"
+        }
+      ],
+      "top3_ids": [
+        14,
+        4,
+        13
+      ]
+    },
+    {
+      "judge_id": "J2_Architecture_Space",
+      "judge_role": "建筑与城市空间叙事评委",
+      "overall_notes": "本组14个镜头整体扎实还原了泰晤士河岸至河岸街、奥德维奇新月与窄巷的多层级伦敦城市肌理，河岸全景（#13、#14）、河岸街轴线（#5）及坦普尔屋顶群（#12）在建筑尺度、历史立面韵律与空间叙事上尤为出彩。主要短板集中在部分环绕或俯冲镜头（#6、#7、#9）出现平屋顶前景遮挡，以及中庭地面（#2）与次要配楼（#4、#11）存在体块简化、窗格重复和绿植失真问题。建议优先精修中庭与配楼屋面细节，并微调环绕机位高度以规避屋顶穿帮。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 8.3,
+          "strength": "清晰呈现河岸庭院、河岸街、新月广场与双岛教堂的伦敦肌理几何。",
+          "weakness": "萨默塞特府中庭与屋面过于平整简化，垂直俯拍也削弱了立面韵律。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 6.1,
+          "strength": "垂直拉升交代了萨默塞特府围合庭院与河岸街及泰晤士河的邻接关系。",
+          "weakness": "前半段中庭呈空白灰板、两侧体量僵硬，缺乏铺装与古典建筑细节。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 8.2,
+          "strength": "低空掠水展现古典拱廊、现代阶梯体量与红砖山墙的河岸立面过渡。",
+          "weakness": "前景驳船体块简陋，且低机位遮挡了河岸建筑背后的纵深城市层次。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 8.4,
+          "strength": "沿滑铁卢桥轴线切入，精准建立跨河入城的礼仪感与屋顶雕塑层次。",
+          "weakness": "桥面水渍反光偏生硬，后段屋顶群中露出未细化的素白与橙色方块。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 9.1,
+          "strength": "河岸街轴线极具伦敦大道纵深，双岛教堂与哥特法院形成绝佳立面韵律。",
+          "weakness": "首帧湿滑路面有异常彩虹色块，两侧部分办公楼窗格略显平直重复。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 7.1,
+          "strength": "环绕视角清晰刻画圣玛丽教堂巴洛克塔楼及在河岸街分叉口的岛屿锚点。",
+          "weakness": "第3帧前景被大块平屋顶女儿墙严重遮挡，周边新月建筑立面偏平板。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 7.6,
+          "strength": "凸显圣克莱门特教堂与皇家司法院哥特立面的尺度对话与转角空间。",
+          "weakness": "第3帧同样出现生硬屋顶前景穿帮，简化的团块绿树略损建筑真实感。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 7.8,
+          "strength": "弧线运镜完整呈现奥德维奇新月大道的连续曲率与远景伦敦天际线。",
+          "weakness": "前景新月建筑立面窗洞过于均质单调，第4帧左下角擦到素面屋顶。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 7.4,
+          "strength": "沿国王大道中轴直指布什大楼，建立起北向南贯通泰晤士河的轴线意向。",
+          "weakness": "后半段过多贴近布什大楼平屋顶与重复窗格，压抑了下方街道空间感。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 8.5,
+          "strength": "窄巷高宽比与红砖石材立面韵律真实，尽端拱门构筑出典型伦敦巷道叙事。",
+          "weakness": "巷内整体阴影过暗导致路面细节流失，且未穿出拱门展现河岸豁然开朗感。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 6.7,
+          "strength": "前半段街角弧形立面与商铺招牌尺度可信，具备伦敦商业街区氛围。",
+          "weakness": "后半段直冲入简陋深褐方盒建筑，且空旷无细部的人行道削弱真实度。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 8.8,
+          "strength": "错落坡屋顶、红砖烟囱与内院肌理丰富，推向司法院哥特立面极具层次。",
+          "weakness": "前景偶见未做细化的米白体块，后段简化的圆球绿树略显出戏。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 9.3,
+          "strength": "黄金河岸横移完美展现萨默塞特府古典对称韵律及与KCL新旧建筑衔接。",
+          "weakness": "首帧滑铁卢桥边反光略显斑驳，近景泰晤士河驳船建模仍偏简略。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 9,
+          "strength": "宏大斜向拉远将河岸、桥梁、古典宫殿、现代群楼与城郭纵深融为一体。",
+          "weakness": "开场被现代格栅塔楼占去过多画面，极远处的城市天际线收尾略显突然。"
+        }
+      ],
+      "top3_ids": [
+        13,
+        5,
+        14
+      ]
+    },
+    {
+      "judge_id": "J3_GoldenHour_Lighting",
+      "judge_role": "黄金时刻光影与色彩氛围评委",
+      "overall_notes": "整组14个镜头的低角度斜阳方向性与建筑冷暖明暗塑形整体扎实，尤以临泰晤士河的#13、#3、#14在暖金立面受光与水面波光倒影上表现最出彩。主要共性短板在于天空色温普遍偏清冷午后晴蓝或泛白，缺乏真正浓郁的黄金时刻橙金晚霞过渡与大气逆光辉光；同时部分窄街与中庭镜头（如#10、#2、#11）因缺乏暖色环境反弹与湿润高光，大段画面陷入沉闷冷暗阴影。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 7.6,
+          "strength": "低角度斜阳拉出利落长影，暖金受光立面与冷蓝阴影形成清晰冷暖对比。",
+          "weakness": "纯俯视视角完全缺失天空过渡与水面高光，大面积屋顶显得偏灰平淡。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 6.1,
+          "strength": "尾段拉升后暖金屋顶与河岸光影渐次展开，冷暖分区具备一定层次感。",
+          "weakness": "前半程中庭几乎全被冷暗阴影笼罩，缺乏黄金时刻暖色氛围与高光点缀。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 8.8,
+          "strength": "泰晤士河面倒映暖金拱廊与蓝天云影，湿润河岸高光与夕照侧光极富质感。",
+          "weakness": "天空偏午后晴蓝而非浓郁晚霞渐变，后半段切离水面后反射魅力略有减弱。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 7.3,
+          "strength": "前段桥面水渍清晰映射天光，与右侧暖金受光的萨默塞特府形成冷暖呼应。",
+          "weakness": "桥面湿滑水渍边界略显生硬程序化，后段掠过屋顶时陷入大片沉闷冷影。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 8.2,
+          "strength": "街道峡谷冷暖明暗切分极具戏剧张力，湿润路面高光与斜影烘托教堂轮廓。",
+          "weakness": "路面水渍反光局部略显斑驳杂乱，右侧背光建筑偏暗沉且天空暖意不足。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 7.9,
+          "strength": "侧逆低角度暖阳精准勾勒巴洛克石雕立体感，树影与湿润街面反光层次丰富。",
+          "weakness": "第3帧被暗灰平屋顶遮挡破坏氛围，后段教堂背光面偏灰暗削弱暖金质感。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 7.5,
+          "strength": "暖金侧光清晰刻画尖塔与哥特法院立面凹凸，地面斜影几何层次较为干脆。",
+          "weakness": "整体色温偏清冷午后而非浓郁黄金时刻，缺乏湿润高光且第3帧前景单调。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 7.1,
+          "strength": "低角度夕照勾勒弧形街区立面与流畅长影，远处天际线带有些许柔和薄雾。",
+          "weakness": "天空泛白缺乏日落暖色渐变，柏油路面完全哑光且大片灰屋顶削弱氛围。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 6.8,
+          "strength": "沿轴线望向河岸带有柔和逆光薄雾，前段峡谷内建筑明暗交界对比清晰。",
+          "weakness": "后半段被冷灰平屋顶与背光面占据，苍白天空与缺失水光削弱黄金时刻感。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 5.8,
+          "strength": "前段墙面暖色壁灯在冷暗巷道中形成微弱点缀，上方保留一丝晴空对比。",
+          "weakness": "整条窄街几乎全程沉入死黑冷影，完全缺失夕照暖光、轮廓光与路面高光。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 6.4,
+          "strength": "开场两帧暖金夕阳斜扫古典石材立面，与冷影路面及微暖窗光形成不错对比。",
+          "weakness": "后四帧迅速跌入沉闷背光区，哑光红砖与灰暗路面导致黄金时刻氛围中断。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 7.7,
+          "strength": "低角度暖阳侧掠哥特尖顶与红砖烟囱，与冷青色板岩屋顶构成浓郁冷暖层次。",
+          "weakness": "前段大面积冷灰屋顶阴影占比过高，且几乎无天空过渡与水面反光烘托。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 9.1,
+          "strength": "暖金河面波光、湿润桥面与岸边高光齐备，夕照斜掠古典立面影调层次绝佳。",
+          "weakness": "后段天空仍偏淡蓝灰而非炽热晚霞色，镜头内移后泰晤士河面反光随之流失。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 8.5,
+          "strength": "全景拉开展现全区冷暖光影韵律，泰晤士河柔金倒影与天际薄雾自然衔接。",
+          "weakness": "虽名为宏大日落但天空仍偏清淡蓝灰，缺少浓郁琥珀晚霞与强烈逆光金边。"
+        }
+      ],
+      "top3_ids": [
+        13,
+        3,
+        14
+      ]
+    },
+    {
+      "judge_id": "J4_Composition_Framing",
+      "judge_role": "构图美学与视线引导评委",
+      "overall_notes": "本组14个镜头在宏观河岸视角与街廊纵深引导上表现突出，尤以#14斜向拉远、#13滨河横移和#5斯特兰德街廊的前中远景层次与天地水比例最为成熟。主要短板集中在低空环绕与屋顶掠飞类镜头（如#6、#7、#12），普遍存在教堂尖塔或哥特山墙顶部裁切以及大面积平屋顶遮挡前景的问题。建议后续对环绕镜头适当拉远焦距或抬高俯仰角留出天空呼吸感，并优化低空街景末端视线收口，避免暗色建筑截断引导线。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 7.9,
+          "strength": "斜向街轴引导清晰，后半段三角建筑与新月街区几何平衡感佳。",
+          "weakness": "纯垂直俯拍缺乏纵深层次，前两帧庭院暗部留白大且边角裁切。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 7.2,
+          "strength": "起幅庭院对称工整，拉升伴随微旋逐步展露萨默塞特府全貌。",
+          "weakness": "前两帧大面积灰白地面缺乏焦点，末段底边裁切穹顶与河岸。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 7.7,
+          "strength": "前三帧天地水三分比例经典，萨默塞特府穹顶完整且倒影优美。",
+          "weakness": "后三帧水面几乎消失，方正现代建筑居中压迫且前景码头裁切。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 7.5,
+          "strength": "前三帧滑铁卢桥面引导线极强，与右侧滨河立面及水面平衡佳。",
+          "weakness": "后三帧飞入杂乱屋顶群失去视觉焦点，第三帧穹顶紧贴右边。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 8.3,
+          "strength": "街廊纵深引导线出色，双教堂视线接力流畅且天空留白约三分之一。",
+          "weakness": "第二与第六帧教堂尖塔顶部轻微裁切，第三帧左侧墙体遮挡过重。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 5.5,
+          "strength": "第五帧街廊居中框住圣玛丽教堂，周边立面围合出清晰空间关系。",
+          "weakness": "前四帧尖塔频繁裁顶，第三帧前景女儿墙横切遮挡教堂下半部。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 6.1,
+          "strength": "末帧完整呈现教堂与弯道引导，周边历史建筑围合层次较清晰。",
+          "weakness": "前五帧尖塔顶部均被画框切掉，第三帧大面积灰屋顶割裂前景。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 6.8,
+          "strength": "弧形街道自然牵引视线，远景伦敦天际线提供了良好的纵深层次。",
+          "weakness": "前景平屋顶占比过重压迫弯道，后三帧远景高楼顶部意外裁切。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 6.6,
+          "strength": "前两帧国王大道轴线对称感强，前中远景层层递进指向布什大楼。",
+          "weakness": "后三帧平屋顶占据下半画面，泰晤士河仅剩窄缝未能敞开视野。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 6.3,
+          "strength": "窄街一点透视对称利落，两侧立面与路缘线汇聚成明确中心焦点。",
+          "weakness": "天空压缩成窄缝显局促，六帧构图雷同且尽头被暗色立面封死。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 6.4,
+          "strength": "前三帧斜向街道引导自然，右侧受光转角与暗部红砖形成明暗平衡。",
+          "weakness": "后两帧暗色方楼突兀闯入前景占据半幅画面，彻底打断视线延伸。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 5.9,
+          "strength": "前景烟囱坡顶向中景哥特立面递进，建筑群高低错落具空间层次。",
+          "weakness": "天空留白近乎为零，前五帧皇家司法院哥特山墙与尖顶严重裁切。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 8.9,
+          "strength": "首帧桥栏斜线作前景框景极佳，中段天地水比例协调且穹顶完整。",
+          "weakness": "后两帧水面退出底边，萨默塞特府穹顶滑出左缘且右楼略有裁切。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 9.2,
+          "strength": "斜向拉远构建出水面、河岸地标与天际线三层纵深，主体完整无裁。",
+          "weakness": "首帧右侧现代高楼边角稍紧，后半段大片纯色天空略显空旷单调。"
+        }
+      ],
+      "top3_ids": [
+        14,
+        13,
+        5
+      ]
+    },
+    {
+      "judge_id": "J5_Detail_QA_Critic",
+      "judge_role": "资产精细度与瑕疵挑刺评委",
+      "overall_notes": "整组镜头中滨河核心区（萨默塞特府、皇家司法院与两座教堂）的精细度表现最佳，以 #13、#3、#14 的资产完整度与质检洁净度居前。主要共性短板集中在三点：一是高机位与环绕镜头（如 #6、#7、#8、#9）频繁暴露单调灰平屋顶甚至发生前景屋顶遮挡；二是多处街区夹杂低模卡通绿球树、无贴图外围白模（#4、#11、#14）及简陋河面驳船；三是部分低角度街道镜头（#10、#11）存在暗部死黑或路面空旷平淡问题，建议优先修补遮挡机位、替换球树并丰富屋顶与街道材质细节。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 7.1,
+          "strength": "道路标线与澳洲大厦屋顶设备细节扎实，俯视阴影利落且未露模型边界。",
+          "weakness": "萨默塞特庭院空旷灰平，大面积单调灰屋顶反复出现且夹杂卡通绿球树。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 5.6,
+          "strength": "庭院四周立面窗洞节奏工整，拉升后段可见穹顶天窗与街区肌理过渡。",
+          "weakness": "前三帧几乎全是空洞无纹理的灰白庭院与死灰屋顶，后段显露简陋平顶体块。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 8.4,
+          "strength": "萨默塞特滨河柱廊、冬树与泰晤士河倒影精细自然，石材与水体层次协调。",
+          "weakness": "前段河面驳船呈低模方块且配色生硬，后段玻璃楼重复且右下滨河平台光秃。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 7.3,
+          "strength": "萨默塞特河岸立面、屋顶雕像与孟莎顶老虎窗建模考究，古典质感突出。",
+          "weakness": "桥面水渍噪点生硬，首帧左侧露白模与球树，后两帧右侧暴露无贴图浅灰方块。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 7.6,
+          "strength": "圣玛丽教堂近景石雕与皇家司法院哥特立面刻画细腻，光影层次分明。",
+          "weakness": "首帧湿滑路面现彩虹色穿帮，第三帧右侧暗部发死，后段仍有绿球树与白墙。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 6.7,
+          "strength": "圣玛丽教堂巴洛克尖塔、柱廊与金属屋脊线条利落，枯树剪影质感不错。",
+          "weakness": "第三帧前景灰女儿墙与平屋顶严重遮挡教堂下缘，末帧右侧大块灰顶喧宾夺主。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 6.9,
+          "strength": "圣克莱门特教堂钟楼与皇家司法院红砖石材组合丰富，核心地标辨识度高。",
+          "weakness": "第三帧前景整片无细节灰平屋顶横切遮挡主体，多处低模卡通绿树十分出戏。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 6.1,
+          "strength": "弧形街道标线流畅，布什大厦立面规整，远景天际线建筑增添空间纵深。",
+          "weakness": "全程充斥单调灰平屋顶，第四帧左下灰顶穿帮遮挡，外围白模与绿球树扎眼。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 6.5,
+          "strength": "前段轴线道路标线清晰，左侧八角亭屋顶与布什大厦机电设备有一定层次。",
+          "weakness": "后三帧贴近大片单调灰平屋顶且窗洞死黑重复，对岸远景暴露简陋红棕方块楼。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 6.3,
+          "strength": "红砖石柱线脚与墙面暖色壁灯近景精致，窄巷历史建筑比例还原较好。",
+          "weakness": "后四帧窄巷整体陷入暗部死黑，路面缺乏路缘与道具且材质平淡，远端露球树。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 5.9,
+          "strength": "前四帧商铺招牌、铁艺阳台与古典窗套刻画清晰，街景建筑立面有可读性。",
+          "weakness": "后两帧直推暗棕简模方块与平板假窗，左侧露无纹理灰体块且路面极度空旷。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 7.8,
+          "strength": "皇家司法院哥特花窗与红砖烟囱群细节丰满，建筑群落层次与色彩对比鲜明。",
+          "weakness": "前三帧前景大块灰平屋顶单调，右侧现无贴图米色方块，后段卡通绿球树突兀。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 8.9,
+          "strength": "萨默塞特与KCL滨河立面全程精细，拱廊、枯树与水面反射自然无穿帮。",
+          "weakness": "首帧桥面湿滑噪点略生硬，前段河面驳船偏低模，后段远景屋顶略有简化感。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 8.1,
+          "strength": "核心滨河建筑群层次完整，古典石材与现代幕墙过渡自然，全程无遮挡穿帮。",
+          "weakness": "拉远后左侧暴露无纹理白模外围体块，河面驳船较简陋，右下河岸平台空旷灰平。"
+        }
+      ],
+      "top3_ids": [
+        13,
+        3,
+        14
+      ]
+    },
+    {
+      "judge_id": "J6_Editorial_Utility",
+      "judge_role": "剪辑可用性与成片适配评委",
+      "overall_notes": "本组14个镜头在滨河开阔视角（如14、13、3号）上表现突出，兼具流畅的揭示节奏与充足的天空水面留白，可直接胜任宣传片的开场定场、主标题压字与收尾升华。高空俯拍（2、1号）与跨桥镜头（4号）在章节转场与旁白垫底方面具备较高的剪辑实用性。但部分环绕及街巷镜头（如6、7、10、11号）存在前景屋顶穿帮遮挡、画面过暗或尾段撞墙等问题，难以完整6秒直出，在成片混剪中需大幅裁切或返工优化。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 7.9,
+          "strength": "高空垂直漂移匀速稳定，几何肌理强，适合作为中段空间转场或旁白垫底。",
+          "weakness": "屋顶铺满全画幅缺乏天空留白，叠字需加底衬，且缺少视觉高潮。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 8.4,
+          "strength": "起幅中庭灰面极简干净，留白极佳适合主标题压字，拉升揭示节奏利于卡点。",
+          "weakness": "前两秒无字幕时略显单调扁平，拉升终点未充分展开滨河天际线。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 8.8,
+          "strength": "上下天空与河面倒影留白均衡，古典到现代过渡流畅，开场定场与字幕极佳。",
+          "weakness": "后半段现代建筑网格偏密，第三帧底部驳船屋顶略显杂乱分散视线。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 8.2,
+          "strength": "前半段桥面引导线与大片天空极适合开场定场，向街区推进具叙事连贯性。",
+          "weakness": "后两帧切入杂乱屋顶且右侧白楼块面突兀，尾段不利于稳定收口或压字。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 7.6,
+          "strength": "沿街低飞动感强，串联两座教堂地标，适合中段混剪提速与节奏衔接。",
+          "weakness": "第三帧贴墙掠过造成短暂压迫感，天空留白窄，不利于大段字幕排版。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 6.4,
+          "strength": "暖金色侧逆光突出圣玛丽教堂主体，前后半段局部可裁切为地标特写空镜。",
+          "weakness": "第三帧遭前景女儿墙严重遮挡，末帧右侧被楼体切入，难以完整6秒直出。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 6.1,
+          "strength": "高位环绕同时带出圣克莱门特教堂与皇家司法院，后半段地标辨识度尚可。",
+          "weakness": "二三帧大片平顶遮挡下半画面，塔尖屡被顶边裁切，缺乏字幕留白。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 7.2,
+          "strength": "弧形街道与远处天际线带来流畅空间感，适合作为中段区域过渡镜头。",
+          "weakness": "多帧角落出现前景屋顶遮挡，密集窗格信息过载，缺少干净叠字区域。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 6.7,
+          "strength": "开场轴线对称构图工整，利于中段卡点切入，远景隐约带出泰晤士河方向。",
+          "weakness": "后半段贴近杂乱灰屋顶且被楼体遮挡视线，未能兑现俯冲见河的收尾张力。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 5.6,
+          "strength": "起幅对称窄街配暖色壁灯具氛围反差，可剪取前两秒作低沉情绪过渡。",
+          "weakness": "全程深阴影严重欠曝，末尾撞向暗墙拱门未见泰晤士河，难融入金色成片。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 6.3,
+          "strength": "街道低空推进带来人视尺度变化，前半段暖光立面可丰富中段混剪节奏。",
+          "weakness": "尾段直面暗沉棕楼立面且街道空荡，缺乏收口落点与开阔留白空间。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 7,
+          "strength": "从红烟囱屋顶过渡到哥特式司法院立面，纹理丰富，可作短切质感空镜。",
+          "weakness": "建筑细节塞满全画幅且屋脊屡被顶边裁切，几乎零留白不利于配字。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 9.1,
+          "strength": "跨河横向揭示连贯无遮挡，顶部三成纯净天空与稳定节奏极适合开场定场。",
+          "weakness": "运镜速度与纵深变化较匀速，高潮感略逊于拉远镜头，首帧桥栏微切左下。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 9.4,
+          "strength": "对角大拉远从局部展至全景，大面积天空与河面留白堪称完美收尾升华落版。",
+          "weakness": "起幅右侧现代楼网格偏满，需配合音乐渐强进入后半段才能释放最佳呼吸感。"
+        }
+      ],
+      "top3_ids": [
+        14,
+        13,
+        3
+      ]
+    },
+    {
+      "judge_id": "J7_London_Landmarks",
+      "judge_role": "伦敦地标辨识度与场域感评委",
+      "overall_notes": "本组镜头对泰晤士河北岸与河岸街片区的核心地标还原度整体扎实，萨默塞特府、KCL滨水立面、滑铁卢桥、双巴洛克教堂及皇家司法院均具备很强的伦敦辨识度，尤其以13号滨水横移、5号河岸街穿行和14号全景拉远最具英伦场域气韵。短板集中在局部建筑精修不均（如布什大厦缺少古典门廊特征、萨默塞特府中庭过空、部分街巷建筑较简陋）以及6、7号环绕镜头被前景平屋顶遮挡和切顶，若补齐这些节点并优化球状行道树质感，整体伦敦实景沉浸感将更上一层楼。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 7.1,
+          "strength": "清晰呈现萨默塞特府中庭、澳大利亚馆三角轮廓及双教堂岛状格局。",
+          "weakness": "纯俯视削弱古典立面与尖塔辨识度，中庭铺装过于单调显空旷。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 5.8,
+          "strength": "后半段拉升交代出萨默塞特府对称院落、圆顶与泰晤士河岸关系。",
+          "weakness": "前三帧几乎全是光秃灰暗的矩形中庭，缺乏喷泉细节与地标辨识。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 8.4,
+          "strength": "低空掠水展现萨默塞特府河岸柱廊、圆顶与KCL露台，英伦气韵足。",
+          "weakness": "后三帧重心转至现代网格办公楼，冲淡了泰晤士历史滨水氛围。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 8.2,
+          "strength": "沿滑铁卢桥驶向河岸街与萨默塞特府，经典伦敦入城视角极强。",
+          "weakness": "桥面积水贴图略显斑驳，末尾掠过普通屋顶丢失了河桥标志景深。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 8.9,
+          "strength": "串联河岸街双巴洛克教堂、格莱斯顿雕像与皇家司法院，地标密集。",
+          "weakness": "首帧湿滑路面偶见色斑，中段贴墙过近且左侧红楼质感略显鲜艳。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 7.4,
+          "strength": "圣玛丽教堂巴洛克钟塔与半圆门廊精巧清晰，居中岛状场域感明确。",
+          "weakness": "第三帧前景平屋顶严重遮挡教堂主体，背景布什大厦缺乏古典特征。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 7.7,
+          "strength": "圣克莱门特教堂蓝绿钟面与相邻哥特式皇家司法院辨识度极高。",
+          "weakness": "多帧切掉教堂尖顶，第三帧遭屋顶遮挡且球状绿树削弱写实感。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 7.5,
+          "strength": "完整勾勒奥尔德维奇月牙弧线，远景圣保罗圆顶与金融城定锚伦敦。",
+          "weakness": "前景布什大厦立面开窗过于重复平淡，第四帧底部出现屋顶穿帮。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 6.8,
+          "strength": "精准还原国王大道直指布什大厦的城市轴线，远眺泰晤士南岸天际。",
+          "weakness": "布什大厦缺失标志性古典拱门柱廊，后半段平屋顶占比过高显单调。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 6.1,
+          "strength": "红砖石砌窄巷配壁灯呈现埃塞克斯街与圣殿区一带的英伦街巷味。",
+          "weakness": "整体背光过暗且尽头止于拱门，未能看见泰晤士河或核心地标。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 6.3,
+          "strength": "沿街商铺招牌清晰可辨，转角石砌与红砖立面具有考文特花园气息。",
+          "weakness": "未能凸显莱塞姆剧院古典门廊，末尾直面粗糙深棕砖楼破坏沉浸感。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 7.8,
+          "strength": "红砖烟囱与孟莎屋顶引出哥特式皇家司法院玫瑰窗，维多利亚韵味浓。",
+          "weakness": "前三帧大面积平屋顶略显乏味，末尾球状绿树和红楼略微出戏。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 9.3,
+          "strength": "滑铁卢桥、泰晤士河、萨默塞特府与KCL东翼同框横移，地标感绝佳。",
+          "weakness": "末尾右侧现代网格楼占比略增，后排背景建筑立面层次稍显均质。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 8.6,
+          "strength": "宏大拉远统筹萨默塞特府、KCL滨水、堤岸码头与滑铁卢桥全局。",
+          "weakness": "前半段右侧现代高楼过于抢镜，日落暖金氛围偏克制且桥体入画较晚。"
+        }
+      ],
+      "top3_ids": [
+        13,
+        5,
+        14
+      ]
+    },
+    {
+      "judge_id": "J8_Viewer_Impact",
+      "judge_role": "观众第一印象与传播冲击力评委",
+      "overall_notes": "整组14个镜头在滨河古典建筑群与大尺度航拍上展现出较强的电影感，其中河岸横移揭晓、宏大拉远与河岸走廊低飞最能在短视频前两秒抓住观众并制造哇时刻。但部分环绕与屋顶镜头存在中段前景屋顶硬遮挡、低模亮绿树体出戏以及街景空荡偏暗的问题，明显拉低了整体高级感与完播意愿。建议优先保留并强化滨河黄金视角与地标视差镜头，同时修正遮挡路径、杂斑贴图与暗街照明以提升传播力。",
+      "scores": [
+        {
+          "id": 1,
+          "slug": "01_TopDown_District_Drift",
+          "score": 7.6,
+          "strength": "上帝视角几何构图工整高级，斜阳长影强化街区层次，观感干净耐看。",
+          "weakness": "全程高空平推缺乏景深变化与哇时刻，短视频前两秒难以瞬间留人。"
+        },
+        {
+          "id": 2,
+          "slug": "02_TopDown_Somerset_PullUp",
+          "score": 5.8,
+          "strength": "垂直拉升逐步显露萨默塞特宫对称格局与河岸，收尾有一定建筑美学。",
+          "weakness": "前三秒几乎全是空荡灰蓝中庭方块，开场极度平淡，极易在短视频被划走。"
+        },
+        {
+          "id": 3,
+          "slug": "03_Flyover_Thames_LowSkim",
+          "score": 8.1,
+          "strength": "低空贴水掠过金色倒影与古典拱廊，前两秒氛围感拉满，情绪舒缓治愈。",
+          "weakness": "河面浮桥色块偏玩具感，后半段切至方正玻璃楼与空平台略失惊喜。"
+        },
+        {
+          "id": 4,
+          "slug": "04_Flyover_Waterloo_Bridge",
+          "score": 8.3,
+          "strength": "首帧滑铁卢桥纵深与河岸古典建筑辨识度极高，前半段极具伦敦电影感。",
+          "weakness": "后半段越过屋顶雕塑后落入平淡灰顶群，高潮后劲不足略显平收。"
+        },
+        {
+          "id": 5,
+          "slug": "05_Flyover_Strand_Corridor",
+          "score": 8.6,
+          "strength": "贴近教堂侧壁掠过的视差极具冲击力，末端揭晓尖塔与哥特立面堪称哇时刻。",
+          "weakness": "首帧路面有突兀彩虹色杂斑，末端卡通绿树与空荡街面略损真实高级感。"
+        },
+        {
+          "id": 6,
+          "slug": "06_Orbit_StMary_LeStrand",
+          "score": 6.7,
+          "strength": "逆光环绕巴洛克小教堂开场光影柔和，建筑立面与枯树颇具冬日氛围。",
+          "weakness": "第3帧被屋顶女儿墙严重截断画面，结尾又撞上大楼遮挡，中断沉浸感。"
+        },
+        {
+          "id": 7,
+          "slug": "07_Orbit_StClement_Danes",
+          "score": 7.2,
+          "strength": "环绕教堂尖塔与哥特建筑群的视角立体，古典地标同框具备一定气势。",
+          "weakness": "中段被大片平灰屋顶硬遮下半画幅，亮绿低模圆球树明显拉低高级感。"
+        },
+        {
+          "id": 8,
+          "slug": "08_Flyover_Aldwych_Crescent",
+          "score": 6.9,
+          "strength": "新月形大道弧线与远处伦敦天际线同框，城市空间尺度感表现不错。",
+          "weakness": "镜头紧贴灰暗屋顶且中段前景遮挡严重，重复窗格与卡通树削弱质感。"
+        },
+        {
+          "id": 9,
+          "slug": "09_Dive_Kingsway_Axis",
+          "score": 6.4,
+          "strength": "沿国王大道中轴推进起势稳重，远处泰晤士河与地标若隐若现。",
+          "weakness": "后半段沦为贴着平灰屋顶设备箱平飞，期待中的俯冲临河哇时刻落空。"
+        },
+        {
+          "id": 10,
+          "slug": "10_Street_Essex_Descent",
+          "score": 5.2,
+          "strength": "红砖拱窗与壁灯营造出狭窄古巷纵深，构图对称具备一定街景氛围。",
+          "weakness": "全片死暗无光且尽头被砖墙堵死，完全不见泰晤士河，压抑沉闷无传播力。"
+        },
+        {
+          "id": 11,
+          "slug": "11_Street_Wellington_Push",
+          "score": 6.2,
+          "strength": "开场暖阳斜照复古街角与商铺招牌，前两秒具备一定伦敦漫步代入感。",
+          "weakness": "街面空无一人且后半段直对黑褐方楼，缺乏情绪高潮，观感偏空洞游戏风。"
+        },
+        {
+          "id": 12,
+          "slug": "12_Flyover_Temple_Roofs",
+          "score": 7.9,
+          "strength": "掠过红烟囱老屋顶直抵皇家司法院哥特玫瑰窗，后半段地标揭晓颇具惊喜。",
+          "weakness": "前两秒大面积平灰屋顶抓眼力偏弱，末端低模亮绿树体略显出戏。"
+        },
+        {
+          "id": 13,
+          "slug": "13_Reveal_KCL_Riverfront",
+          "score": 9.2,
+          "strength": "首帧倒影与古典立面极抓眼，横移展开河岸群落，高级感强且百看不厌。",
+          "weakness": "后半段转入现代玻璃楼时视觉冲击略缓，前景游船码头材质偏简略。"
+        },
+        {
+          "id": 14,
+          "slug": "14_PullBack_Grand_Sunset",
+          "score": 9,
+          "strength": "宏大拉远气势磅礴，泰晤士河与全区肌理逐层展开，自带史诗片收尾感染力。",
+          "weakness": "天空偏淡蓝缺乏晚霞暖调爆发力，开场前两秒前景楼群稍显拥挤。"
+        }
+      ],
+      "top3_ids": [
+        13,
+        14,
+        5
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "id": 13,
+      "slug": "13_Reveal_KCL_Riverfront",
+      "category": "Cinematic Riverfront Track",
+      "title": "Golden Riverfront Side-Track Reveal of Somerset & KCL",
+      "mean": 9.07,
+      "median": 9.1,
+      "stdev": 0.18,
+      "min": 8.8,
+      "max": 9.3,
+      "top3_votes": 8,
+      "top1_votes": 5,
+      "per_judge": {
+        "J1_Cinematography": 8.8,
+        "J2_Architecture_Space": 9.3,
+        "J3_GoldenHour_Lighting": 9.1,
+        "J4_Composition_Framing": 8.9,
+        "J5_Detail_QA_Critic": 8.9,
+        "J6_Editorial_Utility": 9.1,
+        "J7_London_Landmarks": 9.3,
+        "J8_Viewer_Impact": 9.2
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "由大桥斜线起幅并侧移微升，将萨默塞特府至河岸校区立面连贯展开。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "黄金河岸横移完美展现萨默塞特府古典对称韵律及与KCL新旧建筑衔接。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "暖金河面波光、湿润桥面与岸边高光齐备，夕照斜掠古典立面影调层次绝佳。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "首帧桥栏斜线作前景框景极佳，中段天地水比例协调且穹顶完整。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "萨默塞特与KCL滨河立面全程精细，拱廊、枯树与水面反射自然无穿帮。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "跨河横向揭示连贯无遮挡，顶部三成纯净天空与稳定节奏极适合开场定场。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "滑铁卢桥、泰晤士河、萨默塞特府与KCL东翼同框横移，地标感绝佳。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "首帧倒影与古典立面极抓眼，横移展开河岸群落，高级感强且百看不厌。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "整体运镜偏稳健克制，中后段缺少明显速度起伏或视点转折，爆发力略弱。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "首帧滑铁卢桥边反光略显斑驳，近景泰晤士河驳船建模仍偏简略。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "后段天空仍偏淡蓝灰而非炽热晚霞色，镜头内移后泰晤士河面反光随之流失。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "后两帧水面退出底边，萨默塞特府穹顶滑出左缘且右楼略有裁切。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "首帧桥面湿滑噪点略生硬，前段河面驳船偏低模，后段远景屋顶略有简化感。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "运镜速度与纵深变化较匀速，高潮感略逊于拉远镜头，首帧桥栏微切左下。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "末尾右侧现代网格楼占比略增，后排背景建筑立面层次稍显均质。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "后半段转入现代玻璃楼时视觉冲击略缓，前景游船码头材质偏简略。"
+        ]
+      ],
+      "rank": 1
+    },
+    {
+      "id": 14,
+      "slug": "14_PullBack_Grand_Sunset",
+      "category": "Grand Pull-Back Aerial",
+      "title": "Grand Diagonal Sunset Pull-Back over Full District",
+      "mean": 8.89,
+      "median": 9.0,
+      "stdev": 0.42,
+      "min": 8.1,
+      "max": 9.4,
+      "top3_votes": 8,
+      "top1_votes": 3,
+      "per_judge": {
+        "J1_Cinematography": 9.3,
+        "J2_Architecture_Space": 9,
+        "J3_GoldenHour_Lighting": 8.5,
+        "J4_Composition_Framing": 9.2,
+        "J5_Detail_QA_Critic": 8.1,
+        "J6_Editorial_Utility": 9.4,
+        "J7_London_Landmarks": 8.6,
+        "J8_Viewer_Impact": 9
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "由河岸建筑群特写斜向拉升至全区全景，加速曲线平滑，史诗收尾张力十足。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "宏大斜向拉远将河岸、桥梁、古典宫殿、现代群楼与城郭纵深融为一体。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "全景拉开展现全区冷暖光影韵律，泰晤士河柔金倒影与天际薄雾自然衔接。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "斜向拉远构建出水面、河岸地标与天际线三层纵深，主体完整无裁。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "核心滨河建筑群层次完整，古典石材与现代幕墙过渡自然，全程无遮挡穿帮。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "对角大拉远从局部展至全景，大面积天空与河面留白堪称完美收尾升华落版。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "宏大拉远统筹萨默塞特府、KCL滨水、堤岸码头与滑铁卢桥全局。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "宏大拉远气势磅礴，泰晤士河与全区肌理逐层展开，自带史诗片收尾感染力。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "末两帧拉远速度略趋平缓，若收尾略微抬头留出更多天空，气势会更圆满。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "开场被现代格栅塔楼占去过多画面，极远处的城市天际线收尾略显突然。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "虽名为宏大日落但天空仍偏清淡蓝灰，缺少浓郁琥珀晚霞与强烈逆光金边。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "首帧右侧现代高楼边角稍紧，后半段大片纯色天空略显空旷单调。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "拉远后左侧暴露无纹理白模外围体块，河面驳船较简陋，右下河岸平台空旷灰平。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "起幅右侧现代楼网格偏满，需配合音乐渐强进入后半段才能释放最佳呼吸感。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "前半段右侧现代高楼过于抢镜，日落暖金氛围偏克制且桥体入画较晚。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "天空偏淡蓝缺乏晚霞暖调爆发力，开场前两秒前景楼群稍显拥挤。"
+        ]
+      ],
+      "rank": 2
+    },
+    {
+      "id": 5,
+      "slug": "05_Flyover_Strand_Corridor",
+      "category": "Street Corridor Flyover",
+      "title": "Low Flyover along Strand past St Mary to St Clement Danes",
+      "mean": 8.36,
+      "median": 8.45,
+      "stdev": 0.52,
+      "min": 7.6,
+      "max": 9.1,
+      "top3_votes": 4,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 8.6,
+        "J2_Architecture_Space": 9.1,
+        "J3_GoldenHour_Lighting": 8.2,
+        "J4_Composition_Framing": 8.3,
+        "J5_Detail_QA_Critic": 7.6,
+        "J6_Editorial_Utility": 7.6,
+        "J7_London_Landmarks": 8.9,
+        "J8_Viewer_Impact": 8.6
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "借双教堂形成前景压迫与豁然开朗的节奏释放，第3帧贴墙掠过速度感极强。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "河岸街轴线极具伦敦大道纵深，双岛教堂与哥特法院形成绝佳立面韵律。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "街道峡谷冷暖明暗切分极具戏剧张力，湿润路面高光与斜影烘托教堂轮廓。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "街廊纵深引导线出色，双教堂视线接力流畅且天空留白约三分之一。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "圣玛丽教堂近景石雕与皇家司法院哥特立面刻画细腻，光影层次分明。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "沿街低飞动感强，串联两座教堂地标，适合中段混剪提速与节奏衔接。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "串联河岸街双巴洛克教堂、格莱斯顿雕像与皇家司法院，地标密集。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "贴近教堂侧壁掠过的视差极具冲击力，末端揭晓尖塔与哥特立面堪称哇时刻。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "第3帧贴近立面略显紧绷，第6帧圣克莱门特教堂尖顶被上边缘轻微裁切。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "首帧湿滑路面有异常彩虹色块，两侧部分办公楼窗格略显平直重复。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "路面水渍反光局部略显斑驳杂乱，右侧背光建筑偏暗沉且天空暖意不足。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "第二与第六帧教堂尖塔顶部轻微裁切，第三帧左侧墙体遮挡过重。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "首帧湿滑路面现彩虹色穿帮，第三帧右侧暗部发死，后段仍有绿球树与白墙。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "第三帧贴墙掠过造成短暂压迫感，天空留白窄，不利于大段字幕排版。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "首帧湿滑路面偶见色斑，中段贴墙过近且左侧红楼质感略显鲜艳。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "首帧路面有突兀彩虹色杂斑，末端卡通绿树与空荡街面略损真实高级感。"
+        ]
+      ],
+      "rank": 3
+    },
+    {
+      "id": 3,
+      "slug": "03_Flyover_Thames_LowSkim",
+      "category": "Low Water Flyover",
+      "title": "Low Golden Skim over the Thames past KCL Terrace",
+      "mean": 8.19,
+      "median": 8.3,
+      "stdev": 0.53,
+      "min": 7.1,
+      "max": 8.8,
+      "top3_votes": 3,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 7.1,
+        "J2_Architecture_Space": 8.2,
+        "J3_GoldenHour_Lighting": 8.8,
+        "J4_Composition_Framing": 7.7,
+        "J5_Detail_QA_Critic": 8.4,
+        "J6_Editorial_Utility": 8.8,
+        "J7_London_Landmarks": 8.4,
+        "J8_Viewer_Impact": 8.1
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "低空贴水滑行结合前景驳船视差，前半段水面倒影与古典立面动势优雅。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "低空掠水展现古典拱廊、现代阶梯体量与红砖山墙的河岸立面过渡。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "泰晤士河面倒映暖金拱廊与蓝天云影，湿润河岸高光与夕照侧光极富质感。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前三帧天地水三分比例经典，萨默塞特府穹顶完整且倒影优美。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "萨默塞特滨河柱廊、冬树与泰晤士河倒影精细自然，石材与水体层次协调。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "上下天空与河面倒影留白均衡，古典到现代过渡流畅，开场定场与字幕极佳。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "低空掠水展现萨默塞特府河岸柱廊、圆顶与KCL露台，英伦气韵足。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "低空贴水掠过金色倒影与古典拱廊，前两秒氛围感拉满，情绪舒缓治愈。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "运镜偏单一横向平推，后半段落于平庸现代方楼，戏剧张力明显高开低走。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "前景驳船体块简陋，且低机位遮挡了河岸建筑背后的纵深城市层次。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "天空偏午后晴蓝而非浓郁晚霞渐变，后半段切离水面后反射魅力略有减弱。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "后三帧水面几乎消失，方正现代建筑居中压迫且前景码头裁切。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "前段河面驳船呈低模方块且配色生硬，后段玻璃楼重复且右下滨河平台光秃。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "后半段现代建筑网格偏密，第三帧底部驳船屋顶略显杂乱分散视线。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "后三帧重心转至现代网格办公楼，冲淡了泰晤士历史滨水氛围。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "河面浮桥色块偏玩具感，后半段切至方正玻璃楼与空平台略失惊喜。"
+        ]
+      ],
+      "rank": 4
+    },
+    {
+      "id": 4,
+      "slug": "04_Flyover_Waterloo_Bridge",
+      "category": "Bridge Flyover",
+      "title": "Aerial Crossing over Waterloo Bridge into Strand",
+      "mean": 8.03,
+      "median": 8.2,
+      "stdev": 0.57,
+      "min": 7.3,
+      "max": 9.0,
+      "top3_votes": 1,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 9,
+        "J2_Architecture_Space": 8.4,
+        "J3_GoldenHour_Lighting": 7.3,
+        "J4_Composition_Framing": 7.5,
+        "J5_Detail_QA_Critic": 7.3,
+        "J6_Editorial_Utility": 8.2,
+        "J7_London_Landmarks": 8.2,
+        "J8_Viewer_Impact": 8.3
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "桥面纵深引导衔接抬升越顶，三段式空间推进流畅且屋顶雕像掠过具电影感。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "沿滑铁卢桥轴线切入，精准建立跨河入城的礼仪感与屋顶雕塑层次。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "前段桥面水渍清晰映射天光，与右侧暖金受光的萨默塞特府形成冷暖呼应。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前三帧滑铁卢桥面引导线极强，与右侧滨河立面及水面平衡佳。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "萨默塞特河岸立面、屋顶雕像与孟莎顶老虎窗建模考究，古典质感突出。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "前半段桥面引导线与大片天空极适合开场定场，向街区推进具叙事连贯性。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "沿滑铁卢桥驶向河岸街与萨默塞特府，经典伦敦入城视角极强。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "首帧滑铁卢桥纵深与河岸古典建筑辨识度极高，前半段极具伦敦电影感。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "前两帧沿桥推进略偏缓，落幅停在略显杂乱的屋顶群，缺少明确视觉地标。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "桥面水渍反光偏生硬，后段屋顶群中露出未细化的素白与橙色方块。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "桥面湿滑水渍边界略显生硬程序化，后段掠过屋顶时陷入大片沉闷冷影。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "后三帧飞入杂乱屋顶群失去视觉焦点，第三帧穹顶紧贴右边。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "桥面水渍噪点生硬，首帧左侧露白模与球树，后两帧右侧暴露无贴图浅灰方块。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "后两帧切入杂乱屋顶且右侧白楼块面突兀，尾段不利于稳定收口或压字。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "桥面积水贴图略显斑驳，末尾掠过普通屋顶丢失了河桥标志景深。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "后半段越过屋顶雕塑后落入平淡灰顶群，高潮后劲不足略显平收。"
+        ]
+      ],
+      "rank": 5
+    },
+    {
+      "id": 12,
+      "slug": "12_Flyover_Temple_Roofs",
+      "category": "Rooftop Flyover",
+      "title": "Low Rooftop Flyover over Temple, Garden Ct & Devereux Ct",
+      "mean": 7.65,
+      "median": 7.8,
+      "stdev": 0.82,
+      "min": 5.9,
+      "max": 8.8,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 8.3,
+        "J2_Architecture_Space": 8.8,
+        "J3_GoldenHour_Lighting": 7.7,
+        "J4_Composition_Framing": 5.9,
+        "J5_Detail_QA_Critic": 7.8,
+        "J6_Editorial_Utility": 7,
+        "J7_London_Landmarks": 7.8,
+        "J8_Viewer_Impact": 7.9
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "贴近错落屋顶与红烟囱斜向掠飞，尾段顺势转出哥特立面，空间揭示感强。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "错落坡屋顶、红砖烟囱与内院肌理丰富，推向司法院哥特立面极具层次。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "低角度暖阳侧掠哥特尖顶与红砖烟囱，与冷青色板岩屋顶构成浓郁冷暖层次。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前景烟囱坡顶向中景哥特立面递进，建筑群高低错落具空间层次。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "皇家司法院哥特花窗与红砖烟囱群细节丰满，建筑群落层次与色彩对比鲜明。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "从红烟囱屋顶过渡到哥特式司法院立面，纹理丰富，可作短切质感空镜。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "红砖烟囱与孟莎屋顶引出哥特式皇家司法院玫瑰窗，维多利亚韵味浓。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "掠过红烟囱老屋顶直抵皇家司法院哥特玫瑰窗，后半段地标揭晓颇具惊喜。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "前两帧前景平顶占比偏大，第4至第5帧转向幅度稍急，节奏过渡略紧。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "前景偶见未做细化的米白体块，后段简化的圆球绿树略显出戏。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "前段大面积冷灰屋顶阴影占比过高，且几乎无天空过渡与水面反光烘托。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "天空留白近乎为零，前五帧皇家司法院哥特山墙与尖顶严重裁切。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "前三帧前景大块灰平屋顶单调，右侧现无贴图米色方块，后段卡通绿球树突兀。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "建筑细节塞满全画幅且屋脊屡被顶边裁切，几乎零留白不利于配字。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "前三帧大面积平屋顶略显乏味，末尾球状绿树和红楼略微出戏。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "前两秒大面积平灰屋顶抓眼力偏弱，末端低模亮绿树体略显出戏。"
+        ]
+      ],
+      "rank": 6
+    },
+    {
+      "id": 1,
+      "slug": "01_TopDown_District_Drift",
+      "category": "Top-Down Aerial",
+      "title": "High Top-Down Drift over Somerset House, KCL & Aldwych",
+      "mean": 7.6,
+      "median": 7.6,
+      "stdev": 0.4,
+      "min": 7.1,
+      "max": 8.3,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 7.3,
+        "J2_Architecture_Space": 8.3,
+        "J3_GoldenHour_Lighting": 7.6,
+        "J4_Composition_Framing": 7.9,
+        "J5_Detail_QA_Critic": 7.1,
+        "J6_Editorial_Utility": 7.9,
+        "J7_London_Landmarks": 7.1,
+        "J8_Viewer_Impact": 7.6
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "高空俯移匀速流畅，建筑几何肌理与街区地标依次展开，空间连贯性强。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "清晰呈现河岸庭院、河岸街、新月广场与双岛教堂的伦敦肌理几何。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "低角度斜阳拉出利落长影，暖金受光立面与冷蓝阴影形成清晰冷暖对比。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "斜向街轴引导清晰，后半段三角建筑与新月街区几何平衡感佳。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "道路标线与澳洲大厦屋顶设备细节扎实，俯视阴影利落且未露模型边界。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "高空垂直漂移匀速稳定，几何肌理强，适合作为中段空间转场或旁白垫底。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "清晰呈现萨默塞特府中庭、澳大利亚馆三角轮廓及双教堂岛状格局。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "上帝视角几何构图工整高级，斜阳长影强化街区层次，观感干净耐看。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "纯水平匀速平移缺乏高度与焦段变化，起落幅缺少戏剧收束，略显地图感。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "萨默塞特府中庭与屋面过于平整简化，垂直俯拍也削弱了立面韵律。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "纯俯视视角完全缺失天空过渡与水面高光，大面积屋顶显得偏灰平淡。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "纯垂直俯拍缺乏纵深层次，前两帧庭院暗部留白大且边角裁切。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "萨默塞特庭院空旷灰平，大面积单调灰屋顶反复出现且夹杂卡通绿球树。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "屋顶铺满全画幅缺乏天空留白，叠字需加底衬，且缺少视觉高潮。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "纯俯视削弱古典立面与尖塔辨识度，中庭铺装过于单调显空旷。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "全程高空平推缺乏景深变化与哇时刻，短视频前两秒难以瞬间留人。"
+        ]
+      ],
+      "rank": 7
+    },
+    {
+      "id": 8,
+      "slug": "08_Flyover_Aldwych_Crescent",
+      "category": "Crescent Flyover",
+      "title": "Sweeping Arc Flyover along Aldwych Crescent",
+      "mean": 7.12,
+      "median": 7.15,
+      "stdev": 0.5,
+      "min": 6.1,
+      "max": 7.8,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 7.6,
+        "J2_Architecture_Space": 7.8,
+        "J3_GoldenHour_Lighting": 7.1,
+        "J4_Composition_Framing": 6.8,
+        "J5_Detail_QA_Critic": 6.1,
+        "J6_Editorial_Utility": 7.2,
+        "J7_London_Landmarks": 7.5,
+        "J8_Viewer_Impact": 6.9
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "沿新月街区弧线大跨度掠飞，后段顺势带出街道峡谷与教堂远景，动势舒展。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "弧线运镜完整呈现奥德维奇新月大道的连续曲率与远景伦敦天际线。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "低角度夕照勾勒弧形街区立面与流畅长影，远处天际线带有些许柔和薄雾。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "弧形街道自然牵引视线，远景伦敦天际线提供了良好的纵深层次。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "弧形街道标线流畅，布什大厦立面规整，远景天际线建筑增添空间纵深。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "弧形街道与远处天际线带来流畅空间感，适合作为中段区域过渡镜头。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "完整勾勒奥尔德维奇月牙弧线，远景圣保罗圆顶与金融城定锚伦敦。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "新月形大道弧线与远处伦敦天际线同框，城市空间尺度感表现不错。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "第4帧左下角突发屋顶遮挡打断弧线节奏，前半段轨迹略显绕楼平移感。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "前景新月建筑立面窗洞过于均质单调，第4帧左下角擦到素面屋顶。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "天空泛白缺乏日落暖色渐变，柏油路面完全哑光且大片灰屋顶削弱氛围。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前景平屋顶占比过重压迫弯道，后三帧远景高楼顶部意外裁切。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "全程充斥单调灰平屋顶，第四帧左下灰顶穿帮遮挡，外围白模与绿球树扎眼。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "多帧角落出现前景屋顶遮挡，密集窗格信息过载，缺少干净叠字区域。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "前景布什大厦立面开窗过于重复平淡，第四帧底部出现屋顶穿帮。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "镜头紧贴灰暗屋顶且中段前景遮挡严重，重复窗格与卡通树削弱质感。"
+        ]
+      ],
+      "rank": 8
+    },
+    {
+      "id": 7,
+      "slug": "07_Orbit_StClement_Danes",
+      "category": "Landmark Orbit",
+      "title": "Elevated Orbit around St Clement Danes Spire & Australia House",
+      "mean": 6.91,
+      "median": 7.05,
+      "stdev": 0.65,
+      "min": 6.1,
+      "max": 7.7,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 6.2,
+        "J2_Architecture_Space": 7.6,
+        "J3_GoldenHour_Lighting": 7.5,
+        "J4_Composition_Framing": 6.1,
+        "J5_Detail_QA_Critic": 6.9,
+        "J6_Editorial_Utility": 6.1,
+        "J7_London_Landmarks": 7.7,
+        "J8_Viewer_Impact": 7.2
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "大角度高位环绕完整呈现教堂与皇家司法院的空间关系，后段层次较丰富。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "凸显圣克莱门特教堂与皇家司法院哥特立面的尺度对话与转角空间。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "暖金侧光清晰刻画尖塔与哥特法院立面凹凸，地面斜影几何层次较为干脆。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "末帧完整呈现教堂与弯道引导，周边历史建筑围合层次较清晰。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "圣克莱门特教堂钟楼与皇家司法院红砖石材组合丰富，核心地标辨识度高。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "高位环绕同时带出圣克莱门特教堂与皇家司法院，后半段地标辨识度尚可。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "圣克莱门特教堂蓝绿钟面与相邻哥特式皇家司法院辨识度极高。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "环绕教堂尖塔与哥特建筑群的视角立体，古典地标同框具备一定气势。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "前5帧尖顶持续被上画框裁切，且第3帧遭前景平屋顶大面积遮挡破坏流畅度。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "第3帧同样出现生硬屋顶前景穿帮，简化的团块绿树略损建筑真实感。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "整体色温偏清冷午后而非浓郁黄金时刻，缺乏湿润高光且第3帧前景单调。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前五帧尖塔顶部均被画框切掉，第三帧大面积灰屋顶割裂前景。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "第三帧前景整片无细节灰平屋顶横切遮挡主体，多处低模卡通绿树十分出戏。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "二三帧大片平顶遮挡下半画面，塔尖屡被顶边裁切，缺乏字幕留白。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "多帧切掉教堂尖顶，第三帧遭屋顶遮挡且球状绿树削弱写实感。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "中段被大片平灰屋顶硬遮下半画幅，亮绿低模圆球树明显拉低高级感。"
+        ]
+      ],
+      "rank": 9
+    },
+    {
+      "id": 9,
+      "slug": "09_Dive_Kingsway_Axis",
+      "category": "Axial Dive Flyover",
+      "title": "Axial Flyover down Kingsway skimming over Bush House to Thames",
+      "mean": 6.9,
+      "median": 6.75,
+      "stdev": 0.5,
+      "min": 6.4,
+      "max": 8.0,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 8,
+        "J2_Architecture_Space": 7.4,
+        "J3_GoldenHour_Lighting": 6.8,
+        "J4_Composition_Framing": 6.6,
+        "J5_Detail_QA_Critic": 6.5,
+        "J6_Editorial_Utility": 6.7,
+        "J7_London_Landmarks": 6.8,
+        "J8_Viewer_Impact": 6.4
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "沿中轴线直推并顺势掠过布什大厦屋顶，前景遮挡与远景天际线衔接明确。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "沿国王大道中轴直指布什大楼，建立起北向南贯通泰晤士河的轴线意向。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "沿轴线望向河岸带有柔和逆光薄雾，前段峡谷内建筑明暗交界对比清晰。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前两帧国王大道轴线对称感强，前中远景层层递进指向布什大楼。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "前段轴线道路标线清晰，左侧八角亭屋顶与布什大厦机电设备有一定层次。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "开场轴线对称构图工整，利于中段卡点切入，远景隐约带出泰晤士河方向。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "精准还原国王大道直指布什大厦的城市轴线，远眺泰晤士南岸天际。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "沿国王大道中轴推进起势稳重，远处泰晤士河与地标若隐若现。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "后三帧高度略低，大片灰白平屋顶占据前景，削弱了飞越至河岸的开阔感。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "后半段过多贴近布什大楼平屋顶与重复窗格，压抑了下方街道空间感。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "后半段被冷灰平屋顶与背光面占据，苍白天空与缺失水光削弱黄金时刻感。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "后三帧平屋顶占据下半画面，泰晤士河仅剩窄缝未能敞开视野。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "后三帧贴近大片单调灰平屋顶且窗洞死黑重复，对岸远景暴露简陋红棕方块楼。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "后半段贴近杂乱灰屋顶且被楼体遮挡视线，未能兑现俯冲见河的收尾张力。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "布什大厦缺失标志性古典拱门柱廊，后半段平屋顶占比过高显单调。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "后半段沦为贴着平灰屋顶设备箱平飞，期待中的俯冲临河哇时刻落空。"
+        ]
+      ],
+      "rank": 10
+    },
+    {
+      "id": 6,
+      "slug": "06_Orbit_StMary_LeStrand",
+      "category": "Landmark Orbit",
+      "title": "Golden Backlit Orbit around St Mary-le-Strand & Bush House",
+      "mean": 6.76,
+      "median": 6.7,
+      "stdev": 0.68,
+      "min": 5.5,
+      "max": 7.9,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 6.4,
+        "J2_Architecture_Space": 7.1,
+        "J3_GoldenHour_Lighting": 7.9,
+        "J4_Composition_Framing": 5.5,
+        "J5_Detail_QA_Critic": 6.7,
+        "J6_Editorial_Utility": 6.4,
+        "J7_London_Landmarks": 7.4,
+        "J8_Viewer_Impact": 6.7
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "环绕巴洛克教堂形成立体视差与光影明暗过渡，主体建筑结构交代较清晰。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "环绕视角清晰刻画圣玛丽教堂巴洛克塔楼及在河岸街分叉口的岛屿锚点。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "侧逆低角度暖阳精准勾勒巴洛克石雕立体感，树影与湿润街面反光层次丰富。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "第五帧街廊居中框住圣玛丽教堂，周边立面围合出清晰空间关系。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "圣玛丽教堂巴洛克尖塔、柱廊与金属屋脊线条利落，枯树剪影质感不错。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "暖金色侧逆光突出圣玛丽教堂主体，前后半段局部可裁切为地标特写空镜。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "圣玛丽教堂巴洛克钟塔与半圆门廊精巧清晰，居中岛状场域感明确。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "逆光环绕巴洛克小教堂开场光影柔和，建筑立面与枯树颇具冬日氛围。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "第3帧前景屋顶女儿墙横切遮挡下半画面，第6帧右侧屋顶侵入致节奏断层。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "第3帧前景被大块平屋顶女儿墙严重遮挡，周边新月建筑立面偏平板。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "第3帧被暗灰平屋顶遮挡破坏氛围，后段教堂背光面偏灰暗削弱暖金质感。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前四帧尖塔频繁裁顶，第三帧前景女儿墙横切遮挡教堂下半部。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "第三帧前景灰女儿墙与平屋顶严重遮挡教堂下缘，末帧右侧大块灰顶喧宾夺主。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "第三帧遭前景女儿墙严重遮挡，末帧右侧被楼体切入，难以完整6秒直出。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "第三帧前景平屋顶严重遮挡教堂主体，背景布什大厦缺乏古典特征。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "第3帧被屋顶女儿墙严重截断画面，结尾又撞上大楼遮挡，中断沉浸感。"
+        ]
+      ],
+      "rank": 11
+    },
+    {
+      "id": 2,
+      "slug": "02_TopDown_Somerset_PullUp",
+      "category": "Top-Down Vertical Crane",
+      "title": "Vertical Top-Down Pull-Up from Somerset Courtyard",
+      "mean": 6.6,
+      "median": 6.1,
+      "stdev": 0.99,
+      "min": 5.6,
+      "max": 8.4,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 7.8,
+        "J2_Architecture_Space": 6.1,
+        "J3_GoldenHour_Lighting": 6.1,
+        "J4_Composition_Framing": 7.2,
+        "J5_Detail_QA_Critic": 5.6,
+        "J6_Editorial_Utility": 8.4,
+        "J7_London_Landmarks": 5.8,
+        "J8_Viewer_Impact": 5.8
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "垂直拉升叠加轻柔旋转，由封闭中庭逐层打开至街区全貌，空间张力自然。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "垂直拉升交代了萨默塞特府围合庭院与河岸街及泰晤士河的邻接关系。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "尾段拉升后暖金屋顶与河岸光影渐次展开，冷暖分区具备一定层次感。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "起幅庭院对称工整，拉升伴随微旋逐步展露萨默塞特府全貌。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "庭院四周立面窗洞节奏工整，拉升后段可见穹顶天窗与街区肌理过渡。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "起幅中庭灰面极简干净，留白极佳适合主标题压字，拉升揭示节奏利于卡点。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "后半段拉升交代出萨默塞特府对称院落、圆顶与泰晤士河岸关系。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "垂直拉升逐步显露萨默塞特宫对称格局与河岸，收尾有一定建筑美学。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "起幅前两帧空旷灰暗中庭缺乏视觉锚点，末两帧尺度扩张节奏略有放缓。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "前半段中庭呈空白灰板、两侧体量僵硬，缺乏铺装与古典建筑细节。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "前半程中庭几乎全被冷暗阴影笼罩，缺乏黄金时刻暖色氛围与高光点缀。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前两帧大面积灰白地面缺乏焦点，末段底边裁切穹顶与河岸。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "前三帧几乎全是空洞无纹理的灰白庭院与死灰屋顶，后段显露简陋平顶体块。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "前两秒无字幕时略显单调扁平，拉升终点未充分展开滨河天际线。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "前三帧几乎全是光秃灰暗的矩形中庭，缺乏喷泉细节与地标辨识。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "前三秒几乎全是空荡灰蓝中庭方块，开场极度平淡，极易在短视频被划走。"
+        ]
+      ],
+      "rank": 12
+    },
+    {
+      "id": 11,
+      "slug": "11_Street_Wellington_Push",
+      "category": "Street-Level Glide",
+      "title": "Street Push up Wellington Street past Lyceum & Tavistock",
+      "mean": 6.25,
+      "median": 6.3,
+      "stdev": 0.27,
+      "min": 5.8,
+      "max": 6.7,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 5.8,
+        "J2_Architecture_Space": 6.7,
+        "J3_GoldenHour_Lighting": 6.4,
+        "J4_Composition_Framing": 6.4,
+        "J5_Detail_QA_Critic": 5.9,
+        "J6_Editorial_Utility": 6.3,
+        "J7_London_Landmarks": 6.3,
+        "J8_Viewer_Impact": 6.2
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "起幅利用转角暖光立面与街道曲线建立柔和推进感，中段街铺视差较自然。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "前半段街角弧形立面与商铺招牌尺度可信，具备伦敦商业街区氛围。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "开场两帧暖金夕阳斜扫古典石材立面，与冷影路面及微暖窗光形成不错对比。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "前三帧斜向街道引导自然，右侧受光转角与暗部红砖形成明暗平衡。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "前四帧商铺招牌、铁艺阳台与古典窗套刻画清晰，街景建筑立面有可读性。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "街道低空推进带来人视尺度变化，前半段暖光立面可丰富中段混剪节奏。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "沿街商铺招牌清晰可辨，转角石砌与红砖立面具有考文特花园气息。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "开场暖阳斜照复古街角与商铺招牌，前两秒具备一定伦敦漫步代入感。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "运镜速度平淡缺乏高低起伏，后两帧直面大块死黑背光墙体导致落幅憋闷。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "后半段直冲入简陋深褐方盒建筑，且空旷无细部的人行道削弱真实度。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "后四帧迅速跌入沉闷背光区，哑光红砖与灰暗路面导致黄金时刻氛围中断。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "后两帧暗色方楼突兀闯入前景占据半幅画面，彻底打断视线延伸。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "后两帧直推暗棕简模方块与平板假窗，左侧露无纹理灰体块且路面极度空旷。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "尾段直面暗沉棕楼立面且街道空荡，缺乏收口落点与开阔留白空间。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "未能凸显莱塞姆剧院古典门廊，末尾直面粗糙深棕砖楼破坏沉浸感。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "街面空无一人且后半段直对黑褐方楼，缺乏情绪高潮，观感偏空洞游戏风。"
+        ]
+      ],
+      "rank": 13
+    },
+    {
+      "id": 10,
+      "slug": "10_Street_Essex_Descent",
+      "category": "Street-Level Glide",
+      "title": "Golden Street Descent down Essex Street toward Thames",
+      "mean": 6.22,
+      "median": 6.05,
+      "stdev": 0.93,
+      "min": 5.2,
+      "max": 8.5,
+      "top3_votes": 0,
+      "top1_votes": 0,
+      "per_judge": {
+        "J1_Cinematography": 6,
+        "J2_Architecture_Space": 8.5,
+        "J3_GoldenHour_Lighting": 5.8,
+        "J4_Composition_Framing": 6.3,
+        "J5_Detail_QA_Critic": 6.3,
+        "J6_Editorial_Utility": 5.6,
+        "J7_London_Landmarks": 6.1,
+        "J8_Viewer_Impact": 5.2
+      },
+      "strengths": [
+        [
+          "J1_Cinematography",
+          "低空贴街推进强化了红砖窄巷的纵深透视与路灯节奏，街区沉浸感较好。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "窄巷高宽比与红砖石材立面韵律真实，尽端拱门构筑出典型伦敦巷道叙事。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "前段墙面暖色壁灯在冷暗巷道中形成微弱点缀，上方保留一丝晴空对比。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "窄街一点透视对称利落，两侧立面与路缘线汇聚成明确中心焦点。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "红砖石柱线脚与墙面暖色壁灯近景精致，窄巷历史建筑比例还原较好。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "起幅对称窄街配暖色壁灯具氛围反差，可剪取前两秒作低沉情绪过渡。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "红砖石砌窄巷配壁灯呈现埃塞克斯街与圣殿区一带的英伦街巷味。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "红砖拱窗与壁灯营造出狭窄古巷纵深，构图对称具备一定街景氛围。"
+        ]
+      ],
+      "weaknesses": [
+        [
+          "J1_Cinematography",
+          "全程单调直线前推且画面偏暗，落幅顶向封闭拱门，未兑现向河岸开阔预期。"
+        ],
+        [
+          "J2_Architecture_Space",
+          "巷内整体阴影过暗导致路面细节流失，且未穿出拱门展现河岸豁然开朗感。"
+        ],
+        [
+          "J3_GoldenHour_Lighting",
+          "整条窄街几乎全程沉入死黑冷影，完全缺失夕照暖光、轮廓光与路面高光。"
+        ],
+        [
+          "J4_Composition_Framing",
+          "天空压缩成窄缝显局促，六帧构图雷同且尽头被暗色立面封死。"
+        ],
+        [
+          "J5_Detail_QA_Critic",
+          "后四帧窄巷整体陷入暗部死黑，路面缺乏路缘与道具且材质平淡，远端露球树。"
+        ],
+        [
+          "J6_Editorial_Utility",
+          "全程深阴影严重欠曝，末尾撞向暗墙拱门未见泰晤士河，难融入金色成片。"
+        ],
+        [
+          "J7_London_Landmarks",
+          "整体背光过暗且尽头止于拱门，未能看见泰晤士河或核心地标。"
+        ],
+        [
+          "J8_Viewer_Impact",
+          "全片死暗无光且尽头被砖墙堵死，完全不见泰晤士河，压抑沉闷无传播力。"
+        ]
+      ],
+      "rank": 14
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "rank": 28,
+  "osm_id": "196657752",
+  "label": "10 London | 196657752 Christopher's",
+  "zip_key": "mesh/341.json",
+  "dist_from_kcl_m": 260.0,
+  "center_xy": [
+    -176.38,
+    226.33
+  ],
+  "lat_lon": [
+    51.511987,
+    -0.119755
+  ],
+  "osm_tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Christopher's"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 200,
+  "z_current_min": 15.65,
+  "z_current_max": 38.29,
+  "z_ground_min": 16.01,
+  "z_ground_max": 17.06,
+  "z_ground_avg": 16.53,
+  "lidar_p50": 36.5,
+  "lidar_p75": 37.6,
+  "lidar_p95": 38.47,
+  "polygons": [
+    {
+      "area": 308.14,
+      "exterior": [
+        [
+          -192.209,
+          229.291
+        ],
+        [
+          -186.61,
+          220.267
+        ],
+        [
+          -184.425,
+          219.161
+        ],
+        [
+          -160.493,
+          223.126
+        ],
+        [
+          -161.959,
+          233.493
+        ],
+        [
+          -175.391,
+          231.948
+        ],
+        [
+          -192.209,
+          229.291
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -192.209,
+            229.291
+          ],
+          "p1": [
+            -186.61,
+            220.267
+          ],
+          "length": 10.62,
+          "dir": [
+            0.52722,
+            -0.84973
+          ],
+          "normal": [
+            -0.84973,
+            -0.52722
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 7.59,
+          "z_ground_0": 17.056,
+          "z_ground_1": 16.511
+        },
+        {
+          "p0": [
+            -186.61,
+            220.267
+          ],
+          "p1": [
+            -184.425,
+            219.161
+          ],
+          "length": 2.449,
+          "dir": [
+            0.89221,
+            -0.45162
+          ],
+          "normal": [
+            -0.45162,
+            -0.89221
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 5.4,
+          "z_ground_0": 16.511,
+          "z_ground_1": 16.344
+        },
+        {
+          "p0": [
+            -184.425,
+            219.161
+          ],
+          "p1": [
+            -160.493,
+            223.126
+          ],
+          "length": 24.258,
+          "dir": [
+            0.98655,
+            0.16345
+          ],
+          "normal": [
+            0.16345,
+            -0.98655
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 5.29,
+          "z_ground_0": 16.344,
+          "z_ground_1": 16.014
+        },
+        {
+          "p0": [
+            -160.493,
+            223.126
+          ],
+          "p1": [
+            -161.959,
+            233.493
+          ],
+          "length": 10.47,
+          "dir": [
+            -0.14002,
+            0.99015
+          ],
+          "normal": [
+            0.99015,
+            0.14002
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Exeter Street",
+          "street_dist": 10.61,
+          "z_ground_0": 16.014,
+          "z_ground_1": 16.392
+        },
+        {
+          "p0": [
+            -161.959,
+            233.493
+          ],
+          "p1": [
+            -175.391,
+            231.948
+          ],
+          "length": 13.521,
+          "dir": [
+            -0.99345,
+            -0.11427
+          ],
+          "normal": [
+            -0.11427,
+            0.99345
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 16.13,
+          "z_ground_0": 16.392,
+          "z_ground_1": 16.846
+        },
+        {
+          "p0": [
+            -175.391,
+            231.948
+          ],
+          "p1": [
+            -192.209,
+            229.291
+          ],
+          "length": 17.027,
+          "dir": [
+            -0.98775,
+            -0.15605
+          ],
+          "normal": [
+            -0.15605,
+            0.98775
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 15.48,
+          "z_ground_0": 16.846,
+          "z_ground_1": 17.056
+        }
+      ]
+    }
+  ]
+}

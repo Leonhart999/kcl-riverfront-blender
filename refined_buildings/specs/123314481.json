@@ -1,0 +1,358 @@
+{
+  "rank": 22,
+  "osm_id": "123314481",
+  "label": "10 London | 123314481 commercial",
+  "zip_key": "mesh/16.json",
+  "dist_from_kcl_m": 249.6,
+  "center_xy": [
+    -21.03,
+    318.22
+  ],
+  "lat_lon": [
+    51.513305,
+    -0.11824
+  ],
+  "osm_tags": {
+    "building": "commercial",
+    "building:levels": "10",
+    "building:material": "sandstone"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Drury Lane",
+    "Kean Street",
+    "Kingsway",
+    "Strand Underpass"
+  ],
+  "orig_faces": 888,
+  "z_current_min": 16.69,
+  "z_current_max": 54.09,
+  "z_ground_min": 17.05,
+  "z_ground_max": 18.44,
+  "z_ground_avg": 17.72,
+  "lidar_p50": 50.84,
+  "lidar_p75": 54.36,
+  "lidar_p95": 55.3,
+  "polygons": [
+    {
+      "area": 2126.37,
+      "exterior": [
+        [
+          -50.735,
+          322.651
+        ],
+        [
+          -51.161,
+          320.456
+        ],
+        [
+          -33.739,
+          295.614
+        ],
+        [
+          -29.546,
+          294.039
+        ],
+        [
+          -16.678,
+          296.718
+        ],
+        [
+          -4.22,
+          298.862
+        ],
+        [
+          8.873,
+          313.425
+        ],
+        [
+          9.078,
+          342.331
+        ],
+        [
+          -21.543,
+          342.411
+        ],
+        [
+          -23.738,
+          340.593
+        ],
+        [
+          -31.9,
+          334.605
+        ],
+        [
+          -50.735,
+          322.651
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -50.735,
+            322.651
+          ],
+          "p1": [
+            -51.161,
+            320.456
+          ],
+          "length": 2.236,
+          "dir": [
+            -0.19052,
+            -0.98168
+          ],
+          "normal": [
+            -0.98168,
+            0.19052
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Drury Lane",
+          "street_dist": 1.15,
+          "z_ground_0": 18.256,
+          "z_ground_1": 18.188
+        },
+        {
+          "p0": [
+            -51.161,
+            320.456
+          ],
+          "p1": [
+            -33.739,
+            295.614
+          ],
+          "length": 30.342,
+          "dir": [
+            0.57418,
+            -0.81873
+          ],
+          "normal": [
+            -0.81873,
+            -0.57418
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Drury Lane",
+          "street_dist": 1.29,
+          "z_ground_0": 18.188,
+          "z_ground_1": 17.122
+        },
+        {
+          "p0": [
+            -33.739,
+            295.614
+          ],
+          "p1": [
+            -29.546,
+            294.039
+          ],
+          "length": 4.479,
+          "dir": [
+            0.93614,
+            -0.35164
+          ],
+          "normal": [
+            -0.35164,
+            -0.93614
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Drury Lane",
+          "street_dist": 2.94,
+          "z_ground_0": 17.122,
+          "z_ground_1": 17.048
+        },
+        {
+          "p0": [
+            -29.546,
+            294.039
+          ],
+          "p1": [
+            -16.678,
+            296.718
+          ],
+          "length": 13.144,
+          "dir": [
+            0.97901,
+            0.20382
+          ],
+          "normal": [
+            0.20382,
+            -0.97901
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 4.08,
+          "z_ground_0": 17.048,
+          "z_ground_1": 17.077
+        },
+        {
+          "p0": [
+            -16.678,
+            296.718
+          ],
+          "p1": [
+            -4.22,
+            298.862
+          ],
+          "length": 12.641,
+          "dir": [
+            0.98551,
+            0.1696
+          ],
+          "normal": [
+            0.1696,
+            -0.98551
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 4.27,
+          "z_ground_0": 17.077,
+          "z_ground_1": 17.084
+        },
+        {
+          "p0": [
+            -4.22,
+            298.862
+          ],
+          "p1": [
+            8.873,
+            313.425
+          ],
+          "length": 19.583,
+          "dir": [
+            0.66858,
+            0.74364
+          ],
+          "normal": [
+            0.74364,
+            -0.66858
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 4.61,
+          "z_ground_0": 17.084,
+          "z_ground_1": 17.254
+        },
+        {
+          "p0": [
+            8.873,
+            313.425
+          ],
+          "p1": [
+            9.078,
+            342.331
+          ],
+          "length": 28.907,
+          "dir": [
+            0.00709,
+            0.99997
+          ],
+          "normal": [
+            0.99997,
+            -0.00709
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kingsway",
+          "street_dist": 3.65,
+          "z_ground_0": 17.254,
+          "z_ground_1": 17.574
+        },
+        {
+          "p0": [
+            9.078,
+            342.331
+          ],
+          "p1": [
+            -21.543,
+            342.411
+          ],
+          "length": 30.621,
+          "dir": [
+            -1.0,
+            0.00261
+          ],
+          "normal": [
+            0.00261,
+            1.0
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Kingsway",
+          "street_dist": 19.01,
+          "z_ground_0": 17.574,
+          "z_ground_1": 18.407
+        },
+        {
+          "p0": [
+            -21.543,
+            342.411
+          ],
+          "p1": [
+            -23.738,
+            340.593
+          ],
+          "length": 2.85,
+          "dir": [
+            -0.77014,
+            -0.63787
+          ],
+          "normal": [
+            -0.63787,
+            0.77014
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 7.1,
+          "z_ground_0": 18.407,
+          "z_ground_1": 18.442
+        },
+        {
+          "p0": [
+            -23.738,
+            340.593
+          ],
+          "p1": [
+            -31.9,
+            334.605
+          ],
+          "length": 10.123,
+          "dir": [
+            -0.80629,
+            -0.59153
+          ],
+          "normal": [
+            -0.59153,
+            0.80629
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 6.11,
+          "z_ground_0": 18.442,
+          "z_ground_1": 18.433
+        },
+        {
+          "p0": [
+            -31.9,
+            334.605
+          ],
+          "p1": [
+            -50.735,
+            322.651
+          ],
+          "length": 22.308,
+          "dir": [
+            -0.84431,
+            -0.53586
+          ],
+          "normal": [
+            -0.53586,
+            0.84431
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Kean Street",
+          "street_dist": 5.57,
+          "z_ground_0": 18.433,
+          "z_ground_1": 18.256
+        }
+      ]
+    }
+  ]
+}

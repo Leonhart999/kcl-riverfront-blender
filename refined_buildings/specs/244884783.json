@@ -1,0 +1,192 @@
+{
+  "rank": 46,
+  "osm_id": "244884783",
+  "label": "10 London | 244884783 Sykes & Son Limited",
+  "zip_key": "mesh/1030.json",
+  "dist_from_kcl_m": 274.4,
+  "center_xy": [
+    307.57,
+    106.95
+  ],
+  "lat_lon": [
+    51.512755,
+    -0.112684
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "Sykes & Son Limited",
+    "roof:levels": "1"
+  },
+  "nearby_streets": [
+    "Devereux Court",
+    "Essex Street",
+    "Fountain Court",
+    "Little Essex Street",
+    "New Court"
+  ],
+  "orig_faces": 50,
+  "z_current_min": 8.36,
+  "z_current_max": 23.79,
+  "z_ground_min": 8.72,
+  "z_ground_max": 9.16,
+  "z_ground_avg": 8.97,
+  "lidar_p50": 23.38,
+  "lidar_p75": 23.5,
+  "lidar_p95": 23.8,
+  "polygons": [
+    {
+      "area": 51.46,
+      "exterior": [
+        [
+          304.136,
+          111.188
+        ],
+        [
+          305.672,
+          102.067
+        ],
+        [
+          311.005,
+          102.603
+        ],
+        [
+          309.762,
+          111.838
+        ],
+        [
+          306.214,
+          111.55
+        ],
+        [
+          304.136,
+          111.188
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            304.136,
+            111.188
+          ],
+          "p1": [
+            305.672,
+            102.067
+          ],
+          "length": 9.249,
+          "dir": [
+            0.16606,
+            -0.98611
+          ],
+          "normal": [
+            -0.98611,
+            -0.16606
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Devereux Court",
+          "street_dist": 7.22,
+          "z_ground_0": 9.065,
+          "z_ground_1": 8.716
+        },
+        {
+          "p0": [
+            305.672,
+            102.067
+          ],
+          "p1": [
+            311.005,
+            102.603
+          ],
+          "length": 5.36,
+          "dir": [
+            0.99499,
+            0.1
+          ],
+          "normal": [
+            0.1,
+            -0.99499
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 2.57,
+          "z_ground_0": 8.716,
+          "z_ground_1": 8.798
+        },
+        {
+          "p0": [
+            311.005,
+            102.603
+          ],
+          "p1": [
+            309.762,
+            111.838
+          ],
+          "length": 9.318,
+          "dir": [
+            -0.13339,
+            0.99106
+          ],
+          "normal": [
+            0.99106,
+            0.13339
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Devereux Court",
+          "street_dist": 7.2,
+          "z_ground_0": 8.798,
+          "z_ground_1": 9.161
+        },
+        {
+          "p0": [
+            309.762,
+            111.838
+          ],
+          "p1": [
+            306.214,
+            111.55
+          ],
+          "length": 3.56,
+          "dir": [
+            -0.99672,
+            -0.08091
+          ],
+          "normal": [
+            -0.08091,
+            0.99672
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 11.91,
+          "z_ground_0": 9.161,
+          "z_ground_1": 9.102
+        },
+        {
+          "p0": [
+            306.214,
+            111.55
+          ],
+          "p1": [
+            304.136,
+            111.188
+          ],
+          "length": 2.109,
+          "dir": [
+            -0.98516,
+            -0.17162
+          ],
+          "normal": [
+            -0.17162,
+            0.98516
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Devereux Court",
+          "street_dist": 11.9,
+          "z_ground_0": 9.102,
+          "z_ground_1": 9.065
+        }
+      ]
+    }
+  ]
+}

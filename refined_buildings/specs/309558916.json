@@ -1,0 +1,775 @@
+{
+  "rank": 16,
+  "osm_id": "309558916",
+  "label": "10 London | 309558916 Covington & Burling",
+  "zip_key": "mesh/114.json",
+  "dist_from_kcl_m": 237.3,
+  "center_xy": [
+    210.38,
+    234.89
+  ],
+  "lat_lon": [
+    51.513457,
+    -0.114706
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:material": "brick",
+    "name": "Covington & Burling"
+  },
+  "nearby_streets": [
+    "Clement's Inn",
+    "Strand"
+  ],
+  "orig_faces": 812,
+  "z_current_min": 10.32,
+  "z_current_max": 42.72,
+  "z_ground_min": 10.68,
+  "z_ground_max": 14.0,
+  "z_ground_avg": 12.86,
+  "lidar_p50": 39.95,
+  "lidar_p75": 41.54,
+  "lidar_p95": 45.99,
+  "polygons": [
+    {
+      "area": 1202.95,
+      "exterior": [
+        [
+          195.18,
+          247.652
+        ],
+        [
+          197.644,
+          243.178
+        ],
+        [
+          200.074,
+          243.58
+        ],
+        [
+          202.809,
+          242.366
+        ],
+        [
+          203.94,
+          243.679
+        ],
+        [
+          212.857,
+          242.737
+        ],
+        [
+          211.159,
+          225.206
+        ],
+        [
+          209.628,
+          225.296
+        ],
+        [
+          209.538,
+          226.575
+        ],
+        [
+          199.986,
+          227.711
+        ],
+        [
+          198.807,
+          225.945
+        ],
+        [
+          191.295,
+          213.048
+        ],
+        [
+          197.611,
+          211.438
+        ],
+        [
+          221.771,
+          208.826
+        ],
+        [
+          222.651,
+          213.227
+        ],
+        [
+          225.403,
+          212.929
+        ],
+        [
+          226.176,
+          217.414
+        ],
+        [
+          229.407,
+          250.409
+        ],
+        [
+          223.631,
+          260.24
+        ],
+        [
+          214.943,
+          260.96
+        ],
+        [
+          214.536,
+          257.773
+        ],
+        [
+          207.381,
+          258.305
+        ],
+        [
+          207.096,
+          255.052
+        ],
+        [
+          204.95,
+          255.278
+        ],
+        [
+          197.871,
+          250.564
+        ],
+        [
+          198.283,
+          249.533
+        ],
+        [
+          195.18,
+          247.652
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            195.18,
+            247.652
+          ],
+          "p1": [
+            197.644,
+            243.178
+          ],
+          "length": 5.108,
+          "dir": [
+            0.48241,
+            -0.87594
+          ],
+          "normal": [
+            -0.87594,
+            -0.48241
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 28.25,
+          "z_ground_0": 13.224,
+          "z_ground_1": 13.296
+        },
+        {
+          "p0": [
+            197.644,
+            243.178
+          ],
+          "p1": [
+            200.074,
+            243.58
+          ],
+          "length": 2.463,
+          "dir": [
+            0.98659,
+            0.16321
+          ],
+          "normal": [
+            0.16321,
+            -0.98659
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 28.65,
+          "z_ground_0": 13.296,
+          "z_ground_1": 13.427
+        },
+        {
+          "p0": [
+            200.074,
+            243.58
+          ],
+          "p1": [
+            202.809,
+            242.366
+          ],
+          "length": 2.992,
+          "dir": [
+            0.914,
+            -0.4057
+          ],
+          "normal": [
+            -0.4057,
+            -0.914
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 27.84,
+          "z_ground_0": 13.427,
+          "z_ground_1": 13.495
+        },
+        {
+          "p0": [
+            202.809,
+            242.366
+          ],
+          "p1": [
+            203.94,
+            243.679
+          ],
+          "length": 1.733,
+          "dir": [
+            0.65264,
+            0.75767
+          ],
+          "normal": [
+            0.75767,
+            -0.65264
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 27.06,
+          "z_ground_0": 13.495,
+          "z_ground_1": 13.558
+        },
+        {
+          "p0": [
+            203.94,
+            243.679
+          ],
+          "p1": [
+            212.857,
+            242.737
+          ],
+          "length": 8.967,
+          "dir": [
+            0.99447,
+            -0.10506
+          ],
+          "normal": [
+            -0.10506,
+            -0.99447
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 24.14,
+          "z_ground_0": 13.558,
+          "z_ground_1": 13.52
+        },
+        {
+          "p0": [
+            212.857,
+            242.737
+          ],
+          "p1": [
+            211.159,
+            225.206
+          ],
+          "length": 17.613,
+          "dir": [
+            -0.09641,
+            -0.99534
+          ],
+          "normal": [
+            -0.99534,
+            0.09641
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 19.56,
+          "z_ground_0": 13.52,
+          "z_ground_1": 12.642
+        },
+        {
+          "p0": [
+            211.159,
+            225.206
+          ],
+          "p1": [
+            209.628,
+            225.296
+          ],
+          "length": 1.534,
+          "dir": [
+            -0.99828,
+            0.05868
+          ],
+          "normal": [
+            0.05868,
+            0.99828
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 20.24,
+          "z_ground_0": 12.642,
+          "z_ground_1": 12.662
+        },
+        {
+          "p0": [
+            209.628,
+            225.296
+          ],
+          "p1": [
+            209.538,
+            226.575
+          ],
+          "length": 1.282,
+          "dir": [
+            -0.07019,
+            0.99753
+          ],
+          "normal": [
+            0.99753,
+            0.07019
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 21.12,
+          "z_ground_0": 12.662,
+          "z_ground_1": 12.813
+        },
+        {
+          "p0": [
+            209.538,
+            226.575
+          ],
+          "p1": [
+            199.986,
+            227.711
+          ],
+          "length": 9.619,
+          "dir": [
+            -0.993,
+            0.1181
+          ],
+          "normal": [
+            0.1181,
+            0.993
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 26.04,
+          "z_ground_0": 12.813,
+          "z_ground_1": 12.984
+        },
+        {
+          "p0": [
+            199.986,
+            227.711
+          ],
+          "p1": [
+            198.807,
+            225.945
+          ],
+          "length": 2.123,
+          "dir": [
+            -0.55524,
+            -0.83169
+          ],
+          "normal": [
+            -0.83169,
+            0.55524
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 27.04,
+          "z_ground_0": 12.984,
+          "z_ground_1": 12.821
+        },
+        {
+          "p0": [
+            198.807,
+            225.945
+          ],
+          "p1": [
+            191.295,
+            213.048
+          ],
+          "length": 14.925,
+          "dir": [
+            -0.50331,
+            -0.86411
+          ],
+          "normal": [
+            -0.86411,
+            0.50331
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 19.11,
+          "z_ground_0": 12.821,
+          "z_ground_1": 11.045
+        },
+        {
+          "p0": [
+            191.295,
+            213.048
+          ],
+          "p1": [
+            197.611,
+            211.438
+          ],
+          "length": 6.518,
+          "dir": [
+            0.96901,
+            -0.24701
+          ],
+          "normal": [
+            -0.24701,
+            -0.96901
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 11.85,
+          "z_ground_0": 11.045,
+          "z_ground_1": 10.867
+        },
+        {
+          "p0": [
+            197.611,
+            211.438
+          ],
+          "p1": [
+            221.771,
+            208.826
+          ],
+          "length": 24.301,
+          "dir": [
+            0.99421,
+            -0.10749
+          ],
+          "normal": [
+            -0.10749,
+            -0.99421
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 11.3,
+          "z_ground_0": 10.867,
+          "z_ground_1": 10.684
+        },
+        {
+          "p0": [
+            221.771,
+            208.826
+          ],
+          "p1": [
+            222.651,
+            213.227
+          ],
+          "length": 4.488,
+          "dir": [
+            0.19607,
+            0.98059
+          ],
+          "normal": [
+            0.98059,
+            -0.19607
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 7.32,
+          "z_ground_0": 10.684,
+          "z_ground_1": 10.992
+        },
+        {
+          "p0": [
+            222.651,
+            213.227
+          ],
+          "p1": [
+            225.403,
+            212.929
+          ],
+          "length": 2.768,
+          "dir": [
+            0.99419,
+            -0.10766
+          ],
+          "normal": [
+            -0.10766,
+            -0.99419
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 5.62,
+          "z_ground_0": 10.992,
+          "z_ground_1": 10.956
+        },
+        {
+          "p0": [
+            225.403,
+            212.929
+          ],
+          "p1": [
+            226.176,
+            217.414
+          ],
+          "length": 4.551,
+          "dir": [
+            0.16985,
+            0.98547
+          ],
+          "normal": [
+            0.98547,
+            -0.16985
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 3.97,
+          "z_ground_0": 10.956,
+          "z_ground_1": 11.482
+        },
+        {
+          "p0": [
+            226.176,
+            217.414
+          ],
+          "p1": [
+            229.407,
+            250.409
+          ],
+          "length": 33.153,
+          "dir": [
+            0.09746,
+            0.99524
+          ],
+          "normal": [
+            0.99524,
+            -0.09746
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 3.86,
+          "z_ground_0": 11.482,
+          "z_ground_1": 13.468
+        },
+        {
+          "p0": [
+            229.407,
+            250.409
+          ],
+          "p1": [
+            223.631,
+            260.24
+          ],
+          "length": 11.402,
+          "dir": [
+            -0.50657,
+            0.8622
+          ],
+          "normal": [
+            0.8622,
+            0.50657
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 3.25,
+          "z_ground_0": 13.468,
+          "z_ground_1": 13.677
+        },
+        {
+          "p0": [
+            223.631,
+            260.24
+          ],
+          "p1": [
+            214.943,
+            260.96
+          ],
+          "length": 8.718,
+          "dir": [
+            -0.99658,
+            0.08259
+          ],
+          "normal": [
+            0.08259,
+            0.99658
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 5.47,
+          "z_ground_0": 13.677,
+          "z_ground_1": 13.941
+        },
+        {
+          "p0": [
+            214.943,
+            260.96
+          ],
+          "p1": [
+            214.536,
+            257.773
+          ],
+          "length": 3.213,
+          "dir": [
+            -0.12668,
+            -0.99194
+          ],
+          "normal": [
+            -0.99194,
+            0.12668
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 8.01,
+          "z_ground_0": 13.941,
+          "z_ground_1": 13.931
+        },
+        {
+          "p0": [
+            214.536,
+            257.773
+          ],
+          "p1": [
+            207.381,
+            258.305
+          ],
+          "length": 7.175,
+          "dir": [
+            -0.99725,
+            0.07415
+          ],
+          "normal": [
+            0.07415,
+            0.99725
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 10.41,
+          "z_ground_0": 13.931,
+          "z_ground_1": 14.003
+        },
+        {
+          "p0": [
+            207.381,
+            258.305
+          ],
+          "p1": [
+            207.096,
+            255.052
+          ],
+          "length": 3.265,
+          "dir": [
+            -0.08728,
+            -0.99618
+          ],
+          "normal": [
+            -0.99618,
+            0.08728
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 12.97,
+          "z_ground_0": 14.003,
+          "z_ground_1": 13.941
+        },
+        {
+          "p0": [
+            207.096,
+            255.052
+          ],
+          "p1": [
+            204.95,
+            255.278
+          ],
+          "length": 2.158,
+          "dir": [
+            -0.9945,
+            0.10473
+          ],
+          "normal": [
+            0.10473,
+            0.9945
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 14.87,
+          "z_ground_0": 13.941,
+          "z_ground_1": 13.909
+        },
+        {
+          "p0": [
+            204.95,
+            255.278
+          ],
+          "p1": [
+            197.871,
+            250.564
+          ],
+          "length": 8.505,
+          "dir": [
+            -0.83234,
+            -0.55427
+          ],
+          "normal": [
+            -0.55427,
+            0.83234
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 19.24,
+          "z_ground_0": 13.909,
+          "z_ground_1": 13.447
+        },
+        {
+          "p0": [
+            197.871,
+            250.564
+          ],
+          "p1": [
+            198.283,
+            249.533
+          ],
+          "length": 1.11,
+          "dir": [
+            0.37108,
+            -0.9286
+          ],
+          "normal": [
+            -0.9286,
+            -0.37108
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 23.55,
+          "z_ground_0": 13.447,
+          "z_ground_1": 13.452
+        },
+        {
+          "p0": [
+            198.283,
+            249.533
+          ],
+          "p1": [
+            195.18,
+            247.652
+          ],
+          "length": 3.629,
+          "dir": [
+            -0.85515,
+            -0.51838
+          ],
+          "normal": [
+            -0.51838,
+            0.85515
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 25.53,
+          "z_ground_0": 13.452,
+          "z_ground_1": 13.224
+        }
+      ]
+    }
+  ]
+}

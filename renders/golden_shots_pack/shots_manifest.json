@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "slug": "01_TopDown_District_Drift",
+    "category": "Top-Down Aerial",
+    "title": "High Top-Down Drift over Somerset House, KCL & Aldwych",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      28.0,
+      28.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 999.0,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\01_TopDown_District_Drift.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\01_TopDown_District_Drift_sheet.png"
+  },
+  {
+    "id": 2,
+    "slug": "02_TopDown_Somerset_PullUp",
+    "category": "Top-Down Vertical Crane",
+    "title": "Vertical Top-Down Pull-Up from Somerset Courtyard",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      28.0,
+      24.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 999.0,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\02_TopDown_Somerset_PullUp.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\02_TopDown_Somerset_PullUp_sheet.png"
+  },
+  {
+    "id": 3,
+    "slug": "03_Flyover_Thames_LowSkim",
+    "category": "Low Water Flyover",
+    "title": "Low Golden Skim over the Thames past KCL Terrace",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      34.0,
+      30.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 9.42,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\03_Flyover_Thames_LowSkim.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\03_Flyover_Thames_LowSkim_sheet.png"
+  },
+  {
+    "id": 4,
+    "slug": "04_Flyover_Waterloo_Bridge",
+    "category": "Bridge Flyover",
+    "title": "Aerial Crossing over Waterloo Bridge into Strand",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      32.0,
+      28.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 11.1,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\04_Flyover_Waterloo_Bridge.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\04_Flyover_Waterloo_Bridge_sheet.png"
+  },
+  {
+    "id": 5,
+    "slug": "05_Flyover_Strand_Corridor",
+    "category": "Street Corridor Flyover",
+    "title": "Low Flyover along Strand past St Mary to St Clement Danes",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      32.0,
+      28.0
+    ],
+    "clearance": {
+      "min_lateral_m": 4.01,
+      "min_ground_m": 10.32,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\05_Flyover_Strand_Corridor.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\05_Flyover_Strand_Corridor_sheet.png"
+  },
+  {
+    "id": 6,
+    "slug": "06_Orbit_StMary_LeStrand",
+    "category": "Landmark Orbit",
+    "title": "Golden Backlit Orbit around St Mary-le-Strand & Bush House",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      36.0,
+      34.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 8.52,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\06_Orbit_StMary_LeStrand.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\06_Orbit_StMary_LeStrand_sheet.png"
+  },
+  {
+    "id": 7,
+    "slug": "07_Orbit_StClement_Danes",
+    "category": "Landmark Orbit",
+    "title": "Elevated Orbit around St Clement Danes Spire & Australia House",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      32.0,
+      32.0
+    ],
+    "clearance": {
+      "min_lateral_m": 14.65,
+      "min_ground_m": 7.05,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\07_Orbit_StClement_Danes.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\07_Orbit_StClement_Danes_sheet.png"
+  },
+  {
+    "id": 8,
+    "slug": "08_Flyover_Aldwych_Crescent",
+    "category": "Crescent Flyover",
+    "title": "Sweeping Arc Flyover along Aldwych Crescent",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      30.0,
+      32.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 8.41,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\08_Flyover_Aldwych_Crescent.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\08_Flyover_Aldwych_Crescent_sheet.png"
+  },
+  {
+    "id": 9,
+    "slug": "09_Dive_Kingsway_Axis",
+    "category": "Axial Dive Flyover",
+    "title": "Axial Flyover down Kingsway skimming over Bush House to Thames",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      34.0,
+      28.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 999.0,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\09_Dive_Kingsway_Axis.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\09_Dive_Kingsway_Axis_sheet.png"
+  },
+  {
+    "id": 10,
+    "slug": "10_Street_Essex_Descent",
+    "category": "Street-Level Glide",
+    "title": "Golden Street Descent down Essex Street toward Thames",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      30.0,
+      32.0
+    ],
+    "clearance": {
+      "min_lateral_m": 3.03,
+      "min_ground_m": 4.54,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\10_Street_Essex_Descent.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\10_Street_Essex_Descent_sheet.png"
+  },
+  {
+    "id": 11,
+    "slug": "11_Street_Wellington_Push",
+    "category": "Street-Level Glide",
+    "title": "Street Push up Wellington Street past Lyceum & Tavistock",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      28.0,
+      28.0
+    ],
+    "clearance": {
+      "min_lateral_m": 5.11,
+      "min_ground_m": 3.51,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\11_Street_Wellington_Push.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\11_Street_Wellington_Push_sheet.png"
+  },
+  {
+    "id": 12,
+    "slug": "12_Flyover_Temple_Roofs",
+    "category": "Rooftop Flyover",
+    "title": "Low Rooftop Flyover over Temple, Garden Ct & Devereux Ct",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      34.0,
+      32.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 10.64,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\12_Flyover_Temple_Roofs.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\12_Flyover_Temple_Roofs_sheet.png"
+  },
+  {
+    "id": 13,
+    "slug": "13_Reveal_KCL_Riverfront",
+    "category": "Cinematic Riverfront Track",
+    "title": "Golden Riverfront Side-Track Reveal of Somerset & KCL",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      48.0,
+      40.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 6.9,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\13_Reveal_KCL_Riverfront.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\13_Reveal_KCL_Riverfront_sheet.png"
+  },
+  {
+    "id": 14,
+    "slug": "14_PullBack_Grand_Sunset",
+    "category": "Grand Pull-Back Aerial",
+    "title": "Grand Diagonal Sunset Pull-Back over Full District",
+    "seconds": 6.0,
+    "fps": 12,
+    "frames": 72,
+    "resolution": "960x540",
+    "samples": 12,
+    "lens_mm": [
+      36.0,
+      30.0
+    ],
+    "clearance": {
+      "min_lateral_m": 999.0,
+      "min_ground_m": 999.0,
+      "near_los_blocks": 0
+    },
+    "mp4_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\videos\\14_PullBack_Grand_Sunset.mp4",
+    "sheet_path": "D:\\modeling\\KCL_Riverfront_20261214\\renders\\golden_shots_pack\\sheets\\14_PullBack_Grand_Sunset_sheet.png"
+  }
+]

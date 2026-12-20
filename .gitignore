@@ -14,6 +14,15 @@ dot_kcl_20261215/
 *.blend1
 *.blend2
 
-# Raw walk-preview PNG frame sequences & verbose Blender render logs
+# Local downloaded assets and search previews (not for redistribution)
+/assets/previews/
+/assets/**/*.glb
+
+# Raw frame sequences, lookdev tests and verbose Blender render logs
 renders/*_walk_preview/
+/renders/golden_reel_preview/frames/
+/renders/golden_shots_pack/frames/
+/renders/golden_shots_pack/atmo_compare/
+/renders/golden_shots_pack/cinema_v[3-7]/
 renders/**/*.log
+renders/**/*.started

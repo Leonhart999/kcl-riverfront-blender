@@ -1,0 +1,414 @@
+{
+  "rank": 45,
+  "osm_id": "27163672",
+  "label": "10 London | 27163672 Lyceum Theatre",
+  "zip_key": "mesh/738.json",
+  "dist_from_kcl_m": 274.1,
+  "center_xy": [
+    -216.24,
+    184.72
+  ],
+  "lat_lon": [
+    51.511501,
+    -0.120039
+  ],
+  "osm_tags": {
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "Lyceum Theatre",
+    "roof:shape": "flat"
+  },
+  "nearby_streets": [
+    "Burleigh Street",
+    "Exeter Street",
+    "Strand",
+    "Wellington Street"
+  ],
+  "orig_faces": 821,
+  "z_current_min": 12.06,
+  "z_current_max": 33.87,
+  "z_ground_min": 12.42,
+  "z_ground_max": 16.17,
+  "z_ground_avg": 13.82,
+  "lidar_p50": 32.06,
+  "lidar_p75": 37.79,
+  "lidar_p95": 39.77,
+  "polygons": [
+    {
+      "area": 2010.24,
+      "exterior": [
+        [
+          -247.519,
+          200.474
+        ],
+        [
+          -246.182,
+          188.864
+        ],
+        [
+          -242.483,
+          163.626
+        ],
+        [
+          -235.368,
+          164.435
+        ],
+        [
+          -187.149,
+          171.031
+        ],
+        [
+          -187.468,
+          172.168
+        ],
+        [
+          -188.481,
+          174.23
+        ],
+        [
+          -184.953,
+          175.146
+        ],
+        [
+          -186.413,
+          186.044
+        ],
+        [
+          -190.338,
+          185.692
+        ],
+        [
+          -190.854,
+          191.63
+        ],
+        [
+          -199.49,
+          205.1
+        ],
+        [
+          -201.677,
+          205.733
+        ],
+        [
+          -247.519,
+          200.474
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -247.519,
+            200.474
+          ],
+          "p1": [
+            -246.182,
+            188.864
+          ],
+          "length": 11.687,
+          "dir": [
+            0.1144,
+            -0.99343
+          ],
+          "normal": [
+            -0.99343,
+            -0.1144
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 0.5,
+          "z_ground_0": 15.843,
+          "z_ground_1": 15.449
+        },
+        {
+          "p0": [
+            -246.182,
+            188.864
+          ],
+          "p1": [
+            -242.483,
+            163.626
+          ],
+          "length": 25.508,
+          "dir": [
+            0.14502,
+            -0.98943
+          ],
+          "normal": [
+            -0.98943,
+            -0.14502
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 0.51,
+          "z_ground_0": 15.449,
+          "z_ground_1": 14.485
+        },
+        {
+          "p0": [
+            -242.483,
+            163.626
+          ],
+          "p1": [
+            -235.368,
+            164.435
+          ],
+          "length": 7.161,
+          "dir": [
+            0.9936,
+            0.11298
+          ],
+          "normal": [
+            0.11298,
+            -0.9936
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 4.31,
+          "z_ground_0": 14.485,
+          "z_ground_1": 14.512
+        },
+        {
+          "p0": [
+            -235.368,
+            164.435
+          ],
+          "p1": [
+            -187.149,
+            171.031
+          ],
+          "length": 48.668,
+          "dir": [
+            0.99077,
+            0.13553
+          ],
+          "normal": [
+            0.13553,
+            -0.99077
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 20.41,
+          "z_ground_0": 14.512,
+          "z_ground_1": 12.42
+        },
+        {
+          "p0": [
+            -187.149,
+            171.031
+          ],
+          "p1": [
+            -187.468,
+            172.168
+          ],
+          "length": 1.181,
+          "dir": [
+            -0.27013,
+            0.96282
+          ],
+          "normal": [
+            0.96282,
+            0.27013
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 11.98,
+          "z_ground_0": 12.42,
+          "z_ground_1": 12.42
+        },
+        {
+          "p0": [
+            -187.468,
+            172.168
+          ],
+          "p1": [
+            -188.481,
+            174.23
+          ],
+          "length": 2.297,
+          "dir": [
+            -0.44093,
+            0.89754
+          ],
+          "normal": [
+            0.89754,
+            0.44093
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 12.26,
+          "z_ground_0": 12.42,
+          "z_ground_1": 12.42
+        },
+        {
+          "p0": [
+            -188.481,
+            174.23
+          ],
+          "p1": [
+            -184.953,
+            175.146
+          ],
+          "length": 3.645,
+          "dir": [
+            0.96791,
+            0.2513
+          ],
+          "normal": [
+            0.2513,
+            -0.96791
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 10.7,
+          "z_ground_0": 12.42,
+          "z_ground_1": 12.42
+        },
+        {
+          "p0": [
+            -184.953,
+            175.146
+          ],
+          "p1": [
+            -186.413,
+            186.044
+          ],
+          "length": 10.995,
+          "dir": [
+            -0.13278,
+            0.99115
+          ],
+          "normal": [
+            0.99115,
+            0.13278
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 8.34,
+          "z_ground_0": 12.42,
+          "z_ground_1": 12.42
+        },
+        {
+          "p0": [
+            -186.413,
+            186.044
+          ],
+          "p1": [
+            -190.338,
+            185.692
+          ],
+          "length": 3.941,
+          "dir": [
+            -0.996,
+            -0.08932
+          ],
+          "normal": [
+            -0.08932,
+            0.996
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 9.76,
+          "z_ground_0": 12.42,
+          "z_ground_1": 12.42
+        },
+        {
+          "p0": [
+            -190.338,
+            185.692
+          ],
+          "p1": [
+            -190.854,
+            191.63
+          ],
+          "length": 5.96,
+          "dir": [
+            -0.08657,
+            0.99625
+          ],
+          "normal": [
+            0.99625,
+            0.08657
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 11.1,
+          "z_ground_0": 12.42,
+          "z_ground_1": 12.792
+        },
+        {
+          "p0": [
+            -190.854,
+            191.63
+          ],
+          "p1": [
+            -199.49,
+            205.1
+          ],
+          "length": 16.001,
+          "dir": [
+            -0.53973,
+            0.84184
+          ],
+          "normal": [
+            0.84184,
+            0.53973
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 11.42,
+          "z_ground_0": 12.792,
+          "z_ground_1": 15.944
+        },
+        {
+          "p0": [
+            -199.49,
+            205.1
+          ],
+          "p1": [
+            -201.677,
+            205.733
+          ],
+          "length": 2.277,
+          "dir": [
+            -0.96057,
+            0.27803
+          ],
+          "normal": [
+            0.27803,
+            0.96057
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 4.66,
+          "z_ground_0": 15.944,
+          "z_ground_1": 16.166
+        },
+        {
+          "p0": [
+            -201.677,
+            205.733
+          ],
+          "p1": [
+            -247.519,
+            200.474
+          ],
+          "length": 46.143,
+          "dir": [
+            -0.99348,
+            -0.11397
+          ],
+          "normal": [
+            -0.11397,
+            0.99348
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 3.58,
+          "z_ground_0": 16.166,
+          "z_ground_1": 15.843
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "rank": 10,
+  "osm_id": "390047501",
+  "label": "10 London | 390047501 apartments",
+  "zip_key": "mesh/189.json",
+  "dist_from_kcl_m": 202.1,
+  "center_xy": [
+    236.96,
+    66.49
+  ],
+  "lat_lon": [
+    51.512167,
+    -0.11338
+  ],
+  "osm_tags": {
+    "building": "apartments"
+  },
+  "nearby_streets": [
+    "Little Essex Street",
+    "Milford Lane",
+    "Tweezers Alley",
+    "Water Street"
+  ],
+  "orig_faces": 577,
+  "z_current_min": 5.33,
+  "z_current_max": 40.87,
+  "z_ground_min": 5.69,
+  "z_ground_max": 9.22,
+  "z_ground_avg": 7.73,
+  "lidar_p50": 39.59,
+  "lidar_p75": 39.66,
+  "lidar_p95": 40.31,
+  "polygons": [
+    {
+      "area": 740.91,
+      "exterior": [
+        [
+          222.028,
+          69.628
+        ],
+        [
+          220.801,
+          53.652
+        ],
+        [
+          253.118,
+          50.164
+        ],
+        [
+          249.712,
+          81.35
+        ],
+        [
+          234.004,
+          82.823
+        ],
+        [
+          234.257,
+          69.162
+        ],
+        [
+          222.028,
+          69.628
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            222.028,
+            69.628
+          ],
+          "p1": [
+            220.801,
+            53.652
+          ],
+          "length": 16.023,
+          "dir": [
+            -0.07658,
+            -0.99706
+          ],
+          "normal": [
+            -0.99706,
+            0.07658
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tweezers Alley",
+          "street_dist": 12.93,
+          "z_ground_0": 8.627,
+          "z_ground_1": 5.685
+        },
+        {
+          "p0": [
+            220.801,
+            53.652
+          ],
+          "p1": [
+            253.118,
+            50.164
+          ],
+          "length": 32.505,
+          "dir": [
+            0.99423,
+            -0.10731
+          ],
+          "normal": [
+            -0.10731,
+            -0.99423
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tweezers Alley",
+          "street_dist": 4.54,
+          "z_ground_0": 5.685,
+          "z_ground_1": 5.779
+        },
+        {
+          "p0": [
+            253.118,
+            50.164
+          ],
+          "p1": [
+            249.712,
+            81.35
+          ],
+          "length": 31.371,
+          "dir": [
+            -0.10857,
+            0.99409
+          ],
+          "normal": [
+            0.99409,
+            0.10857
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 5.43,
+          "z_ground_0": 5.779,
+          "z_ground_1": 8.615
+        },
+        {
+          "p0": [
+            249.712,
+            81.35
+          ],
+          "p1": [
+            234.004,
+            82.823
+          ],
+          "length": 15.777,
+          "dir": [
+            -0.99563,
+            0.09336
+          ],
+          "normal": [
+            0.09336,
+            0.99563
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 11.85,
+          "z_ground_0": 8.615,
+          "z_ground_1": 9.217
+        },
+        {
+          "p0": [
+            234.004,
+            82.823
+          ],
+          "p1": [
+            234.257,
+            69.162
+          ],
+          "length": 13.663,
+          "dir": [
+            0.01852,
+            -0.99983
+          ],
+          "normal": [
+            -0.99983,
+            -0.01852
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 20.44,
+          "z_ground_0": 9.217,
+          "z_ground_1": 8.467
+        },
+        {
+          "p0": [
+            234.257,
+            69.162
+          ],
+          "p1": [
+            222.028,
+            69.628
+          ],
+          "length": 12.238,
+          "dir": [
+            -0.99927,
+            0.03808
+          ],
+          "normal": [
+            0.03808,
+            0.99927
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tweezers Alley",
+          "street_dist": 21.23,
+          "z_ground_0": 8.467,
+          "z_ground_1": 8.627
+        }
+      ]
+    }
+  ]
+}

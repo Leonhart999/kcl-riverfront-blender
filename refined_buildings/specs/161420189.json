@@ -1,0 +1,275 @@
+{
+  "rank": 55,
+  "osm_id": "161420189",
+  "label": "10 London | 161420189 The George",
+  "zip_key": "mesh/1007.json",
+  "dist_from_kcl_m": 280.8,
+  "center_xy": [
+    304.35,
+    154.26
+  ],
+  "lat_lon": [
+    51.513133,
+    -0.113001
+  ],
+  "osm_tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "timber_framing",
+    "name": "The George",
+    "roof:shape": "gabled"
+  },
+  "nearby_streets": [
+    "Devereux Court",
+    "Essex Street",
+    "Strand"
+  ],
+  "orig_faces": 87,
+  "z_current_min": 10.69,
+  "z_current_max": 24.83,
+  "z_ground_min": 11.05,
+  "z_ground_max": 12.11,
+  "z_ground_avg": 11.83,
+  "lidar_p50": 24.15,
+  "lidar_p75": 25.19,
+  "lidar_p95": 27.31,
+  "polygons": [
+    {
+      "area": 170.78,
+      "exterior": [
+        [
+          298.765,
+          166.376
+        ],
+        [
+          300.523,
+          155.76
+        ],
+        [
+          302.636,
+          141.67
+        ],
+        [
+          309.859,
+          142.31
+        ],
+        [
+          307.587,
+          156.227
+        ],
+        [
+          305.34,
+          165.406
+        ],
+        [
+          303.954,
+          165.359
+        ],
+        [
+          303.368,
+          166.771
+        ],
+        [
+          298.765,
+          166.376
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            298.765,
+            166.376
+          ],
+          "p1": [
+            300.523,
+            155.76
+          ],
+          "length": 10.761,
+          "dir": [
+            0.16337,
+            -0.98656
+          ],
+          "normal": [
+            -0.98656,
+            -0.16337
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 5.62,
+          "z_ground_0": 12.111,
+          "z_ground_1": 12.087
+        },
+        {
+          "p0": [
+            300.523,
+            155.76
+          ],
+          "p1": [
+            302.636,
+            141.67
+          ],
+          "length": 14.248,
+          "dir": [
+            0.14831,
+            -0.98894
+          ],
+          "normal": [
+            -0.98894,
+            -0.14831
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 8.28,
+          "z_ground_0": 12.087,
+          "z_ground_1": 11.053
+        },
+        {
+          "p0": [
+            302.636,
+            141.67
+          ],
+          "p1": [
+            309.859,
+            142.31
+          ],
+          "length": 7.251,
+          "dir": [
+            0.9961,
+            0.08826
+          ],
+          "normal": [
+            0.08826,
+            -0.9961
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Devereux Court",
+          "street_dist": 5.31,
+          "z_ground_0": 11.053,
+          "z_ground_1": 11.27
+        },
+        {
+          "p0": [
+            309.859,
+            142.31
+          ],
+          "p1": [
+            307.587,
+            156.227
+          ],
+          "length": 14.101,
+          "dir": [
+            -0.16112,
+            0.98693
+          ],
+          "normal": [
+            0.98693,
+            0.16112
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 1.21,
+          "z_ground_0": 11.27,
+          "z_ground_1": 11.989
+        },
+        {
+          "p0": [
+            307.587,
+            156.227
+          ],
+          "p1": [
+            305.34,
+            165.406
+          ],
+          "length": 9.45,
+          "dir": [
+            -0.23778,
+            0.97132
+          ],
+          "normal": [
+            0.97132,
+            0.23778
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 0.72,
+          "z_ground_0": 11.989,
+          "z_ground_1": 12.02
+        },
+        {
+          "p0": [
+            305.34,
+            165.406
+          ],
+          "p1": [
+            303.954,
+            165.359
+          ],
+          "length": 1.387,
+          "dir": [
+            -0.99943,
+            -0.03389
+          ],
+          "normal": [
+            -0.03389,
+            0.99943
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 1.47,
+          "z_ground_0": 12.02,
+          "z_ground_1": 12.039
+        },
+        {
+          "p0": [
+            303.954,
+            165.359
+          ],
+          "p1": [
+            303.368,
+            166.771
+          ],
+          "length": 1.529,
+          "dir": [
+            -0.38331,
+            0.92362
+          ],
+          "normal": [
+            0.92362,
+            0.38331
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 1.8,
+          "z_ground_0": 12.039,
+          "z_ground_1": 12.047
+        },
+        {
+          "p0": [
+            303.368,
+            166.771
+          ],
+          "p1": [
+            298.765,
+            166.376
+          ],
+          "length": 4.62,
+          "dir": [
+            -0.99634,
+            -0.0855
+          ],
+          "normal": [
+            -0.0855,
+            0.99634
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 0.81,
+          "z_ground_0": 12.047,
+          "z_ground_1": 12.111
+        }
+      ]
+    }
+  ]
+}

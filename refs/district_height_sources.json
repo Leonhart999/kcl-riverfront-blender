@@ -1,0 +1,49 @@
+{
+  "dataset": "Environment Agency LIDAR Composite 2022: DTM and first return DSM, 1 m",
+  "source": "https://environment.data.gov.uk/survey",
+  "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "attribution": "Environment Agency copyright and/or database right 2022. All rights reserved.",
+  "source_vertical_rmse_m": 0.15,
+  "source_crs": "EPSG:27700, heights in metres above Ordnance Datum Newlyn",
+  "survey_index_candidates": [
+    "2017-12-07 to 2018-01-24 (10768)",
+    "2020-12-12 (12151)"
+  ],
+  "grid": "Ascending x and y in project metres (refs/site_grid.json), nearest neighbour 1 m. ground and surface indexed [iy,ix]. NaN outside requested bounds.",
+  "bbox_lon_lat": [
+    -0.1303,
+    51.5045,
+    -0.1086,
+    51.5147
+  ],
+  "valid_pairs": 1710092,
+  "warning": "DSM minus DTM includes vegetation, bridge decks and elevated courtyards. Use a local street or courtyard grade when measuring facades. Raw outliers retained. Vertical RMSE is not the accuracy of an inferred building height.",
+  "sources": [
+    {
+      "file": "downloads/dtm_TQ2580/data.zip",
+      "url": "https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_dtm/2022/1/TQ2580",
+      "sha256": "cb40a803696ef4238e1c3cc2dcc1890fe5035e986019fb75d84507fdcb4f33b5"
+    },
+    {
+      "file": "downloads/dtm_TQ3080/data.zip",
+      "url": "https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_dtm/2022/1/TQ3080",
+      "sha256": "b3d5f6bc4f2dd00e9a0ea46ea6ab15f46188141735bf866492a1077d1b33058f"
+    },
+    {
+      "file": "downloads/first_return_dsm_TQ2580/data.zip",
+      "url": "https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/TQ2580",
+      "sha256": "6305fa005b35a0e85ebdccb33b7f63b388e793a6f11b1aab9bf3ce7b9957d9ee"
+    },
+    {
+      "file": "downloads/first_return_dsm_TQ3080/data.zip",
+      "url": "https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/TQ3080",
+      "sha256": "1554e6c44c0c4833463aeaa4306dd81c99a0f658662f49655cfd8b625925edd7"
+    },
+    {
+      "file": "downloads/ostn15/shift.tif",
+      "url": "https://cdn.proj.org/uk_os_OSTN15_NTv2_OSGBtoETRS.tif",
+      "sha256": "5d6ed64d2119952c4c559fa1fccbc594b6520fc3ec3ef2fc10be13202c4384fa",
+      "copyright": "Derived from work by Ordnance Survey. The 2-Clause BSD License https://opensource.org/licenses/bsd-license.php"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "rank": 43,
+  "osm_id": "670920470",
+  "label": "10 London | 670920470 Yori",
+  "zip_key": "mesh/549.json",
+  "dist_from_kcl_m": 273.0,
+  "center_xy": [
+    -169.08,
+    256.34
+  ],
+  "lat_lon": [
+    51.512261,
+    -0.119833
+  ],
+  "osm_tags": {
+    "amenity": "cafe",
+    "building": "retail",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "Yori",
+    "roof:levels": "1"
+  },
+  "nearby_streets": [
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 14,
+  "z_current_min": 16.68,
+  "z_current_max": 34.74,
+  "z_ground_min": 17.04,
+  "z_ground_max": 17.53,
+  "z_ground_avg": 17.29,
+  "lidar_p50": 33.02,
+  "lidar_p75": 34.97,
+  "lidar_p95": 36.69,
+  "polygons": [
+    {
+      "area": 34.83,
+      "exterior": [
+        [
+          -173.848,
+          257.045
+        ],
+        [
+          -172.788,
+          252.933
+        ],
+        [
+          -164.375,
+          256.125
+        ],
+        [
+          -166.793,
+          259.704
+        ],
+        [
+          -173.848,
+          257.045
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -173.848,
+            257.045
+          ],
+          "p1": [
+            -172.788,
+            252.933
+          ],
+          "length": 4.246,
+          "dir": [
+            0.24962,
+            -0.96834
+          ],
+          "normal": [
+            -0.96834,
+            -0.24962
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 14.79,
+          "z_ground_0": 17.528,
+          "z_ground_1": 17.336
+        },
+        {
+          "p0": [
+            -172.788,
+            252.933
+          ],
+          "p1": [
+            -164.375,
+            256.125
+          ],
+          "length": 8.998,
+          "dir": [
+            0.93497,
+            0.35474
+          ],
+          "normal": [
+            0.35474,
+            -0.93497
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 12.07,
+          "z_ground_0": 17.336,
+          "z_ground_1": 17.043
+        },
+        {
+          "p0": [
+            -164.375,
+            256.125
+          ],
+          "p1": [
+            -166.793,
+            259.704
+          ],
+          "length": 4.319,
+          "dir": [
+            -0.55982,
+            0.82862
+          ],
+          "normal": [
+            0.82862,
+            0.55982
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.67,
+          "z_ground_0": 17.043,
+          "z_ground_1": 17.249
+        },
+        {
+          "p0": [
+            -166.793,
+            259.704
+          ],
+          "p1": [
+            -173.848,
+            257.045
+          ],
+          "length": 7.539,
+          "dir": [
+            -0.93574,
+            -0.35268
+          ],
+          "normal": [
+            -0.35268,
+            0.93574
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 11.3,
+          "z_ground_0": 17.249,
+          "z_ground_1": 17.528
+        }
+      ]
+    }
+  ]
+}

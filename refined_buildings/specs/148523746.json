@@ -1,0 +1,415 @@
+{
+  "rank": 15,
+  "osm_id": "148523746",
+  "label": "10 London | 148523746 yes",
+  "zip_key": "mesh/104.json",
+  "dist_from_kcl_m": 234.7,
+  "center_xy": [
+    -197.14,
+    109.44
+  ],
+  "lat_lon": [
+    51.51095,
+    -0.119351
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:levels": "8",
+    "building:material": "stone"
+  },
+  "nearby_streets": [
+    "Lancaster Place",
+    "Savoy Place",
+    "Savoy Row",
+    "Savoy Street",
+    "Strand",
+    "Strand Underpass"
+  ],
+  "orig_faces": 166,
+  "z_current_min": 2.46,
+  "z_current_max": 42.97,
+  "z_ground_min": 2.82,
+  "z_ground_max": 12.95,
+  "z_ground_avg": 8.85,
+  "lidar_p50": 41.57,
+  "lidar_p75": 42.21,
+  "lidar_p95": 44.0,
+  "polygons": [
+    {
+      "area": 633.15,
+      "exterior": [
+        [
+          -208.844,
+          122.502
+        ],
+        [
+          -208.69,
+          122.08
+        ],
+        [
+          -206.709,
+          107.918
+        ],
+        [
+          -204.453,
+          94.103
+        ],
+        [
+          -203.409,
+          94.171
+        ],
+        [
+          -202.736,
+          93.744
+        ],
+        [
+          -192.89,
+          94.701
+        ],
+        [
+          -185.445,
+          95.056
+        ],
+        [
+          -185.793,
+          121.078
+        ],
+        [
+          -187.987,
+          123.8
+        ],
+        [
+          -191.356,
+          125.132
+        ],
+        [
+          -195.739,
+          125.091
+        ],
+        [
+          -207.784,
+          123.777
+        ],
+        [
+          -208.844,
+          122.502
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -208.844,
+            122.502
+          ],
+          "p1": [
+            -208.69,
+            122.08
+          ],
+          "length": 0.45,
+          "dir": [
+            0.34251,
+            -0.93952
+          ],
+          "normal": [
+            -0.93952,
+            -0.34251
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Place",
+          "street_dist": 1.44,
+          "z_ground_0": 12.678,
+          "z_ground_1": 12.654
+        },
+        {
+          "p0": [
+            -208.69,
+            122.08
+          ],
+          "p1": [
+            -206.709,
+            107.918
+          ],
+          "length": 14.3,
+          "dir": [
+            0.13859,
+            -0.99035
+          ],
+          "normal": [
+            -0.99035,
+            -0.13859
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Place",
+          "street_dist": 1.63,
+          "z_ground_0": 12.654,
+          "z_ground_1": 11.57
+        },
+        {
+          "p0": [
+            -206.709,
+            107.918
+          ],
+          "p1": [
+            -204.453,
+            94.103
+          ],
+          "length": 13.997,
+          "dir": [
+            0.16112,
+            -0.98694
+          ],
+          "normal": [
+            -0.98694,
+            -0.16112
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Place",
+          "street_dist": 1.8,
+          "z_ground_0": 11.57,
+          "z_ground_1": 2.917
+        },
+        {
+          "p0": [
+            -204.453,
+            94.103
+          ],
+          "p1": [
+            -203.409,
+            94.171
+          ],
+          "length": 1.046,
+          "dir": [
+            0.9979,
+            0.06472
+          ],
+          "normal": [
+            0.06472,
+            -0.9979
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Place",
+          "street_dist": 2.37,
+          "z_ground_0": 2.917,
+          "z_ground_1": 2.82
+        },
+        {
+          "p0": [
+            -203.409,
+            94.171
+          ],
+          "p1": [
+            -202.736,
+            93.744
+          ],
+          "length": 0.797,
+          "dir": [
+            0.84434,
+            -0.53581
+          ],
+          "normal": [
+            -0.53581,
+            -0.84434
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Place",
+          "street_dist": 3.19,
+          "z_ground_0": 2.82,
+          "z_ground_1": 2.82
+        },
+        {
+          "p0": [
+            -202.736,
+            93.744
+          ],
+          "p1": [
+            -192.89,
+            94.701
+          ],
+          "length": 9.893,
+          "dir": [
+            0.99531,
+            0.09673
+          ],
+          "normal": [
+            0.09673,
+            -0.99531
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Savoy Place",
+          "street_dist": 8.43,
+          "z_ground_0": 2.82,
+          "z_ground_1": 2.82
+        },
+        {
+          "p0": [
+            -192.89,
+            94.701
+          ],
+          "p1": [
+            -185.445,
+            95.056
+          ],
+          "length": 7.453,
+          "dir": [
+            0.99887,
+            0.04762
+          ],
+          "normal": [
+            0.04762,
+            -0.99887
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 13.55,
+          "z_ground_0": 2.82,
+          "z_ground_1": 3.348
+        },
+        {
+          "p0": [
+            -185.445,
+            95.056
+          ],
+          "p1": [
+            -185.793,
+            121.078
+          ],
+          "length": 26.024,
+          "dir": [
+            -0.01338,
+            0.99991
+          ],
+          "normal": [
+            0.99991,
+            0.01338
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 10.38,
+          "z_ground_0": 3.348,
+          "z_ground_1": 12.387
+        },
+        {
+          "p0": [
+            -185.793,
+            121.078
+          ],
+          "p1": [
+            -187.987,
+            123.8
+          ],
+          "length": 3.497,
+          "dir": [
+            -0.62747,
+            0.77864
+          ],
+          "normal": [
+            0.77864,
+            0.62747
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 6.46,
+          "z_ground_0": 12.387,
+          "z_ground_1": 12.554
+        },
+        {
+          "p0": [
+            -187.987,
+            123.8
+          ],
+          "p1": [
+            -191.356,
+            125.132
+          ],
+          "length": 3.623,
+          "dir": [
+            -0.92995,
+            0.3677
+          ],
+          "normal": [
+            0.3677,
+            0.92995
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 4.1,
+          "z_ground_0": 12.554,
+          "z_ground_1": 12.762
+        },
+        {
+          "p0": [
+            -191.356,
+            125.132
+          ],
+          "p1": [
+            -195.739,
+            125.091
+          ],
+          "length": 4.384,
+          "dir": [
+            -0.99996,
+            -0.00935
+          ],
+          "normal": [
+            -0.00935,
+            0.99996
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 3.97,
+          "z_ground_0": 12.762,
+          "z_ground_1": 12.949
+        },
+        {
+          "p0": [
+            -195.739,
+            125.091
+          ],
+          "p1": [
+            -207.784,
+            123.777
+          ],
+          "length": 12.116,
+          "dir": [
+            -0.9941,
+            -0.10844
+          ],
+          "normal": [
+            -0.10844,
+            0.9941
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 4.78,
+          "z_ground_0": 12.949,
+          "z_ground_1": 12.783
+        },
+        {
+          "p0": [
+            -207.784,
+            123.777
+          ],
+          "p1": [
+            -208.844,
+            122.502
+          ],
+          "length": 1.658,
+          "dir": [
+            -0.63933,
+            -0.76893
+          ],
+          "normal": [
+            -0.76893,
+            0.63933
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Place",
+          "street_dist": 1.69,
+          "z_ground_0": 12.783,
+          "z_ground_1": 12.678
+        }
+      ]
+    }
+  ]
+}

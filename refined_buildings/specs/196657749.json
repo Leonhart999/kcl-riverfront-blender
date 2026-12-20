@@ -1,0 +1,218 @@
+{
+  "rank": 64,
+  "osm_id": "196657749",
+  "label": "10 London | 196657749 Aguamiel",
+  "zip_key": "mesh/581.json",
+  "dist_from_kcl_m": 286.1,
+  "center_xy": [
+    -194.71,
+    245.49
+  ],
+  "lat_lon": [
+    51.512079,
+    -0.120108
+  ],
+  "osm_tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "level": "0",
+    "name": "Aguamiel"
+  },
+  "nearby_streets": [
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 44,
+  "z_current_min": 17.2,
+  "z_current_max": 34.65,
+  "z_ground_min": 17.56,
+  "z_ground_max": 17.76,
+  "z_ground_avg": 17.64,
+  "lidar_p50": 33.88,
+  "lidar_p75": 34.97,
+  "lidar_p95": 35.6,
+  "polygons": [
+    {
+      "area": 67.87,
+      "exterior": [
+        [
+          -202.549,
+          245.928
+        ],
+        [
+          -199.932,
+          241.715
+        ],
+        [
+          -187.806,
+          244.259
+        ],
+        [
+          -188.04,
+          245.383
+        ],
+        [
+          -186.807,
+          245.91
+        ],
+        [
+          -187.324,
+          249.309
+        ],
+        [
+          -202.549,
+          245.928
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -202.549,
+            245.928
+          ],
+          "p1": [
+            -199.932,
+            241.715
+          ],
+          "length": 4.96,
+          "dir": [
+            0.52766,
+            -0.84946
+          ],
+          "normal": [
+            -0.84946,
+            -0.52766
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 8.17,
+          "z_ground_0": 17.756,
+          "z_ground_1": 17.588
+        },
+        {
+          "p0": [
+            -199.932,
+            241.715
+          ],
+          "p1": [
+            -187.806,
+            244.259
+          ],
+          "length": 12.39,
+          "dir": [
+            0.97869,
+            0.20533
+          ],
+          "normal": [
+            0.20533,
+            -0.97869
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 13.87,
+          "z_ground_0": 17.588,
+          "z_ground_1": 17.555
+        },
+        {
+          "p0": [
+            -187.806,
+            244.259
+          ],
+          "p1": [
+            -188.04,
+            245.383
+          ],
+          "length": 1.148,
+          "dir": [
+            -0.20382,
+            0.97901
+          ],
+          "normal": [
+            0.97901,
+            0.20382
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 19.84,
+          "z_ground_0": 17.555,
+          "z_ground_1": 17.604
+        },
+        {
+          "p0": [
+            -188.04,
+            245.383
+          ],
+          "p1": [
+            -186.807,
+            245.91
+          ],
+          "length": 1.341,
+          "dir": [
+            0.91953,
+            0.39302
+          ],
+          "normal": [
+            0.39302,
+            -0.91953
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 20.71,
+          "z_ground_0": 17.604,
+          "z_ground_1": 17.593
+        },
+        {
+          "p0": [
+            -186.807,
+            245.91
+          ],
+          "p1": [
+            -187.324,
+            249.309
+          ],
+          "length": 3.438,
+          "dir": [
+            -0.15037,
+            0.98863
+          ],
+          "normal": [
+            0.98863,
+            0.15037
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 18.99,
+          "z_ground_0": 17.593,
+          "z_ground_1": 17.735
+        },
+        {
+          "p0": [
+            -187.324,
+            249.309
+          ],
+          "p1": [
+            -202.549,
+            245.928
+          ],
+          "length": 15.596,
+          "dir": [
+            -0.97622,
+            -0.21679
+          ],
+          "normal": [
+            -0.21679,
+            0.97622
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 15.52,
+          "z_ground_0": 17.735,
+          "z_ground_1": 17.756
+        }
+      ]
+    }
+  ]
+}

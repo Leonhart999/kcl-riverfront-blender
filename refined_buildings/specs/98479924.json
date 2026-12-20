@@ -1,0 +1,217 @@
+{
+  "rank": 41,
+  "osm_id": "98479924",
+  "label": "10 London | 98479924 Institution of Engineering and Techno",
+  "zip_key": "mesh/955.json",
+  "dist_from_kcl_m": 272.7,
+  "center_xy": [
+    -231.15,
+    15.39
+  ],
+  "lat_lon": [
+    51.510053,
+    -0.119255
+  ],
+  "osm_tags": {
+    "amenity": "society",
+    "building": "yes",
+    "name": "Institution of Engineering and Technology"
+  },
+  "nearby_streets": [
+    "Savoy Hill",
+    "Savoy Place",
+    "Savoy Street",
+    "Victoria Embankment"
+  ],
+  "orig_faces": 710,
+  "z_current_min": 2.72,
+  "z_current_max": 28.48,
+  "z_ground_min": 3.08,
+  "z_ground_max": 4.83,
+  "z_ground_avg": 3.9,
+  "lidar_p50": 26.8,
+  "lidar_p75": 27.29,
+  "lidar_p95": 29.05,
+  "polygons": [
+    {
+      "area": 1515.35,
+      "exterior": [
+        [
+          -252.959,
+          28.538
+        ],
+        [
+          -251.247,
+          -6.035
+        ],
+        [
+          -209.346,
+          -3.819
+        ],
+        [
+          -210.615,
+          36.903
+        ],
+        [
+          -218.237,
+          36.717
+        ],
+        [
+          -217.863,
+          30.683
+        ],
+        [
+          -252.959,
+          28.538
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -252.959,
+            28.538
+          ],
+          "p1": [
+            -251.247,
+            -6.035
+          ],
+          "length": 34.615,
+          "dir": [
+            0.04946,
+            -0.99878
+          ],
+          "normal": [
+            -0.99878,
+            -0.04946
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 11.24,
+          "z_ground_0": 3.329,
+          "z_ground_1": 3.223
+        },
+        {
+          "p0": [
+            -251.247,
+            -6.035
+          ],
+          "p1": [
+            -209.346,
+            -3.819
+          ],
+          "length": 41.96,
+          "dir": [
+            0.9986,
+            0.05281
+          ],
+          "normal": [
+            0.05281,
+            -0.9986
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Place",
+          "street_dist": 6.86,
+          "z_ground_0": 3.223,
+          "z_ground_1": 3.078
+        },
+        {
+          "p0": [
+            -209.346,
+            -3.819
+          ],
+          "p1": [
+            -210.615,
+            36.903
+          ],
+          "length": 40.742,
+          "dir": [
+            -0.03115,
+            0.99951
+          ],
+          "normal": [
+            0.99951,
+            0.03115
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Street",
+          "street_dist": 6.39,
+          "z_ground_0": 3.078,
+          "z_ground_1": 4.789
+        },
+        {
+          "p0": [
+            -210.615,
+            36.903
+          ],
+          "p1": [
+            -218.237,
+            36.717
+          ],
+          "length": 7.624,
+          "dir": [
+            -0.9997,
+            -0.0244
+          ],
+          "normal": [
+            -0.0244,
+            0.9997
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Savoy Street",
+          "street_dist": 9.59,
+          "z_ground_0": 4.789,
+          "z_ground_1": 4.834
+        },
+        {
+          "p0": [
+            -218.237,
+            36.717
+          ],
+          "p1": [
+            -217.863,
+            30.683
+          ],
+          "length": 6.046,
+          "dir": [
+            0.06186,
+            -0.99808
+          ],
+          "normal": [
+            -0.99808,
+            -0.06186
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Street",
+          "street_dist": 13.39,
+          "z_ground_0": 4.834,
+          "z_ground_1": 4.125
+        },
+        {
+          "p0": [
+            -217.863,
+            30.683
+          ],
+          "p1": [
+            -252.959,
+            28.538
+          ],
+          "length": 35.161,
+          "dir": [
+            -0.99814,
+            -0.061
+          ],
+          "normal": [
+            -0.061,
+            0.99814
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Savoy Hill",
+          "street_dist": 29.87,
+          "z_ground_0": 4.125,
+          "z_ground_1": 3.329
+        }
+      ]
+    }
+  ]
+}

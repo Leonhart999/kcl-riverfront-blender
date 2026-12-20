@@ -1,0 +1,221 @@
+{
+  "rank": 19,
+  "osm_id": "196659508",
+  "label": "10 London | 196659508 Franco Manca",
+  "zip_key": "mesh/619.json",
+  "dist_from_kcl_m": 244.1,
+  "center_xy": [
+    -154.26,
+    229.16
+  ],
+  "lat_lon": [
+    51.51209,
+    -0.11948
+  ],
+  "osm_tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:levels": "5",
+    "building:material": "stone",
+    "name": "Franco Manca"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Catherine Street",
+    "Exeter Street",
+    "Strand Underpass",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 120,
+  "z_current_min": 15.16,
+  "z_current_max": 34.83,
+  "z_ground_min": 15.52,
+  "z_ground_max": 16.39,
+  "z_ground_avg": 15.95,
+  "lidar_p50": 33.12,
+  "lidar_p75": 35.36,
+  "lidar_p95": 36.83,
+  "polygons": [
+    {
+      "area": 134.51,
+      "exterior": [
+        [
+          -161.959,
+          233.493
+        ],
+        [
+          -160.493,
+          223.126
+        ],
+        [
+          -147.942,
+          224.876
+        ],
+        [
+          -146.633,
+          227.387
+        ],
+        [
+          -151.365,
+          235.228
+        ],
+        [
+          -157.55,
+          234.082
+        ],
+        [
+          -161.959,
+          233.493
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -161.959,
+            233.493
+          ],
+          "p1": [
+            -160.493,
+            223.126
+          ],
+          "length": 10.47,
+          "dir": [
+            0.14002,
+            -0.99015
+          ],
+          "normal": [
+            -0.99015,
+            -0.14002
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Exeter Street",
+          "street_dist": 10.61,
+          "z_ground_0": 16.392,
+          "z_ground_1": 16.014
+        },
+        {
+          "p0": [
+            -160.493,
+            223.126
+          ],
+          "p1": [
+            -147.942,
+            224.876
+          ],
+          "length": 12.672,
+          "dir": [
+            0.99042,
+            0.1381
+          ],
+          "normal": [
+            0.1381,
+            -0.99042
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 5.26,
+          "z_ground_0": 16.014,
+          "z_ground_1": 15.525
+        },
+        {
+          "p0": [
+            -147.942,
+            224.876
+          ],
+          "p1": [
+            -146.633,
+            227.387
+          ],
+          "length": 2.832,
+          "dir": [
+            0.46226,
+            0.88674
+          ],
+          "normal": [
+            0.88674,
+            -0.46226
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 6.28,
+          "z_ground_0": 15.525,
+          "z_ground_1": 15.561
+        },
+        {
+          "p0": [
+            -146.633,
+            227.387
+          ],
+          "p1": [
+            -151.365,
+            235.228
+          ],
+          "length": 9.158,
+          "dir": [
+            -0.51669,
+            0.85617
+          ],
+          "normal": [
+            0.85617,
+            0.51669
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 9.24,
+          "z_ground_0": 15.561,
+          "z_ground_1": 15.975
+        },
+        {
+          "p0": [
+            -151.365,
+            235.228
+          ],
+          "p1": [
+            -157.55,
+            234.082
+          ],
+          "length": 6.29,
+          "dir": [
+            -0.98326,
+            -0.18219
+          ],
+          "normal": [
+            -0.18219,
+            0.98326
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 11.81,
+          "z_ground_0": 15.975,
+          "z_ground_1": 16.235
+        },
+        {
+          "p0": [
+            -157.55,
+            234.082
+          ],
+          "p1": [
+            -161.959,
+            233.493
+          ],
+          "length": 4.448,
+          "dir": [
+            -0.99119,
+            -0.13241
+          ],
+          "normal": [
+            -0.13241,
+            0.99119
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 15.79,
+          "z_ground_0": 16.235,
+          "z_ground_1": 16.392
+        }
+      ]
+    }
+  ]
+}

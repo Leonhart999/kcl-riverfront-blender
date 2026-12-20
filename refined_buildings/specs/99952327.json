@@ -1,0 +1,247 @@
+{
+  "rank": 61,
+  "osm_id": "99952327",
+  "label": "10 London | 99952327 Be At One",
+  "zip_key": "mesh/856.json",
+  "dist_from_kcl_m": 285.1,
+  "center_xy": [
+    -211.85,
+    217.72
+  ],
+  "lat_lon": [
+    51.511788,
+    -0.120173
+  ],
+  "osm_tags": {
+    "amenity": "bar",
+    "building": "retail",
+    "building:levels": "4",
+    "building:material": "brick",
+    "name": "Be At One"
+  },
+  "nearby_streets": [
+    "Burleigh Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 62,
+  "z_current_min": 16.21,
+  "z_current_max": 30.36,
+  "z_ground_min": 16.57,
+  "z_ground_max": 16.97,
+  "z_ground_avg": 16.75,
+  "lidar_p50": 30.19,
+  "lidar_p75": 30.46,
+  "lidar_p95": 34.47,
+  "polygons": [
+    {
+      "area": 81.97,
+      "exterior": [
+        [
+          -219.286,
+          220.036
+        ],
+        [
+          -218.283,
+          213.689
+        ],
+        [
+          -205.407,
+          216.11
+        ],
+        [
+          -204.606,
+          216.949
+        ],
+        [
+          -204.491,
+          218.126
+        ],
+        [
+          -207.217,
+          221.779
+        ],
+        [
+          -216.727,
+          220.284
+        ],
+        [
+          -219.286,
+          220.036
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -219.286,
+            220.036
+          ],
+          "p1": [
+            -218.283,
+            213.689
+          ],
+          "length": 6.426,
+          "dir": [
+            0.15609,
+            -0.98774
+          ],
+          "normal": [
+            -0.98774,
+            -0.15609
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Exeter Street",
+          "street_dist": 4.12,
+          "z_ground_0": 16.939,
+          "z_ground_1": 16.574
+        },
+        {
+          "p0": [
+            -218.283,
+            213.689
+          ],
+          "p1": [
+            -205.407,
+            216.11
+          ],
+          "length": 13.102,
+          "dir": [
+            0.98278,
+            0.18479
+          ],
+          "normal": [
+            0.18479,
+            -0.98278
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 1.05,
+          "z_ground_0": 16.574,
+          "z_ground_1": 16.593
+        },
+        {
+          "p0": [
+            -205.407,
+            216.11
+          ],
+          "p1": [
+            -204.606,
+            216.949
+          ],
+          "length": 1.16,
+          "dir": [
+            0.69054,
+            0.7233
+          ],
+          "normal": [
+            0.7233,
+            -0.69054
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 1.55,
+          "z_ground_0": 16.593,
+          "z_ground_1": 16.614
+        },
+        {
+          "p0": [
+            -204.606,
+            216.949
+          ],
+          "p1": [
+            -204.491,
+            218.126
+          ],
+          "length": 1.183,
+          "dir": [
+            0.09724,
+            0.99526
+          ],
+          "normal": [
+            0.99526,
+            -0.09724
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 2.45,
+          "z_ground_0": 16.614,
+          "z_ground_1": 16.667
+        },
+        {
+          "p0": [
+            -204.491,
+            218.126
+          ],
+          "p1": [
+            -207.217,
+            221.779
+          ],
+          "length": 4.558,
+          "dir": [
+            -0.59807,
+            0.80145
+          ],
+          "normal": [
+            0.80145,
+            0.59807
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 5.06,
+          "z_ground_0": 16.667,
+          "z_ground_1": 16.92
+        },
+        {
+          "p0": [
+            -207.217,
+            221.779
+          ],
+          "p1": [
+            -216.727,
+            220.284
+          ],
+          "length": 9.627,
+          "dir": [
+            -0.98787,
+            -0.1553
+          ],
+          "normal": [
+            -0.1553,
+            0.98787
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Exeter Street",
+          "street_dist": 7.12,
+          "z_ground_0": 16.92,
+          "z_ground_1": 16.975
+        },
+        {
+          "p0": [
+            -216.727,
+            220.284
+          ],
+          "p1": [
+            -219.286,
+            220.036
+          ],
+          "length": 2.571,
+          "dir": [
+            -0.99534,
+            -0.09646
+          ],
+          "normal": [
+            -0.09646,
+            0.99534
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 7.24,
+          "z_ground_0": 16.975,
+          "z_ground_1": 16.939
+        }
+      ]
+    }
+  ]
+}

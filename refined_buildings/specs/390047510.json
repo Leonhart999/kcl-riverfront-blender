@@ -1,0 +1,301 @@
+{
+  "rank": 7,
+  "osm_id": "390047510",
+  "label": "10 London | 390047510 apartments",
+  "zip_key": "mesh/80.json",
+  "dist_from_kcl_m": 188.4,
+  "center_xy": [
+    221.97,
+    98.16
+  ],
+  "lat_lon": [
+    51.512373,
+    -0.113761
+  ],
+  "osm_tags": {
+    "building": "apartments",
+    "building:levels": "7",
+    "building:material": "sandstone",
+    "roof:levels": "2"
+  },
+  "nearby_streets": [
+    "Arundel Street",
+    "Little Essex Street",
+    "Milford Lane"
+  ],
+  "orig_faces": 383,
+  "z_current_min": 8.92,
+  "z_current_max": 44.15,
+  "z_ground_min": 9.28,
+  "z_ground_max": 11.93,
+  "z_ground_avg": 10.3,
+  "lidar_p50": 42.88,
+  "lidar_p75": 42.92,
+  "lidar_p95": 43.56,
+  "polygons": [
+    {
+      "area": 902.79,
+      "exterior": [
+        [
+          200.368,
+          111.56
+        ],
+        [
+          198.213,
+          86.914
+        ],
+        [
+          222.824,
+          84.675
+        ],
+        [
+          223.43,
+          89.987
+        ],
+        [
+          245.181,
+          91.958
+        ],
+        [
+          245.73,
+          102.958
+        ],
+        [
+          226.046,
+          104.963
+        ],
+        [
+          226.529,
+          109.308
+        ],
+        [
+          216.044,
+          110.357
+        ],
+        [
+          200.368,
+          111.56
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            200.368,
+            111.56
+          ],
+          "p1": [
+            198.213,
+            86.914
+          ],
+          "length": 24.74,
+          "dir": [
+            -0.08711,
+            -0.9962
+          ],
+          "normal": [
+            -0.9962,
+            0.08711
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Arundel Street",
+          "street_dist": 11.5,
+          "z_ground_0": 10.995,
+          "z_ground_1": 9.28
+        },
+        {
+          "p0": [
+            198.213,
+            86.914
+          ],
+          "p1": [
+            222.824,
+            84.675
+          ],
+          "length": 24.713,
+          "dir": [
+            0.99589,
+            -0.0906
+          ],
+          "normal": [
+            -0.0906,
+            -0.99589
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Arundel Street",
+          "street_dist": 23.71,
+          "z_ground_0": 9.28,
+          "z_ground_1": 9.327
+        },
+        {
+          "p0": [
+            222.824,
+            84.675
+          ],
+          "p1": [
+            223.43,
+            89.987
+          ],
+          "length": 5.346,
+          "dir": [
+            0.11335,
+            0.99356
+          ],
+          "normal": [
+            0.99356,
+            -0.11335
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 29.52,
+          "z_ground_0": 9.327,
+          "z_ground_1": 9.51
+        },
+        {
+          "p0": [
+            223.43,
+            89.987
+          ],
+          "p1": [
+            245.181,
+            91.958
+          ],
+          "length": 21.84,
+          "dir": [
+            0.99592,
+            0.09025
+          ],
+          "normal": [
+            0.09025,
+            -0.99592
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 17.88,
+          "z_ground_0": 9.51,
+          "z_ground_1": 9.388
+        },
+        {
+          "p0": [
+            245.181,
+            91.958
+          ],
+          "p1": [
+            245.73,
+            102.958
+          ],
+          "length": 11.014,
+          "dir": [
+            0.04985,
+            0.99876
+          ],
+          "normal": [
+            0.99876,
+            -0.04985
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 5.75,
+          "z_ground_0": 9.388,
+          "z_ground_1": 10.097
+        },
+        {
+          "p0": [
+            245.73,
+            102.958
+          ],
+          "p1": [
+            226.046,
+            104.963
+          ],
+          "length": 19.786,
+          "dir": [
+            -0.99485,
+            0.10134
+          ],
+          "normal": [
+            0.10134,
+            0.99485
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Milford Lane",
+          "street_dist": 14.01,
+          "z_ground_0": 10.097,
+          "z_ground_1": 10.884
+        },
+        {
+          "p0": [
+            226.046,
+            104.963
+          ],
+          "p1": [
+            226.529,
+            109.308
+          ],
+          "length": 4.372,
+          "dir": [
+            0.11048,
+            0.99388
+          ],
+          "normal": [
+            0.99388,
+            -0.11048
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Milford Lane",
+          "street_dist": 22.89,
+          "z_ground_0": 10.884,
+          "z_ground_1": 11.273
+        },
+        {
+          "p0": [
+            226.529,
+            109.308
+          ],
+          "p1": [
+            216.044,
+            110.357
+          ],
+          "length": 10.537,
+          "dir": [
+            -0.99503,
+            0.09955
+          ],
+          "normal": [
+            0.09955,
+            0.99503
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Milford Lane",
+          "street_dist": 27.33,
+          "z_ground_0": 11.273,
+          "z_ground_1": 11.93
+        },
+        {
+          "p0": [
+            216.044,
+            110.357
+          ],
+          "p1": [
+            200.368,
+            111.56
+          ],
+          "length": 15.722,
+          "dir": [
+            -0.99707,
+            0.07652
+          ],
+          "normal": [
+            0.07652,
+            0.99707
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Arundel Street",
+          "street_dist": 19.5,
+          "z_ground_0": 11.93,
+          "z_ground_1": 10.995
+        }
+      ]
+    }
+  ]
+}

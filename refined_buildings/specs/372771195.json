@@ -1,0 +1,189 @@
+{
+  "rank": 12,
+  "osm_id": "372771195",
+  "label": "10 London | 372771195 95 Aldwych",
+  "zip_key": "mesh/63.json",
+  "dist_from_kcl_m": 220.3,
+  "center_xy": [
+    171.0,
+    248.32
+  ],
+  "lat_lon": [
+    51.513425,
+    -0.115303
+  ],
+  "osm_tags": {
+    "building": "university",
+    "building:levels": "7",
+    "building:material": "stone",
+    "name": "95 Aldwych",
+    "roof:levels": "2",
+    "roof:shape": "mansard"
+  },
+  "nearby_streets": [
+    "Aldwych"
+  ],
+  "orig_faces": 121,
+  "z_current_min": 12.28,
+  "z_current_max": 44.3,
+  "z_ground_min": 12.63,
+  "z_ground_max": 13.95,
+  "z_ground_avg": 13.21,
+  "lidar_p50": 44.08,
+  "lidar_p75": 44.4,
+  "lidar_p95": 46.89,
+  "polygons": [
+    {
+      "area": 451.83,
+      "exterior": [
+        [
+          156.149,
+          243.13
+        ],
+        [
+          166.31,
+          231.42
+        ],
+        [
+          185.854,
+          252.116
+        ],
+        [
+          176.823,
+          265.224
+        ],
+        [
+          171.102,
+          258.819
+        ],
+        [
+          156.149,
+          243.13
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            156.149,
+            243.13
+          ],
+          "p1": [
+            166.31,
+            231.42
+          ],
+          "length": 15.504,
+          "dir": [
+            0.65538,
+            -0.7553
+          ],
+          "normal": [
+            -0.7553,
+            -0.65538
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 14.85,
+          "z_ground_0": 13.953,
+          "z_ground_1": 13.659
+        },
+        {
+          "p0": [
+            166.31,
+            231.42
+          ],
+          "p1": [
+            185.854,
+            252.116
+          ],
+          "length": 28.466,
+          "dir": [
+            0.68658,
+            0.72705
+          ],
+          "normal": [
+            0.72705,
+            -0.68658
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Aldwych",
+          "street_dist": 28.57,
+          "z_ground_0": 13.659,
+          "z_ground_1": 12.84
+        },
+        {
+          "p0": [
+            185.854,
+            252.116
+          ],
+          "p1": [
+            176.823,
+            265.224
+          ],
+          "length": 15.918,
+          "dir": [
+            -0.56735,
+            0.82348
+          ],
+          "normal": [
+            0.82348,
+            0.56735
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 30.97,
+          "z_ground_0": 12.84,
+          "z_ground_1": 12.635
+        },
+        {
+          "p0": [
+            176.823,
+            265.224
+          ],
+          "p1": [
+            171.102,
+            258.819
+          ],
+          "length": 8.588,
+          "dir": [
+            -0.66616,
+            -0.74581
+          ],
+          "normal": [
+            -0.74581,
+            0.66616
+          ],
+          "is_party_wall": true,
+          "nearest_street": "",
+          "street_dist": 35.44,
+          "z_ground_0": 12.635,
+          "z_ground_1": 12.946
+        },
+        {
+          "p0": [
+            171.102,
+            258.819
+          ],
+          "p1": [
+            156.149,
+            243.13
+          ],
+          "length": 21.673,
+          "dir": [
+            -0.68992,
+            -0.72388
+          ],
+          "normal": [
+            -0.72388,
+            0.68992
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Aldwych",
+          "street_dist": 26.2,
+          "z_ground_0": 12.946,
+          "z_ground_1": 13.953
+        }
+      ]
+    }
+  ]
+}

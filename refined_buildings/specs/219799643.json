@@ -1,0 +1,834 @@
+{
+  "rank": 30,
+  "osm_id": "219799643",
+  "label": "10 London | 219799643 Duchess Theatre",
+  "zip_key": "mesh/872.json",
+  "dist_from_kcl_m": 264.5,
+  "center_xy": [
+    -168.88,
+    243.44
+  ],
+  "lat_lon": [
+    51.512155,
+    -0.119755
+  ],
+  "osm_tags": {
+    "amenity": "theatre",
+    "building": "theatre",
+    "building:levels": "5",
+    "name": "Duchess Theatre"
+  },
+  "nearby_streets": [
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 253,
+  "z_current_min": 15.62,
+  "z_current_max": 30.87,
+  "z_ground_min": 15.98,
+  "z_ground_max": 17.53,
+  "z_ground_avg": 16.77,
+  "lidar_p50": 28.93,
+  "lidar_p75": 29.79,
+  "lidar_p95": 30.52,
+  "polygons": [
+    {
+      "area": 464.57,
+      "exterior": [
+        [
+          -186.476,
+          244.525
+        ],
+        [
+          -185.453,
+          239.069
+        ],
+        [
+          -184.854,
+          236.824
+        ],
+        [
+          -183.622,
+          230.705
+        ],
+        [
+          -175.391,
+          231.948
+        ],
+        [
+          -176.266,
+          235.115
+        ],
+        [
+          -157.37,
+          237.685
+        ],
+        [
+          -157.55,
+          234.082
+        ],
+        [
+          -151.365,
+          235.228
+        ],
+        [
+          -153.586,
+          238.683
+        ],
+        [
+          -153.388,
+          239.702
+        ],
+        [
+          -154.557,
+          241.771
+        ],
+        [
+          -155.657,
+          242.048
+        ],
+        [
+          -156.661,
+          243.681
+        ],
+        [
+          -156.317,
+          244.635
+        ],
+        [
+          -157.252,
+          246.03
+        ],
+        [
+          -158.32,
+          246.379
+        ],
+        [
+          -159.383,
+          248.085
+        ],
+        [
+          -158.962,
+          248.957
+        ],
+        [
+          -159.906,
+          250.916
+        ],
+        [
+          -161.137,
+          250.947
+        ],
+        [
+          -164.375,
+          256.125
+        ],
+        [
+          -173.775,
+          252.553
+        ],
+        [
+          -172.697,
+          248.275
+        ],
+        [
+          -178.172,
+          246.295
+        ],
+        [
+          -178.6,
+          248.099
+        ],
+        [
+          -180.154,
+          247.567
+        ],
+        [
+          -179.743,
+          245.965
+        ],
+        [
+          -186.476,
+          244.525
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -186.476,
+            244.525
+          ],
+          "p1": [
+            -185.453,
+            239.069
+          ],
+          "length": 5.551,
+          "dir": [
+            0.18429,
+            -0.98287
+          ],
+          "normal": [
+            -0.98287,
+            -0.18429
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 19.82,
+          "z_ground_0": 17.529,
+          "z_ground_1": 17.289
+        },
+        {
+          "p0": [
+            -185.453,
+            239.069
+          ],
+          "p1": [
+            -184.854,
+            236.824
+          ],
+          "length": 2.324,
+          "dir": [
+            0.2578,
+            -0.9662
+          ],
+          "normal": [
+            -0.9662,
+            -0.2578
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 18.38,
+          "z_ground_0": 17.289,
+          "z_ground_1": 17.198
+        },
+        {
+          "p0": [
+            -184.854,
+            236.824
+          ],
+          "p1": [
+            -183.622,
+            230.705
+          ],
+          "length": 6.242,
+          "dir": [
+            0.19738,
+            -0.98033
+          ],
+          "normal": [
+            -0.98033,
+            -0.19738
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 16.85,
+          "z_ground_0": 17.198,
+          "z_ground_1": 17.017
+        },
+        {
+          "p0": [
+            -183.622,
+            230.705
+          ],
+          "p1": [
+            -175.391,
+            231.948
+          ],
+          "length": 8.324,
+          "dir": [
+            0.98879,
+            0.14932
+          ],
+          "normal": [
+            0.14932,
+            -0.98879
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Exeter Street",
+          "street_dist": 16.45,
+          "z_ground_0": 17.017,
+          "z_ground_1": 16.846
+        },
+        {
+          "p0": [
+            -175.391,
+            231.948
+          ],
+          "p1": [
+            -176.266,
+            235.115
+          ],
+          "length": 3.286,
+          "dir": [
+            -0.26631,
+            0.96389
+          ],
+          "normal": [
+            0.96389,
+            0.26631
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 18.05,
+          "z_ground_0": 16.846,
+          "z_ground_1": 16.926
+        },
+        {
+          "p0": [
+            -176.266,
+            235.115
+          ],
+          "p1": [
+            -157.37,
+            237.685
+          ],
+          "length": 19.07,
+          "dir": [
+            0.99088,
+            0.13477
+          ],
+          "normal": [
+            0.13477,
+            -0.99088
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Exeter Street",
+          "street_dist": 19.48,
+          "z_ground_0": 16.926,
+          "z_ground_1": 16.302
+        },
+        {
+          "p0": [
+            -157.37,
+            237.685
+          ],
+          "p1": [
+            -157.55,
+            234.082
+          ],
+          "length": 3.607,
+          "dir": [
+            -0.0499,
+            -0.99875
+          ],
+          "normal": [
+            -0.99875,
+            0.0499
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 13.58,
+          "z_ground_0": 16.302,
+          "z_ground_1": 16.235
+        },
+        {
+          "p0": [
+            -157.55,
+            234.082
+          ],
+          "p1": [
+            -151.365,
+            235.228
+          ],
+          "length": 6.29,
+          "dir": [
+            0.98326,
+            0.18219
+          ],
+          "normal": [
+            0.18219,
+            -0.98326
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 11.81,
+          "z_ground_0": 16.235,
+          "z_ground_1": 15.975
+        },
+        {
+          "p0": [
+            -151.365,
+            235.228
+          ],
+          "p1": [
+            -153.586,
+            238.683
+          ],
+          "length": 4.107,
+          "dir": [
+            -0.54075,
+            0.84119
+          ],
+          "normal": [
+            0.84119,
+            0.54075
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 8.87,
+          "z_ground_0": 15.975,
+          "z_ground_1": 16.149
+        },
+        {
+          "p0": [
+            -153.586,
+            238.683
+          ],
+          "p1": [
+            -153.388,
+            239.702
+          ],
+          "length": 1.038,
+          "dir": [
+            0.19074,
+            0.98164
+          ],
+          "normal": [
+            0.98164,
+            -0.19074
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 8.42,
+          "z_ground_0": 16.149,
+          "z_ground_1": 16.16
+        },
+        {
+          "p0": [
+            -153.388,
+            239.702
+          ],
+          "p1": [
+            -154.557,
+            241.771
+          ],
+          "length": 2.376,
+          "dir": [
+            -0.49192,
+            0.87064
+          ],
+          "normal": [
+            0.87064,
+            0.49192
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.94,
+          "z_ground_0": 16.16,
+          "z_ground_1": 16.256
+        },
+        {
+          "p0": [
+            -154.557,
+            241.771
+          ],
+          "p1": [
+            -155.657,
+            242.048
+          ],
+          "length": 1.134,
+          "dir": [
+            -0.96973,
+            0.24419
+          ],
+          "normal": [
+            0.24419,
+            0.96973
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 8.2,
+          "z_ground_0": 16.256,
+          "z_ground_1": 16.312
+        },
+        {
+          "p0": [
+            -155.657,
+            242.048
+          ],
+          "p1": [
+            -156.661,
+            243.681
+          ],
+          "length": 1.917,
+          "dir": [
+            -0.52375,
+            0.85187
+          ],
+          "normal": [
+            0.85187,
+            0.52375
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 8.52,
+          "z_ground_0": 16.312,
+          "z_ground_1": 16.391
+        },
+        {
+          "p0": [
+            -156.661,
+            243.681
+          ],
+          "p1": [
+            -156.317,
+            244.635
+          ],
+          "length": 1.014,
+          "dir": [
+            0.33921,
+            0.94071
+          ],
+          "normal": [
+            0.94071,
+            -0.33921
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 8.06,
+          "z_ground_0": 16.391,
+          "z_ground_1": 16.396
+        },
+        {
+          "p0": [
+            -156.317,
+            244.635
+          ],
+          "p1": [
+            -157.252,
+            246.03
+          ],
+          "length": 1.679,
+          "dir": [
+            -0.55676,
+            0.83067
+          ],
+          "normal": [
+            0.83067,
+            0.55676
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.63,
+          "z_ground_0": 16.396,
+          "z_ground_1": 16.468
+        },
+        {
+          "p0": [
+            -157.252,
+            246.03
+          ],
+          "p1": [
+            -158.32,
+            246.379
+          ],
+          "length": 1.124,
+          "dir": [
+            -0.95054,
+            0.31062
+          ],
+          "normal": [
+            0.31062,
+            0.95054
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.95,
+          "z_ground_0": 16.468,
+          "z_ground_1": 16.523
+        },
+        {
+          "p0": [
+            -158.32,
+            246.379
+          ],
+          "p1": [
+            -159.383,
+            248.085
+          ],
+          "length": 2.01,
+          "dir": [
+            -0.52884,
+            0.84872
+          ],
+          "normal": [
+            0.84872,
+            0.52884
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 8.24,
+          "z_ground_0": 16.523,
+          "z_ground_1": 16.609
+        },
+        {
+          "p0": [
+            -159.383,
+            248.085
+          ],
+          "p1": [
+            -158.962,
+            248.957
+          ],
+          "length": 0.968,
+          "dir": [
+            0.43478,
+            0.90054
+          ],
+          "normal": [
+            0.90054,
+            -0.43478
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.77,
+          "z_ground_0": 16.609,
+          "z_ground_1": 16.61
+        },
+        {
+          "p0": [
+            -158.962,
+            248.957
+          ],
+          "p1": [
+            -159.906,
+            250.916
+          ],
+          "length": 2.175,
+          "dir": [
+            -0.43411,
+            0.90086
+          ],
+          "normal": [
+            0.90086,
+            0.43411
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.18,
+          "z_ground_0": 16.61,
+          "z_ground_1": 16.7
+        },
+        {
+          "p0": [
+            -159.906,
+            250.916
+          ],
+          "p1": [
+            -161.137,
+            250.947
+          ],
+          "length": 1.231,
+          "dir": [
+            -0.99968,
+            0.02517
+          ],
+          "normal": [
+            0.02517,
+            0.99968
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.5,
+          "z_ground_0": 16.7,
+          "z_ground_1": 16.756
+        },
+        {
+          "p0": [
+            -161.137,
+            250.947
+          ],
+          "p1": [
+            -164.375,
+            256.125
+          ],
+          "length": 6.107,
+          "dir": [
+            -0.5302,
+            0.84787
+          ],
+          "normal": [
+            0.84787,
+            0.5302
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Catherine Street",
+          "street_dist": 7.85,
+          "z_ground_0": 16.756,
+          "z_ground_1": 17.043
+        },
+        {
+          "p0": [
+            -164.375,
+            256.125
+          ],
+          "p1": [
+            -173.775,
+            252.553
+          ],
+          "length": 10.056,
+          "dir": [
+            -0.93478,
+            -0.35522
+          ],
+          "normal": [
+            -0.35522,
+            0.93478
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 12.58,
+          "z_ground_0": 17.043,
+          "z_ground_1": 17.364
+        },
+        {
+          "p0": [
+            -173.775,
+            252.553
+          ],
+          "p1": [
+            -172.697,
+            248.275
+          ],
+          "length": 4.412,
+          "dir": [
+            0.24435,
+            -0.96969
+          ],
+          "normal": [
+            -0.96969,
+            -0.24435
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 18.24,
+          "z_ground_0": 17.364,
+          "z_ground_1": 17.152
+        },
+        {
+          "p0": [
+            -172.697,
+            248.275
+          ],
+          "p1": [
+            -178.172,
+            246.295
+          ],
+          "length": 5.822,
+          "dir": [
+            -0.94039,
+            -0.34009
+          ],
+          "normal": [
+            -0.34009,
+            0.94039
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Catherine Street",
+          "street_dist": 21.83,
+          "z_ground_0": 17.152,
+          "z_ground_1": 17.293
+        },
+        {
+          "p0": [
+            -178.172,
+            246.295
+          ],
+          "p1": [
+            -178.6,
+            248.099
+          ],
+          "length": 1.854,
+          "dir": [
+            -0.23084,
+            0.97299
+          ],
+          "normal": [
+            0.97299,
+            0.23084
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 21.29,
+          "z_ground_0": 17.293,
+          "z_ground_1": 17.383
+        },
+        {
+          "p0": [
+            -178.6,
+            248.099
+          ],
+          "p1": [
+            -180.154,
+            247.567
+          ],
+          "length": 1.643,
+          "dir": [
+            -0.9461,
+            -0.32389
+          ],
+          "normal": [
+            -0.32389,
+            0.9461
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 20.46,
+          "z_ground_0": 17.383,
+          "z_ground_1": 17.425
+        },
+        {
+          "p0": [
+            -180.154,
+            247.567
+          ],
+          "p1": [
+            -179.743,
+            245.965
+          ],
+          "length": 1.654,
+          "dir": [
+            0.24851,
+            -0.96863
+          ],
+          "normal": [
+            -0.96863,
+            -0.24851
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 21.37,
+          "z_ground_0": 17.425,
+          "z_ground_1": 17.342
+        },
+        {
+          "p0": [
+            -179.743,
+            245.965
+          ],
+          "p1": [
+            -186.476,
+            244.525
+          ],
+          "length": 6.885,
+          "dir": [
+            -0.97789,
+            -0.20914
+          ],
+          "normal": [
+            -0.20914,
+            0.97789
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 22.17,
+          "z_ground_0": 17.342,
+          "z_ground_1": 17.529
+        }
+      ]
+    }
+  ]
+}

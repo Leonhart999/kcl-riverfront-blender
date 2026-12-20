@@ -1,0 +1,159 @@
+{
+  "rank": 59,
+  "osm_id": "196657751",
+  "label": "10 London | 196657751 yes",
+  "zip_key": "mesh/589.json",
+  "dist_from_kcl_m": 283.4,
+  "center_xy": [
+    -193.71,
+    242.33
+  ],
+  "lat_lon": [
+    51.512056,
+    -0.120076
+  ],
+  "osm_tags": {
+    "building": "yes"
+  },
+  "nearby_streets": [
+    "Catherine Street",
+    "Exeter Street",
+    "Tavistock Street",
+    "Wellington Street"
+  ],
+  "orig_faces": 6,
+  "z_current_min": 17.14,
+  "z_current_max": 34.3,
+  "z_ground_min": 17.5,
+  "z_ground_max": 17.59,
+  "z_ground_avg": 17.54,
+  "lidar_p50": 33.95,
+  "lidar_p75": 34.68,
+  "lidar_p95": 35.4,
+  "polygons": [
+    {
+      "area": 15.72,
+      "exterior": [
+        [
+          -187.524,
+          242.969
+        ],
+        [
+          -187.793,
+          244.2
+        ],
+        [
+          -199.898,
+          241.661
+        ],
+        [
+          -199.149,
+          240.459
+        ],
+        [
+          -187.524,
+          242.969
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -187.524,
+            242.969
+          ],
+          "p1": [
+            -187.793,
+            244.2
+          ],
+          "length": 1.26,
+          "dir": [
+            -0.21348,
+            0.97695
+          ],
+          "normal": [
+            0.97695,
+            0.21348
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 19.38,
+          "z_ground_0": 17.498,
+          "z_ground_1": 17.553
+        },
+        {
+          "p0": [
+            -187.793,
+            244.2
+          ],
+          "p1": [
+            -199.898,
+            241.661
+          ],
+          "length": 12.368,
+          "dir": [
+            -0.9787,
+            -0.20528
+          ],
+          "normal": [
+            -0.20528,
+            0.9787
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 13.85,
+          "z_ground_0": 17.553,
+          "z_ground_1": 17.586
+        },
+        {
+          "p0": [
+            -199.898,
+            241.661
+          ],
+          "p1": [
+            -199.149,
+            240.459
+          ],
+          "length": 1.416,
+          "dir": [
+            0.52886,
+            -0.84871
+          ],
+          "normal": [
+            -0.84871,
+            -0.52886
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Wellington Street",
+          "street_dist": 8.08,
+          "z_ground_0": 17.586,
+          "z_ground_1": 17.536
+        },
+        {
+          "p0": [
+            -199.149,
+            240.459
+          ],
+          "p1": [
+            -187.524,
+            242.969
+          ],
+          "length": 11.893,
+          "dir": [
+            0.97748,
+            0.21105
+          ],
+          "normal": [
+            0.21105,
+            -0.97748
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Wellington Street",
+          "street_dist": 13.61,
+          "z_ground_0": 17.536,
+          "z_ground_1": 17.498
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "rank": 26,
+  "osm_id": "99952332",
+  "label": "10 London | 99952332 Lyceum Tavern",
+  "zip_key": "mesh/954.json",
+  "dist_from_kcl_m": 254.3,
+  "center_xy": [
+    -205.65,
+    157.25
+  ],
+  "lat_lon": [
+    51.511313,
+    -0.119741
+  ],
+  "osm_tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Lyceum Tavern"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Burleigh Street",
+    "Lancaster Place",
+    "Savoy Place",
+    "Savoy Street",
+    "Strand"
+  ],
+  "orig_faces": 86,
+  "z_current_min": 12.27,
+  "z_current_max": 27.37,
+  "z_ground_min": 12.63,
+  "z_ground_max": 14.08,
+  "z_ground_avg": 13.5,
+  "lidar_p50": 26.98,
+  "lidar_p75": 27.51,
+  "lidar_p95": 31.76,
+  "polygons": [
+    {
+      "area": 123.28,
+      "exterior": [
+        [
+          -210.506,
+          159.522
+        ],
+        [
+          -209.231,
+          148.461
+        ],
+        [
+          -200.785,
+          149.415
+        ],
+        [
+          -202.699,
+          166.03
+        ],
+        [
+          -207.789,
+          165.461
+        ],
+        [
+          -207.144,
+          159.903
+        ],
+        [
+          -210.506,
+          159.522
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -210.506,
+            159.522
+          ],
+          "p1": [
+            -209.231,
+            148.461
+          ],
+          "length": 11.134,
+          "dir": [
+            0.11451,
+            -0.99342
+          ],
+          "normal": [
+            -0.99342,
+            -0.11451
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 6.6,
+          "z_ground_0": 14.084,
+          "z_ground_1": 13.419
+        },
+        {
+          "p0": [
+            -209.231,
+            148.461
+          ],
+          "p1": [
+            -200.785,
+            149.415
+          ],
+          "length": 8.5,
+          "dir": [
+            0.99368,
+            0.11224
+          ],
+          "normal": [
+            0.11224,
+            -0.99368
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 1.02,
+          "z_ground_0": 13.419,
+          "z_ground_1": 12.634
+        },
+        {
+          "p0": [
+            -200.785,
+            149.415
+          ],
+          "p1": [
+            -202.699,
+            166.03
+          ],
+          "length": 16.725,
+          "dir": [
+            -0.11444,
+            0.99343
+          ],
+          "normal": [
+            0.99343,
+            0.11444
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 9.37,
+          "z_ground_0": 12.634,
+          "z_ground_1": 13.166
+        },
+        {
+          "p0": [
+            -202.699,
+            166.03
+          ],
+          "p1": [
+            -207.789,
+            165.461
+          ],
+          "length": 5.122,
+          "dir": [
+            -0.99381,
+            -0.1111
+          ],
+          "normal": [
+            -0.1111,
+            0.99381
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 17.74,
+          "z_ground_0": 13.166,
+          "z_ground_1": 14.018
+        },
+        {
+          "p0": [
+            -207.789,
+            165.461
+          ],
+          "p1": [
+            -207.144,
+            159.903
+          ],
+          "length": 5.595,
+          "dir": [
+            0.11528,
+            -0.99333
+          ],
+          "normal": [
+            -0.99333,
+            -0.11528
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 14.95,
+          "z_ground_0": 14.018,
+          "z_ground_1": 13.706
+        },
+        {
+          "p0": [
+            -207.144,
+            159.903
+          ],
+          "p1": [
+            -210.506,
+            159.522
+          ],
+          "length": 3.384,
+          "dir": [
+            -0.99364,
+            -0.1126
+          ],
+          "normal": [
+            -0.1126,
+            0.99364
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 12.16,
+          "z_ground_0": 13.706,
+          "z_ground_1": 14.084
+        }
+      ]
+    }
+  ]
+}

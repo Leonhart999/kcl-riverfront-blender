@@ -1,0 +1,159 @@
+{
+  "rank": 3,
+  "osm_id": "390047512",
+  "label": "10 London | 390047512 apartments",
+  "zip_key": "mesh/422.json",
+  "dist_from_kcl_m": 170.7,
+  "center_xy": [
+    201.0,
+    35.31
+  ],
+  "lat_lon": [
+    51.51178,
+    -0.113674
+  ],
+  "osm_tags": {
+    "building": "apartments",
+    "building:material": "brick"
+  },
+  "nearby_streets": [
+    "Arundel Street",
+    "Tweezers Alley",
+    "Water Street"
+  ],
+  "orig_faces": 292,
+  "z_current_min": 3.76,
+  "z_current_max": 36.32,
+  "z_ground_min": 4.12,
+  "z_ground_max": 6.46,
+  "z_ground_avg": 5.27,
+  "lidar_p50": 36.04,
+  "lidar_p75": 36.56,
+  "lidar_p95": 37.35,
+  "polygons": [
+    {
+      "area": 370.98,
+      "exterior": [
+        [
+          194.586,
+          48.394
+        ],
+        [
+          192.669,
+          23.376
+        ],
+        [
+          207.409,
+          22.219
+        ],
+        [
+          209.326,
+          47.237
+        ],
+        [
+          194.586,
+          48.394
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            194.586,
+            48.394
+          ],
+          "p1": [
+            192.669,
+            23.376
+          ],
+          "length": 25.091,
+          "dir": [
+            -0.0764,
+            -0.99708
+          ],
+          "normal": [
+            -0.99708,
+            0.0764
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Arundel Street",
+          "street_dist": 10.67,
+          "z_ground_0": 6.463,
+          "z_ground_1": 4.776
+        },
+        {
+          "p0": [
+            192.669,
+            23.376
+          ],
+          "p1": [
+            207.409,
+            22.219
+          ],
+          "length": 14.785,
+          "dir": [
+            0.99693,
+            -0.07825
+          ],
+          "normal": [
+            -0.07825,
+            -0.99693
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Water Street",
+          "street_dist": 2.33,
+          "z_ground_0": 4.776,
+          "z_ground_1": 4.117
+        },
+        {
+          "p0": [
+            207.409,
+            22.219
+          ],
+          "p1": [
+            209.326,
+            47.237
+          ],
+          "length": 25.091,
+          "dir": [
+            0.0764,
+            0.99708
+          ],
+          "normal": [
+            0.99708,
+            -0.0764
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Water Street",
+          "street_dist": 2.36,
+          "z_ground_0": 4.117,
+          "z_ground_1": 5.709
+        },
+        {
+          "p0": [
+            209.326,
+            47.237
+          ],
+          "p1": [
+            194.586,
+            48.394
+          ],
+          "length": 14.785,
+          "dir": [
+            -0.99693,
+            0.07825
+          ],
+          "normal": [
+            0.07825,
+            0.99693
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tweezers Alley",
+          "street_dist": 2.63,
+          "z_ground_0": 5.709,
+          "z_ground_1": 6.463
+        }
+      ]
+    }
+  ]
+}

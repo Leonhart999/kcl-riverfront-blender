@@ -1,0 +1,495 @@
+{
+  "rank": 58,
+  "osm_id": "98485772",
+  "label": "10 London | 98485772 residential",
+  "zip_key": "mesh/1025.json",
+  "dist_from_kcl_m": 283.2,
+  "center_xy": [
+    316.83,
+    47.58
+  ],
+  "lat_lon": [
+    51.5123,
+    -0.112218
+  ],
+  "osm_tags": {
+    "building": "residential"
+  },
+  "nearby_streets": [
+    "Essex Street",
+    "Fountain Court",
+    "Garden Court",
+    "New Court"
+  ],
+  "orig_faces": 950,
+  "z_current_min": 2.87,
+  "z_current_max": 24.85,
+  "z_ground_min": 3.23,
+  "z_ground_max": 9.2,
+  "z_ground_avg": 6.23,
+  "lidar_p50": 22.56,
+  "lidar_p75": 24.44,
+  "lidar_p95": 27.84,
+  "polygons": [
+    {
+      "area": 2314.83,
+      "exterior": [
+        [
+          299.272,
+          96.811
+        ],
+        [
+          303.76,
+          44.928
+        ],
+        [
+          321.339,
+          46.157
+        ],
+        [
+          323.317,
+          21.043
+        ],
+        [
+          305.964,
+          19.776
+        ],
+        [
+          307.288,
+          4.185
+        ],
+        [
+          303.478,
+          3.904
+        ],
+        [
+          303.97,
+          -5.038
+        ],
+        [
+          325.689,
+          -3.952
+        ],
+        [
+          324.941,
+          6.135
+        ],
+        [
+          334.39,
+          7.316
+        ],
+        [
+          331.303,
+          46.492
+        ],
+        [
+          329.57,
+          46.415
+        ],
+        [
+          326.256,
+          83.333
+        ],
+        [
+          331.675,
+          83.734
+        ],
+        [
+          330.671,
+          100.192
+        ],
+        [
+          299.272,
+          96.811
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            299.272,
+            96.811
+          ],
+          "p1": [
+            303.76,
+            44.928
+          ],
+          "length": 52.077,
+          "dir": [
+            0.08618,
+            -0.99628
+          ],
+          "normal": [
+            -0.99628,
+            -0.08618
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 6.01,
+          "z_ground_0": 8.461,
+          "z_ground_1": 7.655
+        },
+        {
+          "p0": [
+            303.76,
+            44.928
+          ],
+          "p1": [
+            321.339,
+            46.157
+          ],
+          "length": 17.622,
+          "dir": [
+            0.99757,
+            0.06974
+          ],
+          "normal": [
+            0.06974,
+            -0.99757
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 14.73,
+          "z_ground_0": 7.655,
+          "z_ground_1": 5.382
+        },
+        {
+          "p0": [
+            321.339,
+            46.157
+          ],
+          "p1": [
+            323.317,
+            21.043
+          ],
+          "length": 25.192,
+          "dir": [
+            0.07852,
+            -0.99691
+          ],
+          "normal": [
+            -0.99691,
+            -0.07852
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Garden Court",
+          "street_dist": 15.54,
+          "z_ground_0": 5.382,
+          "z_ground_1": 4.415
+        },
+        {
+          "p0": [
+            323.317,
+            21.043
+          ],
+          "p1": [
+            305.964,
+            19.776
+          ],
+          "length": 17.399,
+          "dir": [
+            -0.99735,
+            -0.07282
+          ],
+          "normal": [
+            -0.07282,
+            0.99735
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 14.56,
+          "z_ground_0": 4.415,
+          "z_ground_1": 7.496
+        },
+        {
+          "p0": [
+            305.964,
+            19.776
+          ],
+          "p1": [
+            307.288,
+            4.185
+          ],
+          "length": 15.647,
+          "dir": [
+            0.08462,
+            -0.99641
+          ],
+          "normal": [
+            -0.99641,
+            -0.08462
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 5.83,
+          "z_ground_0": 7.496,
+          "z_ground_1": 6.324
+        },
+        {
+          "p0": [
+            307.288,
+            4.185
+          ],
+          "p1": [
+            303.478,
+            3.904
+          ],
+          "length": 3.82,
+          "dir": [
+            -0.99729,
+            -0.07355
+          ],
+          "normal": [
+            -0.07355,
+            0.99729
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 5.72,
+          "z_ground_0": 6.324,
+          "z_ground_1": 6.75
+        },
+        {
+          "p0": [
+            303.478,
+            3.904
+          ],
+          "p1": [
+            303.97,
+            -5.038
+          ],
+          "length": 8.956,
+          "dir": [
+            0.05494,
+            -0.99849
+          ],
+          "normal": [
+            -0.99849,
+            -0.05494
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Milford Lane",
+          "street_dist": 6.91,
+          "z_ground_0": 6.75,
+          "z_ground_1": 3.989
+        },
+        {
+          "p0": [
+            303.97,
+            -5.038
+          ],
+          "p1": [
+            325.689,
+            -3.952
+          ],
+          "length": 21.746,
+          "dir": [
+            0.99875,
+            0.04994
+          ],
+          "normal": [
+            0.04994,
+            -0.99875
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 10.49,
+          "z_ground_0": 3.989,
+          "z_ground_1": 3.228
+        },
+        {
+          "p0": [
+            325.689,
+            -3.952
+          ],
+          "p1": [
+            324.941,
+            6.135
+          ],
+          "length": 10.115,
+          "dir": [
+            -0.07395,
+            0.99726
+          ],
+          "normal": [
+            0.99726,
+            0.07395
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Garden Court",
+          "street_dist": 6.4,
+          "z_ground_0": 3.228,
+          "z_ground_1": 3.458
+        },
+        {
+          "p0": [
+            324.941,
+            6.135
+          ],
+          "p1": [
+            334.39,
+            7.316
+          ],
+          "length": 9.523,
+          "dir": [
+            0.99228,
+            0.12402
+          ],
+          "normal": [
+            0.12402,
+            -0.99228
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Garden Court",
+          "street_dist": 4.94,
+          "z_ground_0": 3.458,
+          "z_ground_1": 3.42
+        },
+        {
+          "p0": [
+            334.39,
+            7.316
+          ],
+          "p1": [
+            331.303,
+            46.492
+          ],
+          "length": 39.297,
+          "dir": [
+            -0.07855,
+            0.99691
+          ],
+          "normal": [
+            0.99691,
+            0.07855
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Garden Court",
+          "street_dist": 5.12,
+          "z_ground_0": 3.42,
+          "z_ground_1": 6.165
+        },
+        {
+          "p0": [
+            331.303,
+            46.492
+          ],
+          "p1": [
+            329.57,
+            46.415
+          ],
+          "length": 1.735,
+          "dir": [
+            -0.99901,
+            -0.04439
+          ],
+          "normal": [
+            -0.04439,
+            0.99901
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Garden Court",
+          "street_dist": 7.24,
+          "z_ground_0": 6.165,
+          "z_ground_1": 5.964
+        },
+        {
+          "p0": [
+            329.57,
+            46.415
+          ],
+          "p1": [
+            326.256,
+            83.333
+          ],
+          "length": 37.066,
+          "dir": [
+            -0.08941,
+            0.996
+          ],
+          "normal": [
+            0.996,
+            0.08941
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Fountain Court",
+          "street_dist": 8.64,
+          "z_ground_0": 5.964,
+          "z_ground_1": 8.889
+        },
+        {
+          "p0": [
+            326.256,
+            83.333
+          ],
+          "p1": [
+            331.675,
+            83.734
+          ],
+          "length": 5.434,
+          "dir": [
+            0.99727,
+            0.0738
+          ],
+          "normal": [
+            0.0738,
+            -0.99727
+          ],
+          "is_party_wall": false,
+          "nearest_street": "New Court",
+          "street_dist": 2.72,
+          "z_ground_0": 8.889,
+          "z_ground_1": 8.957
+        },
+        {
+          "p0": [
+            331.675,
+            83.734
+          ],
+          "p1": [
+            330.671,
+            100.192
+          ],
+          "length": 16.489,
+          "dir": [
+            -0.06089,
+            0.99814
+          ],
+          "normal": [
+            0.99814,
+            0.06089
+          ],
+          "is_party_wall": false,
+          "nearest_street": "New Court",
+          "street_dist": 0.0,
+          "z_ground_0": 8.957,
+          "z_ground_1": 9.205
+        },
+        {
+          "p0": [
+            330.671,
+            100.192
+          ],
+          "p1": [
+            299.272,
+            96.811
+          ],
+          "length": 31.581,
+          "dir": [
+            -0.99425,
+            -0.10706
+          ],
+          "normal": [
+            -0.10706,
+            0.99425
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 1.98,
+          "z_ground_0": 9.205,
+          "z_ground_1": 8.461
+        }
+      ]
+    }
+  ]
+}

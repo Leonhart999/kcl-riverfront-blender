@@ -1,0 +1,163 @@
+{
+  "rank": 36,
+  "osm_id": "428744489",
+  "label": "10 London | 428744489 Temple Brew House",
+  "zip_key": "mesh/926.json",
+  "dist_from_kcl_m": 268.2,
+  "center_xy": [
+    295.77,
+    137.88
+  ],
+  "lat_lon": [
+    51.512967,
+    -0.113019
+  ],
+  "osm_tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "building:levels": "4",
+    "level": "-1",
+    "name": "Temple Brew House"
+  },
+  "nearby_streets": [
+    "Devereux Court",
+    "Essex Street",
+    "Little Essex Street",
+    "Strand"
+  ],
+  "orig_faces": 90,
+  "z_current_min": 9.56,
+  "z_current_max": 28.11,
+  "z_ground_min": 9.92,
+  "z_ground_max": 11.63,
+  "z_ground_avg": 10.87,
+  "lidar_p50": 27.49,
+  "lidar_p75": 28.37,
+  "lidar_p95": 28.94,
+  "polygons": [
+    {
+      "area": 142.98,
+      "exterior": [
+        [
+          289.986,
+          144.958
+        ],
+        [
+          292.07,
+          130.006
+        ],
+        [
+          301.556,
+          131.256
+        ],
+        [
+          299.639,
+          145.758
+        ],
+        [
+          289.986,
+          144.958
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            289.986,
+            144.958
+          ],
+          "p1": [
+            292.07,
+            130.006
+          ],
+          "length": 15.097,
+          "dir": [
+            0.13804,
+            -0.99043
+          ],
+          "normal": [
+            -0.99043,
+            -0.13804
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 4.06,
+          "z_ground_0": 11.536,
+          "z_ground_1": 9.923
+        },
+        {
+          "p0": [
+            292.07,
+            130.006
+          ],
+          "p1": [
+            301.556,
+            131.256
+          ],
+          "length": 9.568,
+          "dir": [
+            0.99143,
+            0.13064
+          ],
+          "normal": [
+            0.13064,
+            -0.99143
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 8.72,
+          "z_ground_0": 9.923,
+          "z_ground_1": 10.401
+        },
+        {
+          "p0": [
+            301.556,
+            131.256
+          ],
+          "p1": [
+            299.639,
+            145.758
+          ],
+          "length": 14.628,
+          "dir": [
+            -0.13105,
+            0.99138
+          ],
+          "normal": [
+            0.99138,
+            0.13105
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Devereux Court",
+          "street_dist": 11.35,
+          "z_ground_0": 10.401,
+          "z_ground_1": 11.632
+        },
+        {
+          "p0": [
+            299.639,
+            145.758
+          ],
+          "p1": [
+            289.986,
+            144.958
+          ],
+          "length": 9.686,
+          "dir": [
+            -0.99658,
+            -0.08259
+          ],
+          "normal": [
+            -0.08259,
+            0.99658
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Essex Street",
+          "street_dist": 9.0,
+          "z_ground_0": 11.632,
+          "z_ground_1": 11.536
+        }
+      ]
+    }
+  ]
+}

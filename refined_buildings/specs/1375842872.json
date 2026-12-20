@@ -1,0 +1,579 @@
+{
+  "rank": 21,
+  "osm_id": "1375842872",
+  "label": "10 London | 1375842872 yes",
+  "zip_key": "mesh/948.json",
+  "dist_from_kcl_m": 247.5,
+  "center_xy": [
+    280.65,
+    44.94
+  ],
+  "lat_lon": [
+    51.512148,
+    -0.11268
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "layer": "1"
+  },
+  "nearby_streets": [
+    "Essex Street",
+    "Milford Lane",
+    "Tweezers Alley"
+  ],
+  "orig_faces": 1095,
+  "z_current_min": 3.1,
+  "z_current_max": 28.6,
+  "z_ground_min": 3.46,
+  "z_ground_max": 9.28,
+  "z_ground_avg": 5.7,
+  "lidar_p50": 25.05,
+  "lidar_p75": 28.93,
+  "lidar_p95": 33.67,
+  "polygons": [
+    {
+      "area": 2273.97,
+      "exterior": [
+        [
+          257.406,
+          91.518
+        ],
+        [
+          261.164,
+          67.518
+        ],
+        [
+          262.798,
+          65.231
+        ],
+        [
+          264.469,
+          58.712
+        ],
+        [
+          265.908,
+          58.93
+        ],
+        [
+          266.977,
+          54.39
+        ],
+        [
+          270.941,
+          45.598
+        ],
+        [
+          271.738,
+          39.439
+        ],
+        [
+          274.907,
+          32.359
+        ],
+        [
+          275.485,
+          12.843
+        ],
+        [
+          278.826,
+          1.944
+        ],
+        [
+          284.294,
+          -0.666
+        ],
+        [
+          289.136,
+          -0.765
+        ],
+        [
+          289.17,
+          -3.223
+        ],
+        [
+          293.761,
+          -5.533
+        ],
+        [
+          303.97,
+          -5.038
+        ],
+        [
+          303.478,
+          3.904
+        ],
+        [
+          295.376,
+          3.491
+        ],
+        [
+          287.669,
+          95.422
+        ],
+        [
+          257.406,
+          91.518
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            257.406,
+            91.518
+          ],
+          "p1": [
+            261.164,
+            67.518
+          ],
+          "length": 24.292,
+          "dir": [
+            0.1547,
+            -0.98796
+          ],
+          "normal": [
+            -0.98796,
+            -0.1547
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 4.95,
+          "z_ground_0": 9.277,
+          "z_ground_1": 7.335
+        },
+        {
+          "p0": [
+            261.164,
+            67.518
+          ],
+          "p1": [
+            262.798,
+            65.231
+          ],
+          "length": 2.811,
+          "dir": [
+            0.58134,
+            -0.81366
+          ],
+          "normal": [
+            -0.81366,
+            -0.58134
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 4.72,
+          "z_ground_0": 7.335,
+          "z_ground_1": 7.157
+        },
+        {
+          "p0": [
+            262.798,
+            65.231
+          ],
+          "p1": [
+            264.469,
+            58.712
+          ],
+          "length": 6.73,
+          "dir": [
+            0.2483,
+            -0.96868
+          ],
+          "normal": [
+            -0.96868,
+            -0.2483
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 4.78,
+          "z_ground_0": 7.157,
+          "z_ground_1": 6.66
+        },
+        {
+          "p0": [
+            264.469,
+            58.712
+          ],
+          "p1": [
+            265.908,
+            58.93
+          ],
+          "length": 1.455,
+          "dir": [
+            0.98872,
+            0.14979
+          ],
+          "normal": [
+            0.14979,
+            -0.98872
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 5.17,
+          "z_ground_0": 6.66,
+          "z_ground_1": 6.726
+        },
+        {
+          "p0": [
+            265.908,
+            58.93
+          ],
+          "p1": [
+            266.977,
+            54.39
+          ],
+          "length": 4.664,
+          "dir": [
+            0.22919,
+            -0.97338
+          ],
+          "normal": [
+            -0.97338,
+            -0.22919
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 5.62,
+          "z_ground_0": 6.726,
+          "z_ground_1": 6.419
+        },
+        {
+          "p0": [
+            266.977,
+            54.39
+          ],
+          "p1": [
+            270.941,
+            45.598
+          ],
+          "length": 9.644,
+          "dir": [
+            0.41102,
+            -0.91163
+          ],
+          "normal": [
+            -0.91163,
+            -0.41102
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 5.02,
+          "z_ground_0": 6.419,
+          "z_ground_1": 5.859
+        },
+        {
+          "p0": [
+            270.941,
+            45.598
+          ],
+          "p1": [
+            271.738,
+            39.439
+          ],
+          "length": 6.21,
+          "dir": [
+            0.12833,
+            -0.99173
+          ],
+          "normal": [
+            -0.99173,
+            -0.12833
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 3.37,
+          "z_ground_0": 5.859,
+          "z_ground_1": 5.448
+        },
+        {
+          "p0": [
+            271.738,
+            39.439
+          ],
+          "p1": [
+            274.907,
+            32.359
+          ],
+          "length": 7.757,
+          "dir": [
+            0.40854,
+            -0.91274
+          ],
+          "normal": [
+            -0.91274,
+            -0.40854
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 1.99,
+          "z_ground_0": 5.448,
+          "z_ground_1": 5.134
+        },
+        {
+          "p0": [
+            274.907,
+            32.359
+          ],
+          "p1": [
+            275.485,
+            12.843
+          ],
+          "length": 19.525,
+          "dir": [
+            0.0296,
+            -0.99956
+          ],
+          "normal": [
+            -0.99956,
+            -0.0296
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 1.85,
+          "z_ground_0": 5.134,
+          "z_ground_1": 3.927
+        },
+        {
+          "p0": [
+            275.485,
+            12.843
+          ],
+          "p1": [
+            278.826,
+            1.944
+          ],
+          "length": 11.4,
+          "dir": [
+            0.29308,
+            -0.95609
+          ],
+          "normal": [
+            -0.95609,
+            -0.29308
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 2.97,
+          "z_ground_0": 3.927,
+          "z_ground_1": 3.463
+        },
+        {
+          "p0": [
+            278.826,
+            1.944
+          ],
+          "p1": [
+            284.294,
+            -0.666
+          ],
+          "length": 6.059,
+          "dir": [
+            0.90246,
+            -0.43077
+          ],
+          "normal": [
+            -0.43077,
+            -0.90246
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 1.91,
+          "z_ground_0": 3.463,
+          "z_ground_1": 3.566
+        },
+        {
+          "p0": [
+            284.294,
+            -0.666
+          ],
+          "p1": [
+            289.136,
+            -0.765
+          ],
+          "length": 4.843,
+          "dir": [
+            0.99979,
+            -0.02044
+          ],
+          "normal": [
+            -0.02044,
+            -0.99979
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 2.8,
+          "z_ground_0": 3.566,
+          "z_ground_1": 4.162
+        },
+        {
+          "p0": [
+            289.136,
+            -0.765
+          ],
+          "p1": [
+            289.17,
+            -3.223
+          ],
+          "length": 2.458,
+          "dir": [
+            0.01383,
+            -0.9999
+          ],
+          "normal": [
+            -0.9999,
+            -0.01383
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 2.64,
+          "z_ground_0": 4.162,
+          "z_ground_1": 3.724
+        },
+        {
+          "p0": [
+            289.17,
+            -3.223
+          ],
+          "p1": [
+            293.761,
+            -5.533
+          ],
+          "length": 5.139,
+          "dir": [
+            0.8933,
+            -0.44947
+          ],
+          "normal": [
+            -0.44947,
+            -0.8933
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 1.42,
+          "z_ground_0": 3.724,
+          "z_ground_1": 3.763
+        },
+        {
+          "p0": [
+            293.761,
+            -5.533
+          ],
+          "p1": [
+            303.97,
+            -5.038
+          ],
+          "length": 10.221,
+          "dir": [
+            0.99883,
+            0.04843
+          ],
+          "normal": [
+            0.04843,
+            -0.99883
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Milford Lane",
+          "street_dist": 2.06,
+          "z_ground_0": 3.763,
+          "z_ground_1": 3.989
+        },
+        {
+          "p0": [
+            303.97,
+            -5.038
+          ],
+          "p1": [
+            303.478,
+            3.904
+          ],
+          "length": 8.956,
+          "dir": [
+            -0.05494,
+            0.99849
+          ],
+          "normal": [
+            0.99849,
+            0.05494
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Milford Lane",
+          "street_dist": 6.91,
+          "z_ground_0": 3.989,
+          "z_ground_1": 6.75
+        },
+        {
+          "p0": [
+            303.478,
+            3.904
+          ],
+          "p1": [
+            295.376,
+            3.491
+          ],
+          "length": 8.113,
+          "dir": [
+            -0.9987,
+            -0.05091
+          ],
+          "normal": [
+            -0.05091,
+            0.9987
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 4.52,
+          "z_ground_0": 6.75,
+          "z_ground_1": 6.462
+        },
+        {
+          "p0": [
+            295.376,
+            3.491
+          ],
+          "p1": [
+            287.669,
+            95.422
+          ],
+          "length": 92.253,
+          "dir": [
+            -0.08354,
+            0.9965
+          ],
+          "normal": [
+            0.9965,
+            0.08354
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Essex Street",
+          "street_dist": 5.86,
+          "z_ground_0": 6.462,
+          "z_ground_1": 8.522
+        },
+        {
+          "p0": [
+            287.669,
+            95.422
+          ],
+          "p1": [
+            257.406,
+            91.518
+          ],
+          "length": 30.514,
+          "dir": [
+            -0.99178,
+            -0.12794
+          ],
+          "normal": [
+            -0.12794,
+            0.99178
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Little Essex Street",
+          "street_dist": 1.93,
+          "z_ground_0": 8.522,
+          "z_ground_1": 9.277
+        }
+      ]
+    }
+  ]
+}

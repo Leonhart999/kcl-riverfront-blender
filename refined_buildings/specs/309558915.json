@@ -1,0 +1,414 @@
+{
+  "rank": 11,
+  "osm_id": "309558915",
+  "label": "10 London | 309558915 university",
+  "zip_key": "mesh/47.json",
+  "dist_from_kcl_m": 217.4,
+  "center_xy": [
+    184.83,
+    232.57
+  ],
+  "lat_lon": [
+    51.513345,
+    -0.11503
+  ],
+  "osm_tags": {
+    "building": "university",
+    "building:levels": "7",
+    "building:material": "stone",
+    "roof:levels": "1",
+    "roof:material": "slate",
+    "roof:shape": "mansard"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Strand"
+  ],
+  "orig_faces": 247,
+  "z_current_min": 10.69,
+  "z_current_max": 45.45,
+  "z_ground_min": 11.05,
+  "z_ground_max": 13.66,
+  "z_ground_avg": 12.8,
+  "lidar_p50": 44.43,
+  "lidar_p75": 46.14,
+  "lidar_p95": 48.19,
+  "polygons": [
+    {
+      "area": 782.02,
+      "exterior": [
+        [
+          166.31,
+          231.42
+        ],
+        [
+          169.832,
+          227.283
+        ],
+        [
+          176.424,
+          220.983
+        ],
+        [
+          185.122,
+          215.677
+        ],
+        [
+          191.295,
+          213.048
+        ],
+        [
+          198.807,
+          225.945
+        ],
+        [
+          197.615,
+          226.858
+        ],
+        [
+          195.978,
+          228.586
+        ],
+        [
+          203.34,
+          234.063
+        ],
+        [
+          197.644,
+          243.178
+        ],
+        [
+          195.18,
+          247.652
+        ],
+        [
+          191.129,
+          245.167
+        ],
+        [
+          185.854,
+          252.116
+        ],
+        [
+          166.31,
+          231.42
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            166.31,
+            231.42
+          ],
+          "p1": [
+            169.832,
+            227.283
+          ],
+          "length": 5.433,
+          "dir": [
+            0.64824,
+            -0.76144
+          ],
+          "normal": [
+            -0.76144,
+            -0.64824
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 14.14,
+          "z_ground_0": 13.659,
+          "z_ground_1": 13.427
+        },
+        {
+          "p0": [
+            169.832,
+            227.283
+          ],
+          "p1": [
+            176.424,
+            220.983
+          ],
+          "length": 9.118,
+          "dir": [
+            0.72294,
+            -0.69091
+          ],
+          "normal": [
+            -0.69091,
+            -0.72294
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 14.06,
+          "z_ground_0": 13.427,
+          "z_ground_1": 12.411
+        },
+        {
+          "p0": [
+            176.424,
+            220.983
+          ],
+          "p1": [
+            185.122,
+            215.677
+          ],
+          "length": 10.189,
+          "dir": [
+            0.85369,
+            -0.52077
+          ],
+          "normal": [
+            -0.52077,
+            -0.85369
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 16.25,
+          "z_ground_0": 12.411,
+          "z_ground_1": 11.374
+        },
+        {
+          "p0": [
+            185.122,
+            215.677
+          ],
+          "p1": [
+            191.295,
+            213.048
+          ],
+          "length": 6.71,
+          "dir": [
+            0.92004,
+            -0.39183
+          ],
+          "normal": [
+            -0.39183,
+            -0.92004
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 13.08,
+          "z_ground_0": 11.374,
+          "z_ground_1": 11.045
+        },
+        {
+          "p0": [
+            191.295,
+            213.048
+          ],
+          "p1": [
+            198.807,
+            225.945
+          ],
+          "length": 14.925,
+          "dir": [
+            0.50331,
+            0.86411
+          ],
+          "normal": [
+            0.86411,
+            -0.50331
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 19.11,
+          "z_ground_0": 11.045,
+          "z_ground_1": 12.821
+        },
+        {
+          "p0": [
+            198.807,
+            225.945
+          ],
+          "p1": [
+            197.615,
+            226.858
+          ],
+          "length": 1.501,
+          "dir": [
+            -0.79388,
+            0.60807
+          ],
+          "normal": [
+            0.60807,
+            0.79388
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 26.43,
+          "z_ground_0": 12.821,
+          "z_ground_1": 12.922
+        },
+        {
+          "p0": [
+            197.615,
+            226.858
+          ],
+          "p1": [
+            195.978,
+            228.586
+          ],
+          "length": 2.38,
+          "dir": [
+            -0.68773,
+            0.72596
+          ],
+          "normal": [
+            0.72596,
+            0.68773
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 27.51,
+          "z_ground_0": 12.922,
+          "z_ground_1": 13.06
+        },
+        {
+          "p0": [
+            195.978,
+            228.586
+          ],
+          "p1": [
+            203.34,
+            234.063
+          ],
+          "length": 9.176,
+          "dir": [
+            0.80232,
+            0.59689
+          ],
+          "normal": [
+            0.59689,
+            -0.80232
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 31.52,
+          "z_ground_0": 13.06,
+          "z_ground_1": 13.26
+        },
+        {
+          "p0": [
+            203.34,
+            234.063
+          ],
+          "p1": [
+            197.644,
+            243.178
+          ],
+          "length": 10.748,
+          "dir": [
+            -0.52994,
+            0.84803
+          ],
+          "normal": [
+            0.84803,
+            0.52994
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 31.51,
+          "z_ground_0": 13.26,
+          "z_ground_1": 13.296
+        },
+        {
+          "p0": [
+            197.644,
+            243.178
+          ],
+          "p1": [
+            195.18,
+            247.652
+          ],
+          "length": 5.108,
+          "dir": [
+            -0.48241,
+            0.87594
+          ],
+          "normal": [
+            0.87594,
+            0.48241
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 28.25,
+          "z_ground_0": 13.296,
+          "z_ground_1": 13.224
+        },
+        {
+          "p0": [
+            195.18,
+            247.652
+          ],
+          "p1": [
+            191.129,
+            245.167
+          ],
+          "length": 4.752,
+          "dir": [
+            -0.8524,
+            -0.52289
+          ],
+          "normal": [
+            -0.52289,
+            0.8524
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 29.52,
+          "z_ground_0": 13.224,
+          "z_ground_1": 13.0
+        },
+        {
+          "p0": [
+            191.129,
+            245.167
+          ],
+          "p1": [
+            185.854,
+            252.116
+          ],
+          "length": 8.724,
+          "dir": [
+            -0.60463,
+            0.79651
+          ],
+          "normal": [
+            0.79651,
+            0.60463
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Clement's Inn",
+          "street_dist": 31.16,
+          "z_ground_0": 13.0,
+          "z_ground_1": 12.84
+        },
+        {
+          "p0": [
+            185.854,
+            252.116
+          ],
+          "p1": [
+            166.31,
+            231.42
+          ],
+          "length": 28.466,
+          "dir": [
+            -0.68658,
+            -0.72705
+          ],
+          "normal": [
+            -0.72705,
+            0.68658
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Aldwych",
+          "street_dist": 28.57,
+          "z_ground_0": 12.84,
+          "z_ground_1": 13.659
+        }
+      ]
+    }
+  ]
+}

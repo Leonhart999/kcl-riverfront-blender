@@ -1,0 +1,383 @@
+{
+  "rank": 42,
+  "osm_id": "99952321",
+  "label": "10 London | 99952321 yes",
+  "zip_key": "mesh/473.json",
+  "dist_from_kcl_m": 272.8,
+  "center_xy": [
+    -225.89,
+    154.66
+  ],
+  "lat_lon": [
+    51.511218,
+    -0.119992
+  ],
+  "osm_tags": {
+    "building": "yes"
+  },
+  "nearby_streets": [
+    "Burleigh Street",
+    "Savoy Place",
+    "Savoy Street",
+    "Strand"
+  ],
+  "orig_faces": 368,
+  "z_current_min": 13.06,
+  "z_current_max": 36.9,
+  "z_ground_min": 13.42,
+  "z_ground_max": 14.51,
+  "z_ground_avg": 14.21,
+  "lidar_p50": 35.37,
+  "lidar_p75": 35.94,
+  "lidar_p95": 37.31,
+  "polygons": [
+    {
+      "area": 453.98,
+      "exterior": [
+        [
+          -242.483,
+          163.626
+        ],
+        [
+          -240.309,
+          144.964
+        ],
+        [
+          -209.231,
+          148.461
+        ],
+        [
+          -210.506,
+          159.522
+        ],
+        [
+          -218.774,
+          158.332
+        ],
+        [
+          -219.321,
+          163.008
+        ],
+        [
+          -224.632,
+          162.402
+        ],
+        [
+          -224.278,
+          159.342
+        ],
+        [
+          -230.281,
+          158.663
+        ],
+        [
+          -230.652,
+          161.84
+        ],
+        [
+          -235.008,
+          161.336
+        ],
+        [
+          -235.368,
+          164.435
+        ],
+        [
+          -242.483,
+          163.626
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -242.483,
+            163.626
+          ],
+          "p1": [
+            -240.309,
+            144.964
+          ],
+          "length": 18.788,
+          "dir": [
+            0.11571,
+            -0.99328
+          ],
+          "normal": [
+            -0.99328,
+            -0.11571
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 0.61,
+          "z_ground_0": 14.485,
+          "z_ground_1": 13.789
+        },
+        {
+          "p0": [
+            -240.309,
+            144.964
+          ],
+          "p1": [
+            -209.231,
+            148.461
+          ],
+          "length": 31.274,
+          "dir": [
+            0.99373,
+            0.11182
+          ],
+          "normal": [
+            0.11182,
+            -0.99373
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 1.17,
+          "z_ground_0": 13.789,
+          "z_ground_1": 13.423
+        },
+        {
+          "p0": [
+            -209.231,
+            148.461
+          ],
+          "p1": [
+            -210.506,
+            159.522
+          ],
+          "length": 11.134,
+          "dir": [
+            -0.11451,
+            0.99342
+          ],
+          "normal": [
+            0.99342,
+            0.11451
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 6.6,
+          "z_ground_0": 13.423,
+          "z_ground_1": 14.086
+        },
+        {
+          "p0": [
+            -210.506,
+            159.522
+          ],
+          "p1": [
+            -218.774,
+            158.332
+          ],
+          "length": 8.353,
+          "dir": [
+            -0.9898,
+            -0.14246
+          ],
+          "normal": [
+            -0.14246,
+            0.9898
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 12.05,
+          "z_ground_0": 14.086,
+          "z_ground_1": 14.184
+        },
+        {
+          "p0": [
+            -218.774,
+            158.332
+          ],
+          "p1": [
+            -219.321,
+            163.008
+          ],
+          "length": 4.708,
+          "dir": [
+            -0.11619,
+            0.99323
+          ],
+          "normal": [
+            0.99323,
+            0.11619
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 14.31,
+          "z_ground_0": 14.184,
+          "z_ground_1": 14.401
+        },
+        {
+          "p0": [
+            -219.321,
+            163.008
+          ],
+          "p1": [
+            -224.632,
+            162.402
+          ],
+          "length": 5.345,
+          "dir": [
+            -0.99355,
+            -0.11337
+          ],
+          "normal": [
+            -0.11337,
+            0.99355
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 16.7,
+          "z_ground_0": 14.401,
+          "z_ground_1": 14.376
+        },
+        {
+          "p0": [
+            -224.632,
+            162.402
+          ],
+          "p1": [
+            -224.278,
+            159.342
+          ],
+          "length": 3.08,
+          "dir": [
+            0.11492,
+            -0.99337
+          ],
+          "normal": [
+            -0.99337,
+            -0.11492
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 15.18,
+          "z_ground_0": 14.376,
+          "z_ground_1": 14.244
+        },
+        {
+          "p0": [
+            -224.278,
+            159.342
+          ],
+          "p1": [
+            -230.281,
+            158.663
+          ],
+          "length": 6.041,
+          "dir": [
+            -0.99366,
+            -0.11239
+          ],
+          "normal": [
+            -0.11239,
+            0.99366
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 13.68,
+          "z_ground_0": 14.244,
+          "z_ground_1": 14.26
+        },
+        {
+          "p0": [
+            -230.281,
+            158.663
+          ],
+          "p1": [
+            -230.652,
+            161.84
+          ],
+          "length": 3.199,
+          "dir": [
+            -0.11599,
+            0.99325
+          ],
+          "normal": [
+            0.99325,
+            0.11599
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 12.22,
+          "z_ground_0": 14.26,
+          "z_ground_1": 14.38
+        },
+        {
+          "p0": [
+            -230.652,
+            161.84
+          ],
+          "p1": [
+            -235.008,
+            161.336
+          ],
+          "length": 4.385,
+          "dir": [
+            -0.99337,
+            -0.11494
+          ],
+          "normal": [
+            -0.11494,
+            0.99337
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 10.04,
+          "z_ground_0": 14.38,
+          "z_ground_1": 14.404
+        },
+        {
+          "p0": [
+            -235.008,
+            161.336
+          ],
+          "p1": [
+            -235.368,
+            164.435
+          ],
+          "length": 3.12,
+          "dir": [
+            -0.11539,
+            0.99332
+          ],
+          "normal": [
+            0.99332,
+            0.11539
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 7.87,
+          "z_ground_0": 14.404,
+          "z_ground_1": 14.512
+        },
+        {
+          "p0": [
+            -235.368,
+            164.435
+          ],
+          "p1": [
+            -242.483,
+            163.626
+          ],
+          "length": 7.161,
+          "dir": [
+            -0.9936,
+            -0.11298
+          ],
+          "normal": [
+            -0.11298,
+            0.9936
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Burleigh Street",
+          "street_dist": 4.31,
+          "z_ground_0": 14.512,
+          "z_ground_1": 14.485
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "rank": 37,
+    "osm_id": "1270930376",
+    "label": "10 London | 1270930376 National Trust (London offices)",
+    "lat_lon": [
+      51.510251,
+      -0.119412
+    ],
+    "nearby_streets": [
+      "Savoy Hill",
+      "Savoy Place",
+      "Savoy Steps",
+      "Savoy Street",
+      "Savoy Way"
+    ],
+    "z_ground_min": 3.33,
+    "z_ground_max": 5.84,
+    "z_current_max": 27.87,
+    "lidar_p75": 28.18,
+    "total_area": 697.6
+  },
+  {
+    "rank": 38,
+    "osm_id": "161420166",
+    "label": "10 London | 161420166 Brunel the Sandwich Shop",
+    "lat_lon": [
+      51.513124,
+      -0.113184
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Strand"
+    ],
+    "z_ground_min": 12.15,
+    "z_ground_max": 12.25,
+    "z_current_max": 26.82,
+    "lidar_p75": 27.08,
+    "total_area": 32.0
+  },
+  {
+    "rank": 39,
+    "osm_id": "244884781",
+    "label": "10 London | 244884781 Daly's Wine Bar",
+    "lat_lon": [
+      51.513067,
+      -0.113102
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Strand"
+    ],
+    "z_ground_min": 11.54,
+    "z_ground_max": 12.25,
+    "z_current_max": 28.55,
+    "lidar_p75": 27.9,
+    "total_area": 105.2
+  },
+  {
+    "rank": 40,
+    "osm_id": "161487163",
+    "label": "10 London | 161487163 yes",
+    "lat_lon": [
+      51.510855,
+      -0.119856
+    ],
+    "nearby_streets": [
+      "Burleigh Street",
+      "Savoy Place",
+      "Savoy Row",
+      "Savoy Steps",
+      "Savoy Street",
+      "Strand"
+    ],
+    "z_ground_min": 9.14,
+    "z_ground_max": 13.22,
+    "z_current_max": 42.77,
+    "lidar_p75": 42.45,
+    "total_area": 521.3
+  },
+  {
+    "rank": 41,
+    "osm_id": "98479924",
+    "label": "10 London | 98479924 Institution of Engineering and Techno",
+    "lat_lon": [
+      51.510053,
+      -0.119255
+    ],
+    "nearby_streets": [
+      "Savoy Hill",
+      "Savoy Place",
+      "Savoy Street",
+      "Victoria Embankment"
+    ],
+    "z_ground_min": 3.08,
+    "z_ground_max": 4.83,
+    "z_current_max": 28.48,
+    "lidar_p75": 27.29,
+    "total_area": 1515.3
+  },
+  {
+    "rank": 42,
+    "osm_id": "99952321",
+    "label": "10 London | 99952321 yes",
+    "lat_lon": [
+      51.511218,
+      -0.119992
+    ],
+    "nearby_streets": [
+      "Burleigh Street",
+      "Savoy Place",
+      "Savoy Street",
+      "Strand"
+    ],
+    "z_ground_min": 13.42,
+    "z_ground_max": 14.51,
+    "z_current_max": 36.9,
+    "lidar_p75": 35.94,
+    "total_area": 454.0
+  },
+  {
+    "rank": 43,
+    "osm_id": "670920470",
+    "label": "10 London | 670920470 Yori",
+    "lat_lon": [
+      51.512261,
+      -0.119833
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.04,
+    "z_ground_max": 17.53,
+    "z_current_max": 34.74,
+    "lidar_p75": 34.97,
+    "total_area": 34.8
+  },
+  {
+    "rank": 44,
+    "osm_id": "309585526",
+    "label": "10 London | 309585526 university",
+    "lat_lon": [
+      51.513958,
+      -0.115748
+    ],
+    "nearby_streets": [
+      "Clement's Inn",
+      "Grange Court",
+      "LSE Square"
+    ],
+    "z_ground_min": 11.54,
+    "z_ground_max": 14.04,
+    "z_current_max": 58.58,
+    "lidar_p75": 57.86,
+    "total_area": 440.0
+  },
+  {
+    "rank": 45,
+    "osm_id": "27163672",
+    "label": "10 London | 27163672 Lyceum Theatre",
+    "lat_lon": [
+      51.511501,
+      -0.120039
+    ],
+    "nearby_streets": [
+      "Burleigh Street",
+      "Exeter Street",
+      "Strand",
+      "Wellington Street"
+    ],
+    "z_ground_min": 12.42,
+    "z_ground_max": 16.17,
+    "z_current_max": 33.87,
+    "lidar_p75": 37.79,
+    "total_area": 2010.2
+  },
+  {
+    "rank": 46,
+    "osm_id": "244884783",
+    "label": "10 London | 244884783 Sykes & Son Limited",
+    "lat_lon": [
+      51.512755,
+      -0.112684
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Fountain Court",
+      "Little Essex Street",
+      "New Court"
+    ],
+    "z_ground_min": 8.72,
+    "z_ground_max": 9.16,
+    "z_current_max": 23.79,
+    "lidar_p75": 23.5,
+    "total_area": 51.5
+  },
+  {
+    "rank": 47,
+    "osm_id": "196657754",
+    "label": "10 London | 196657754 yes",
+    "lat_lon": [
+      51.511994,
+      -0.119968
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.02,
+    "z_ground_max": 17.29,
+    "z_current_max": 34.78,
+    "lidar_p75": 34.86,
+    "total_area": 59.4
+  },
+  {
+    "rank": 48,
+    "osm_id": "161420159",
+    "label": "10 London | 161420159 BK News",
+    "lat_lon": [
+      51.513176,
+      -0.113156
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Strand"
+    ],
+    "z_ground_min": 12.1,
+    "z_ground_max": 12.19,
+    "z_current_max": 27.02,
+    "lidar_p75": 27.02,
+    "total_area": 28.7
+  },
+  {
+    "rank": 49,
+    "osm_id": "670920485",
+    "label": "10 London | 670920485 yes",
+    "lat_lon": [
+      51.512286,
+      -0.11988
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.25,
+    "z_ground_max": 17.66,
+    "z_current_max": 35.18,
+    "lidar_p75": 35.29,
+    "total_area": 32.3
+  },
+  {
+    "rank": 50,
+    "osm_id": "670986547",
+    "label": "10 London | 670986547 commercial",
+    "lat_lon": [
+      51.513613,
+      -0.118223
+    ],
+    "nearby_streets": [
+      "Kean Street",
+      "Kingsway",
+      "Strand Underpass"
+    ],
+    "z_ground_min": 17.57,
+    "z_ground_max": 18.48,
+    "z_current_max": 50.57,
+    "lidar_p75": 49.99,
+    "total_area": 403.2
+  },
+  {
+    "rank": 51,
+    "osm_id": "196659509",
+    "label": "10 London | 196659509 Band:",
+    "lat_lon": [
+      51.512222,
+      -0.119916
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.15,
+    "z_ground_max": 17.78,
+    "z_current_max": 32.32,
+    "lidar_p75": 32.45,
+    "total_area": 60.0
+  },
+  {
+    "rank": 52,
+    "osm_id": "244884790",
+    "label": "10 London | 244884790 yes",
+    "lat_lon": [
+      51.512764,
+      -0.112603
+    ],
+    "nearby_streets": [
+      "Devereux Court",
+      "Essex Street",
+      "Fountain Court",
+      "Little Essex Street",
+      "New Court"
+    ],
+    "z_ground_min": 8.8,
+    "z_ground_max": 9.1,
+    "z_current_max": 23.15,
+    "lidar_p75": 23.16,
+    "total_area": 25.9
+  },
+  {
+    "rank": 53,
+    "osm_id": "99952348",
+    "label": "10 London | 99952348 Campagne + Fromage",
+    "lat_lon": [
+      51.512032,
+      -0.120033
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.2,
+    "z_ground_max": 17.54,
+    "z_current_max": 35.1,
+    "lidar_p75": 35.11,
+    "total_area": 68.7
+  },
+  {
+    "rank": 54,
+    "osm_id": "670350843",
+    "label": "10 London | 670350843 Viola's Food & Wine",
+    "lat_lon": [
+      51.512203,
+      -0.119972
+    ],
+    "nearby_streets": [
+      "Catherine Street",
+      "Exeter Street",
+      "Tavistock Street",
+      "Wellington Street"
+    ],
+    "z_ground_min": 17.33,
+    "z_ground_max": 17.89,
+    "z_current_max": 31.79,
+    "lidar_p75": 31.59,
+    "total_area": 66.1
+  }
+]

@@ -1,0 +1,499 @@
+{
+  "rank": 25,
+  "osm_id": "484870412",
+  "label": "10 London | 484870412 The Waldorf Hilton, London",
+  "zip_key": "mesh/30.json",
+  "dist_from_kcl_m": 251.2,
+  "center_xy": [
+    -99.4,
+    287.26
+  ],
+  "lat_lon": [
+    51.512767,
+    -0.119093
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:levels": "7",
+    "building:material": "brick",
+    "name": "The Waldorf Hilton, London",
+    "roof:levels": "1"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "India Place",
+    "Strand Underpass",
+    "Tavistock Street"
+  ],
+  "orig_faces": 903,
+  "z_current_min": 15.33,
+  "z_current_max": 50.3,
+  "z_ground_min": 15.69,
+  "z_ground_max": 18.51,
+  "z_ground_avg": 16.88,
+  "lidar_p50": 46.4,
+  "lidar_p75": 48.83,
+  "lidar_p95": 50.69,
+  "polygons": [
+    {
+      "area": 2484.26,
+      "exterior": [
+        [
+          -137.31,
+          285.424
+        ],
+        [
+          -130.879,
+          277.117
+        ],
+        [
+          -127.724,
+          279.704
+        ],
+        [
+          -113.126,
+          262.969
+        ],
+        [
+          -116.675,
+          259.85
+        ],
+        [
+          -109.012,
+          250.636
+        ],
+        [
+          -103.236,
+          255.923
+        ],
+        [
+          -96.815,
+          261.316
+        ],
+        [
+          -88.696,
+          267.238
+        ],
+        [
+          -81.178,
+          272.501
+        ],
+        [
+          -61.468,
+          283.049
+        ],
+        [
+          -68.174,
+          293.507
+        ],
+        [
+          -72.378,
+          290.604
+        ],
+        [
+          -89.848,
+          311.955
+        ],
+        [
+          -85.01,
+          316.038
+        ],
+        [
+          -91.219,
+          323.884
+        ],
+        [
+          -137.31,
+          285.424
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -137.31,
+            285.424
+          ],
+          "p1": [
+            -130.879,
+            277.117
+          ],
+          "length": 10.505,
+          "dir": [
+            0.61216,
+            -0.79073
+          ],
+          "normal": [
+            -0.79073,
+            -0.61216
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 13.98,
+          "z_ground_0": 17.777,
+          "z_ground_1": 17.335
+        },
+        {
+          "p0": [
+            -130.879,
+            277.117
+          ],
+          "p1": [
+            -127.724,
+            279.704
+          ],
+          "length": 4.08,
+          "dir": [
+            0.77328,
+            0.63406
+          ],
+          "normal": [
+            0.63406,
+            -0.77328
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 19.26,
+          "z_ground_0": 17.335,
+          "z_ground_1": 17.346
+        },
+        {
+          "p0": [
+            -127.724,
+            279.704
+          ],
+          "p1": [
+            -113.126,
+            262.969
+          ],
+          "length": 22.207,
+          "dir": [
+            0.65735,
+            -0.75358
+          ],
+          "normal": [
+            -0.75358,
+            -0.65735
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 27.81,
+          "z_ground_0": 17.346,
+          "z_ground_1": 16.285
+        },
+        {
+          "p0": [
+            -113.126,
+            262.969
+          ],
+          "p1": [
+            -116.675,
+            259.85
+          ],
+          "length": 4.725,
+          "dir": [
+            -0.75115,
+            -0.66014
+          ],
+          "normal": [
+            -0.66014,
+            0.75115
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 16.56,
+          "z_ground_0": 16.285,
+          "z_ground_1": 16.25
+        },
+        {
+          "p0": [
+            -116.675,
+            259.85
+          ],
+          "p1": [
+            -109.012,
+            250.636
+          ],
+          "length": 11.984,
+          "dir": [
+            0.63943,
+            -0.76885
+          ],
+          "normal": [
+            -0.76885,
+            -0.63943
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Aldwych",
+          "street_dist": 10.42,
+          "z_ground_0": 16.25,
+          "z_ground_1": 15.693
+        },
+        {
+          "p0": [
+            -109.012,
+            250.636
+          ],
+          "p1": [
+            -103.236,
+            255.923
+          ],
+          "length": 7.83,
+          "dir": [
+            0.73764,
+            0.67519
+          ],
+          "normal": [
+            0.67519,
+            -0.73764
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 4.78,
+          "z_ground_0": 15.693,
+          "z_ground_1": 15.818
+        },
+        {
+          "p0": [
+            -103.236,
+            255.923
+          ],
+          "p1": [
+            -96.815,
+            261.316
+          ],
+          "length": 8.385,
+          "dir": [
+            0.76574,
+            0.64315
+          ],
+          "normal": [
+            0.64315,
+            -0.76574
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 5.36,
+          "z_ground_0": 15.818,
+          "z_ground_1": 15.971
+        },
+        {
+          "p0": [
+            -96.815,
+            261.316
+          ],
+          "p1": [
+            -88.696,
+            267.238
+          ],
+          "length": 10.049,
+          "dir": [
+            0.80792,
+            0.5893
+          ],
+          "normal": [
+            0.5893,
+            -0.80792
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 5.3,
+          "z_ground_0": 15.971,
+          "z_ground_1": 16.164
+        },
+        {
+          "p0": [
+            -88.696,
+            267.238
+          ],
+          "p1": [
+            -81.178,
+            272.501
+          ],
+          "length": 9.177,
+          "dir": [
+            0.81921,
+            0.57349
+          ],
+          "normal": [
+            0.57349,
+            -0.81921
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 5.3,
+          "z_ground_0": 16.164,
+          "z_ground_1": 16.321
+        },
+        {
+          "p0": [
+            -81.178,
+            272.501
+          ],
+          "p1": [
+            -61.468,
+            283.049
+          ],
+          "length": 22.355,
+          "dir": [
+            0.88168,
+            0.47184
+          ],
+          "normal": [
+            0.47184,
+            -0.88168
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 5.09,
+          "z_ground_0": 16.321,
+          "z_ground_1": 16.766
+        },
+        {
+          "p0": [
+            -61.468,
+            283.049
+          ],
+          "p1": [
+            -68.174,
+            293.507
+          ],
+          "length": 12.423,
+          "dir": [
+            -0.53979,
+            0.8418
+          ],
+          "normal": [
+            0.8418,
+            0.53979
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Aldwych",
+          "street_dist": 11.67,
+          "z_ground_0": 16.766,
+          "z_ground_1": 17.083
+        },
+        {
+          "p0": [
+            -68.174,
+            293.507
+          ],
+          "p1": [
+            -72.378,
+            290.604
+          ],
+          "length": 5.109,
+          "dir": [
+            -0.82288,
+            -0.56822
+          ],
+          "normal": [
+            -0.56822,
+            0.82288
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Aldwych",
+          "street_dist": 17.41,
+          "z_ground_0": 17.083,
+          "z_ground_1": 16.897
+        },
+        {
+          "p0": [
+            -72.378,
+            290.604
+          ],
+          "p1": [
+            -89.848,
+            311.955
+          ],
+          "length": 27.587,
+          "dir": [
+            -0.63326,
+            0.77394
+          ],
+          "normal": [
+            0.77394,
+            0.63326
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Drury Lane",
+          "street_dist": 25.64,
+          "z_ground_0": 16.897,
+          "z_ground_1": 17.711
+        },
+        {
+          "p0": [
+            -89.848,
+            311.955
+          ],
+          "p1": [
+            -85.01,
+            316.038
+          ],
+          "length": 6.331,
+          "dir": [
+            0.76422,
+            0.64496
+          ],
+          "normal": [
+            0.64496,
+            -0.76422
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 18.84,
+          "z_ground_0": 17.711,
+          "z_ground_1": 18.201
+        },
+        {
+          "p0": [
+            -85.01,
+            316.038
+          ],
+          "p1": [
+            -91.219,
+            323.884
+          ],
+          "length": 10.006,
+          "dir": [
+            -0.62055,
+            0.78416
+          ],
+          "normal": [
+            0.78416,
+            0.62055
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 13.77,
+          "z_ground_0": 18.201,
+          "z_ground_1": 18.513
+        },
+        {
+          "p0": [
+            -91.219,
+            323.884
+          ],
+          "p1": [
+            -137.31,
+            285.424
+          ],
+          "length": 60.03,
+          "dir": [
+            -0.7678,
+            -0.64068
+          ],
+          "normal": [
+            -0.64068,
+            0.7678
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Tavistock Street",
+          "street_dist": 8.95,
+          "z_ground_0": 18.513,
+          "z_ground_1": 17.777
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "rank": 6,
+  "osm_id": "148523755",
+  "label": "10 London | 148523755 yes",
+  "zip_key": "mesh/763.json",
+  "dist_from_kcl_m": 188.2,
+  "center_xy": [
+    -147.65,
+    120.39
+  ],
+  "lat_lon": [
+    51.511219,
+    -0.118762
+  ],
+  "osm_tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "stone",
+    "roof:levels": "1"
+  },
+  "nearby_streets": [
+    "Aldwych",
+    "Lancaster Place",
+    "Strand",
+    "Strand Underpass",
+    "Wellington Street"
+  ],
+  "orig_faces": 242,
+  "z_current_min": 5.8,
+  "z_current_max": 33.54,
+  "z_ground_min": 6.16,
+  "z_ground_max": 12.01,
+  "z_ground_avg": 10.83,
+  "lidar_p50": 31.33,
+  "lidar_p75": 33.02,
+  "lidar_p95": 34.34,
+  "polygons": [
+    {
+      "area": 480.79,
+      "exterior": [
+        [
+          -159.169,
+          126.892
+        ],
+        [
+          -159.25,
+          121.581
+        ],
+        [
+          -158.76,
+          107.353
+        ],
+        [
+          -147.128,
+          107.964
+        ],
+        [
+          -147.115,
+          110.219
+        ],
+        [
+          -139.513,
+          110.498
+        ],
+        [
+          -140.084,
+          123.315
+        ],
+        [
+          -135.961,
+          123.702
+        ],
+        [
+          -136.698,
+          133.432
+        ],
+        [
+          -142.08,
+          133.027
+        ],
+        [
+          -153.852,
+          131.773
+        ],
+        [
+          -155.7,
+          131.054
+        ],
+        [
+          -157.111,
+          129.864
+        ],
+        [
+          -158.536,
+          128.193
+        ],
+        [
+          -159.169,
+          126.892
+        ]
+      ],
+      "interiors": [],
+      "edges": [
+        {
+          "p0": [
+            -159.169,
+            126.892
+          ],
+          "p1": [
+            -159.25,
+            121.581
+          ],
+          "length": 5.312,
+          "dir": [
+            -0.01525,
+            -0.99988
+          ],
+          "normal": [
+            -0.99988,
+            0.01525
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 0.88,
+          "z_ground_0": 11.8,
+          "z_ground_1": 11.8
+        },
+        {
+          "p0": [
+            -159.25,
+            121.581
+          ],
+          "p1": [
+            -158.76,
+            107.353
+          ],
+          "length": 14.236,
+          "dir": [
+            0.03442,
+            -0.99941
+          ],
+          "normal": [
+            -0.99941,
+            -0.03442
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 1.17,
+          "z_ground_0": 11.8,
+          "z_ground_1": 11.767
+        },
+        {
+          "p0": [
+            -158.76,
+            107.353
+          ],
+          "p1": [
+            -147.128,
+            107.964
+          ],
+          "length": 11.648,
+          "dir": [
+            0.99862,
+            0.05246
+          ],
+          "normal": [
+            0.05246,
+            -0.99862
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 7.3,
+          "z_ground_0": 11.767,
+          "z_ground_1": 6.164
+        },
+        {
+          "p0": [
+            -147.128,
+            107.964
+          ],
+          "p1": [
+            -147.115,
+            110.219
+          ],
+          "length": 2.255,
+          "dir": [
+            0.00576,
+            0.99998
+          ],
+          "normal": [
+            0.99998,
+            -0.00576
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 13.1,
+          "z_ground_0": 6.164,
+          "z_ground_1": 7.318
+        },
+        {
+          "p0": [
+            -147.115,
+            110.219
+          ],
+          "p1": [
+            -139.513,
+            110.498
+          ],
+          "length": 7.607,
+          "dir": [
+            0.99933,
+            0.03668
+          ],
+          "normal": [
+            0.03668,
+            -0.99933
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 16.9,
+          "z_ground_0": 7.318,
+          "z_ground_1": 7.461
+        },
+        {
+          "p0": [
+            -139.513,
+            110.498
+          ],
+          "p1": [
+            -140.084,
+            123.315
+          ],
+          "length": 12.83,
+          "dir": [
+            -0.04451,
+            0.99901
+          ],
+          "normal": [
+            0.99901,
+            0.04451
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 20.36,
+          "z_ground_0": 7.461,
+          "z_ground_1": 11.989
+        },
+        {
+          "p0": [
+            -140.084,
+            123.315
+          ],
+          "p1": [
+            -135.961,
+            123.702
+          ],
+          "length": 4.141,
+          "dir": [
+            0.99562,
+            0.09345
+          ],
+          "normal": [
+            0.09345,
+            -0.99562
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 16.45,
+          "z_ground_0": 11.989,
+          "z_ground_1": 12.001
+        },
+        {
+          "p0": [
+            -135.961,
+            123.702
+          ],
+          "p1": [
+            -136.698,
+            133.432
+          ],
+          "length": 9.758,
+          "dir": [
+            -0.07553,
+            0.99714
+          ],
+          "normal": [
+            0.99714,
+            0.07553
+          ],
+          "is_party_wall": true,
+          "nearest_street": "Strand",
+          "street_dist": 11.57,
+          "z_ground_0": 12.001,
+          "z_ground_1": 12.01
+        },
+        {
+          "p0": [
+            -136.698,
+            133.432
+          ],
+          "p1": [
+            -142.08,
+            133.027
+          ],
+          "length": 5.397,
+          "dir": [
+            -0.99718,
+            -0.07504
+          ],
+          "normal": [
+            -0.07504,
+            0.99718
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 6.65,
+          "z_ground_0": 12.01,
+          "z_ground_1": 12.01
+        },
+        {
+          "p0": [
+            -142.08,
+            133.027
+          ],
+          "p1": [
+            -153.852,
+            131.773
+          ],
+          "length": 11.839,
+          "dir": [
+            -0.99437,
+            -0.10592
+          ],
+          "normal": [
+            -0.10592,
+            0.99437
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Strand",
+          "street_dist": 8.21,
+          "z_ground_0": 12.01,
+          "z_ground_1": 11.895
+        },
+        {
+          "p0": [
+            -153.852,
+            131.773
+          ],
+          "p1": [
+            -155.7,
+            131.054
+          ],
+          "length": 1.983,
+          "dir": [
+            -0.93195,
+            -0.36259
+          ],
+          "normal": [
+            -0.36259,
+            0.93195
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 4.38,
+          "z_ground_0": 11.895,
+          "z_ground_1": 11.847
+        },
+        {
+          "p0": [
+            -155.7,
+            131.054
+          ],
+          "p1": [
+            -157.111,
+            129.864
+          ],
+          "length": 1.846,
+          "dir": [
+            -0.76443,
+            -0.6447
+          ],
+          "normal": [
+            -0.6447,
+            0.76443
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 2.62,
+          "z_ground_0": 11.847,
+          "z_ground_1": 11.818
+        },
+        {
+          "p0": [
+            -157.111,
+            129.864
+          ],
+          "p1": [
+            -158.536,
+            128.193
+          ],
+          "length": 2.196,
+          "dir": [
+            -0.64888,
+            -0.76089
+          ],
+          "normal": [
+            -0.76089,
+            0.64888
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 1.55,
+          "z_ground_0": 11.818,
+          "z_ground_1": 11.803
+        },
+        {
+          "p0": [
+            -158.536,
+            128.193
+          ],
+          "p1": [
+            -159.169,
+            126.892
+          ],
+          "length": 1.447,
+          "dir": [
+            -0.43751,
+            -0.89921
+          ],
+          "normal": [
+            -0.89921,
+            0.43751
+          ],
+          "is_party_wall": false,
+          "nearest_street": "Lancaster Place",
+          "street_dist": 1.04,
+          "z_ground_0": 11.803,
+          "z_ground_1": 11.8
+        }
+      ]
+    }
+  ]
+}
