@@ -1,0 +1,1231 @@
+{
+  "repository": "Leonhart999/kcl-riverfront-blender",
+  "prior_git_commit": "3d7813c1d32296e21dcb4e142ab80697a0a393af",
+  "description": "Verified historical Blender scenes and render archives for the 2026-12-21 cleanup. Download from the indicated GitHub release. ZIP members use project-relative paths. Restore loose scenes using restore_to; four filenames use a recovery suffix to avoid interrupted uploads. This is not a backup of the current working scenes or third-party assets.",
+  "assets": {
+    "KCL_20261221_R251_review_frames_01of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 501194250,
+      "sha256": "aa245a8e0b190ad4944a249f19b56f937fbd49ff55faf6ce5e4c8ed728551491"
+    },
+    "KCL_20261221_R251_review_frames_02of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 503118895,
+      "sha256": "f19b65881c0b3f2e42786b93264dd0300d692c5247617d987ff62175fea31351"
+    },
+    "KCL_20261221_R251_review_frames_03of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 502688996,
+      "sha256": "e5ca9f280ea2414f4f0108bd31f34a6c47cd3130123fd2ac9629c28ad66f38ef"
+    },
+    "KCL_20261221_R251_review_frames_04of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 502276738,
+      "sha256": "e9562c5b0fc4dc6dbafe2fb4dc65b6d31944a638fcf312a3730ff466145ab8d7"
+    },
+    "KCL_20261221_R251_review_frames_05of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 501385713,
+      "sha256": "258f1dcc8cd55ffa00c2004efa308bc0d11ef2fca26836da7b0f9a3676d53ec1"
+    },
+    "KCL_20261221_R251_review_frames_06of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 501057187,
+      "sha256": "9a743f7438ae51185b13b54e753be24a276263cbe084fc52a4b00d3372c15e01"
+    },
+    "KCL_20261221_R251_review_frames_07of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 500922803,
+      "sha256": "761ea92088e7d4ada5a362bcf01ab5794691f77e1a78136bd39e2cfdf4e23aff"
+    },
+    "KCL_20261221_R251_review_frames_08of08.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 29501524,
+      "sha256": "0e1460dd59150a999d98cfb1148a4d5acb885f7b8a8dfd1070db5f2445187e55"
+    },
+    "KCL_20261221_R256_studies_01of01.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 251353925,
+      "sha256": "2c4c65486ec4a62a2916db599822c88454aef1d701727c8a2209aa3224f9b9cd"
+    },
+    "KCL_20261221_R41_R54_film_studies_01of02.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 503178504,
+      "sha256": "4f71fa68311ded3e5c19e00ff94972108704ff132c81e0605bb14146985c2c61"
+    },
+    "KCL_20261221_R41_R54_film_studies_02of02.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 165916299,
+      "sha256": "c8ea8d3e00ecefc1deeafc90c3c34925f0351975d9ece2c22d1c956b2e9af0fc"
+    },
+    "KCL_20261221_cinema_lookdev_v3_to_v7_01of01.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 490571423,
+      "sha256": "379655332798924aace3e8fe3ce38487fd7deffb679f298239a2fcec82a9d7f2"
+    },
+    "KCL_20261221_golden_reel_frames_01of01.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 479726388,
+      "sha256": "a350dd2c7e0f6611925922a503a0b1b6cbff5f69e2e89b790d7754f31a7a2238"
+    },
+    "KCL_20261221_golden_shots_frames_01of02.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 503256410,
+      "sha256": "3aee58c676ffba9dd25ef82194bed356128a91b2f164e9f0b8a8e89e4dea9bec"
+    },
+    "KCL_20261221_golden_shots_frames_02of02.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 237098166,
+      "sha256": "e1994b093b7a87b9b7c4a72e09e7c1da094016d4d0697799c044e7b7c4658785"
+    },
+    "KCL_20261221_win_walk_previews_01of01.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 227713267,
+      "sha256": "62b7623766dd30d4c86db5b341a3f6e61a506567bc4e8b5969eb2d9c1d278d99"
+    },
+    "KCL_Riverfront_dotR102_QuadGlacierAndFossilApprovalPlanPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 141615498,
+      "sha256": "7ec7b0f96b8a5629d3fabbc40102ecc429aaac6ea09eeefcaa0ebe68cc858d66",
+      "restore_to": "versions/KCL_Riverfront_dotR102_QuadGlacierAndFossilApprovalPlanPilot.blend"
+    },
+    "KCL_Riverfront_dotR105_ActualQuadTwoToneAggregateWithDampPoints.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 141640380,
+      "sha256": "6ca149881e81f2d069e13556f0284acb8c54100ae3787edc698efe6ba6e648f8",
+      "restore_to": "versions/KCL_Riverfront_dotR105_ActualQuadTwoToneAggregateWithDampPoints.blend"
+    },
+    "KCL_Riverfront_dotR106_ApprovedOculusGeometryTrueRoofAperturePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 146184411,
+      "sha256": "c1b774c7f97a6d6fb00627e5724144e2417ebda150ec9d35490aab6b8d977d94",
+      "restore_to": "versions/KCL_Riverfront_dotR106_ApprovedOculusGeometryTrueRoofAperturePilot.blend"
+    },
+    "KCL_Riverfront_dotR108_QuadConcreteHelixSectionStudyPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 146292233,
+      "sha256": "640c6f0394116e743ea14b3cb986d5bc93a54e971d80408db151dde69d000f87",
+      "restore_to": "versions/KCL_Riverfront_dotR108_QuadConcreteHelixSectionStudyPilot.blend"
+    },
+    "KCL_Riverfront_dotR110_QuadMonolithicConcreteHelixPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 146298326,
+      "sha256": "87dc51dcbe84f3b7be6794342cf90a60ff79f4b3709db74c95b79211ae34d667",
+      "restore_to": "versions/KCL_Riverfront_dotR110_QuadMonolithicConcreteHelixPilot.blend"
+    },
+    "KCL_Riverfront_dotR112_QuadArchitectPlansOrientedHelixAndLandings.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 146361848,
+      "sha256": "5a25d44d3be75fdd514b5c7c16a301733fb5a6364a15c9490d05da1a4efa82d8",
+      "restore_to": "versions/KCL_Riverfront_dotR112_QuadArchitectPlansOrientedHelixAndLandings.blend"
+    },
+    "KCL_Riverfront_dotR113_KingsPorticoQuietPortlandWeathering.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 146408507,
+      "sha256": "90139918195c7a19a74c538b53c57a92fd9ffb9dd466e456d7118f3e6684816e",
+      "restore_to": "versions/KCL_Riverfront_dotR113_KingsPorticoQuietPortlandWeathering.blend"
+    },
+    "KCL_Riverfront_dotR115_KingsFourRiserPortlandFlightContinuousLanding.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 146384837,
+      "sha256": "f708283cd158d1176fd7ad64c8ee363b4cd43d02387c76b90a4a48080fb31c9c",
+      "restore_to": "versions/KCL_Riverfront_dotR115_KingsFourRiserPortlandFlightContinuousLanding.blend"
+    },
+    "KCL_Riverfront_dotR116_PalePortlandWithoutRepeatedWaterCurtains.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 146397536,
+      "sha256": "2fae804cfe6515a959b5c6d587991de7d6abdd525ec37cdfdcd56a260067f5d0",
+      "restore_to": "versions/KCL_Riverfront_dotR116_PalePortlandWithoutRepeatedWaterCurtains.blend"
+    },
+    "KCL_Riverfront_dotR118_SmirkeFourCarvedAcanthusCapitals.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 159765122,
+      "sha256": "bf52dfe3afeef0f4fb3dbe6e22ba3734afb6b95ec3a0dac5eeb064eb83a52718",
+      "restore_to": "versions/KCL_Riverfront_dotR118_SmirkeFourCarvedAcanthusCapitals.blend"
+    },
+    "KCL_Riverfront_dotR119_KingsOriginalStoneArmorialGroupPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 171325194,
+      "sha256": "09e4755a9b2f3f8f9e5ab6bd6029f92fd66b810fd55a57cd13f03d20a3ab9949",
+      "restore_to": "versions/KCL_Riverfront_dotR119_KingsOriginalStoneArmorialGroupPilot.blend"
+    },
+    "KCL_Riverfront_dotR120_ArmorialSupportersNaturalStoneDrapery.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 171277663,
+      "sha256": "7023218036093c7dd35439a93286ae8d6de19e84eb68c2a8dd73409c4d1ea5ca",
+      "restore_to": "versions/KCL_Riverfront_dotR120_ArmorialSupportersNaturalStoneDrapery.blend"
+    },
+    "KCL_Riverfront_dotR122_StrandCoveredPassageAndClosedGatePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 174732115,
+      "sha256": "87fb251a42a88490d2319d2d9fee4d23c3bbe78cc3691e935656b21901d75c77",
+      "restore_to": "versions/KCL_Riverfront_dotR122_StrandCoveredPassageAndClosedGatePilot.blend"
+    },
+    "KCL_Riverfront_dotR123_DistrictWithVerifiedNorthStrandConnection.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 174726003,
+      "sha256": "ebabc4cb27918496d19cd8284b50e835d0185e8cf1a55c0cb41e8e1ebc42b2aa",
+      "restore_to": "versions/KCL_Riverfront_dotR123_DistrictWithVerifiedNorthStrandConnection.blend"
+    },
+    "KCL_Riverfront_dotR124_RealStrandFacadeAndObserved1829Plaque.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 174740884,
+      "sha256": "415367dae4f6a724ff49461658331e15ceb0e1bfaf47965c355243a7058b5c00",
+      "restore_to": "versions/KCL_Riverfront_dotR124_RealStrandFacadeAndObserved1829Plaque.blend"
+    },
+    "KCL_Riverfront_dotR126_SomersetRusticatedWestLinkClosedGatePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 175080212,
+      "sha256": "f38ef26e1cbb2cb096f6586ef4cf890cd392503120928bae56c99823a8abaeae",
+      "restore_to": "versions/KCL_Riverfront_dotR126_SomersetRusticatedWestLinkClosedGatePilot.blend"
+    },
+    "KCL_Riverfront_dotR127_District_WithStrandAndSomersetWestConnections.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 175079733,
+      "sha256": "14ef7b0d39c58c0225ef9103d763e034404d2e1565c4536bb5e913df1a077cf8",
+      "restore_to": "versions/KCL_Riverfront_dotR127_District_WithStrandAndSomersetWestConnections.blend"
+    },
+    "KCL_Riverfront_dotR129_FountainCourtNativeCurvedGraniteSettsPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 177247235,
+      "sha256": "57c2eedddb4e27946e11748aebc5421a0dbb4c79e08431032336854d44593558",
+      "restore_to": "versions/KCL_Riverfront_dotR129_FountainCourtNativeCurvedGraniteSettsPilot.blend"
+    },
+    "KCL_Riverfront_dotR131_SomersetThreeAislesPhysicalStoneColonnadePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 177960677,
+      "sha256": "6c8d62ff7c80d4d317d9d094117a0625f80639235bb759de3943e9d7ebf87a10",
+      "restore_to": "versions/KCL_Riverfront_dotR131_SomersetThreeAislesPhysicalStoneColonnadePilot.blend"
+    },
+    "KCL_Riverfront_dotR133_SomersetMeasuredDepthPublicVestibulePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 178666378,
+      "sha256": "4e942d7d7add8a3b953850cdbb8b0b207db8370289da9843a1a8aecbc0ea90ab",
+      "restore_to": "versions/KCL_Riverfront_dotR133_SomersetMeasuredDepthPublicVestibulePilot.blend"
+    },
+    "KCL_Riverfront_dotR134_DistrictWithRegisteredSomersetPortico.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 178656846,
+      "sha256": "d03d773012bc359e01c48f491eda0bc0fb5646a6bf960640e701ae67b905d676",
+      "restore_to": "versions/KCL_Riverfront_dotR134_DistrictWithRegisteredSomersetPortico.blend"
+    },
+    "KCL_Riverfront_dotR136_SomersetRealOpenLightwellAndMonumentSettingPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 179418251,
+      "sha256": "507e7b07ac22092698f6c270a43d7db8f10df3f94c15dcb92cf4fac91f4ac6ea",
+      "restore_to": "versions/KCL_Riverfront_dotR136_SomersetRealOpenLightwellAndMonumentSettingPilot.blend"
+    },
+    "KCL_Riverfront_dotR138_SomersetJoinedUpperTerraceAndLowerFountainCourtPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 180774542,
+      "sha256": "2fbdefa66e6d605c81512586a187787896457d68663e778bc4b5a5d37b0391b9",
+      "restore_to": "versions/KCL_Riverfront_dotR138_SomersetJoinedUpperTerraceAndLowerFountainCourtPilot.blend"
+    },
+    "KCL_Riverfront_dotR139_DistrictWithOpenSomersetLightwellAndJoinedTerraces.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 180783370,
+      "sha256": "65180a8c5fc57881f05c0501fac7434d08081361b7dab16229507d0f99291db7",
+      "restore_to": "versions/KCL_Riverfront_dotR139_DistrictWithOpenSomersetLightwellAndJoinedTerraces.blend"
+    },
+    "KCL_Riverfront_dotR140_SomersetMonumentObservedPortlandWeatherPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 180818604,
+      "sha256": "2c0b97eb1fffaaf67460070b66fab1c6c2f4c285d2745fbbf3e50320ef852bcc",
+      "restore_to": "versions/KCL_Riverfront_dotR140_SomersetMonumentObservedPortlandWeatherPilot.blend"
+    },
+    "KCL_Riverfront_dotR142_SomersetMeasuredFountainOutlineAnd55DryFlushHeadsPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 181836498,
+      "sha256": "f6c39fdb15f70ed5c521419c2078a2943a050531fe36b8ba8847a785ad76c27f",
+      "restore_to": "versions/KCL_Riverfront_dotR142_SomersetMeasuredFountainOutlineAnd55DryFlushHeadsPilot.blend"
+    },
+    "KCL_Riverfront_dotR145_SeamensHallRealCourtyardGreyEntrancePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 182323766,
+      "sha256": "19a672b106ce7c0ed3ac17ccdd8eef1a36628e735465dc9ef6e15feeed5558c1",
+      "restore_to": "versions/KCL_Riverfront_dotR145_SeamensHallRealCourtyardGreyEntrancePilot.blend"
+    },
+    "KCL_Riverfront_dotR147_RegisteredSeamensHallCourtToRiverGreyPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 181895267,
+      "sha256": "6b1bc0dd64d4c52694455fbba0c3ca25c4245e45877580684aee0d27866c6893",
+      "restore_to": "versions/KCL_Riverfront_dotR147_RegisteredSeamensHallCourtToRiverGreyPilot.blend"
+    },
+    "KCL_Riverfront_dotR151_CentralRiverTerraceSeatedYorkstonePortlandPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 183255219,
+      "sha256": "34182e48e27f7ea321ed850b62313d05afd5c6703e14fe9c9b66e415fa3b4c07",
+      "restore_to": "versions/KCL_Riverfront_dotR151_CentralRiverTerraceSeatedYorkstonePortlandPilot.blend"
+    },
+    "KCL_Riverfront_dotR152_SeamensHallTrueOctagonMarblePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 183379184,
+      "sha256": "082d23b4083256262ca029a3b450ca1f6104ee9e65885da870a93863d91e9b85",
+      "restore_to": "versions/KCL_Riverfront_dotR152_SeamensHallTrueOctagonMarblePilot.blend"
+    },
+    "KCL_Riverfront_dotR153_SeamensHallSeatedCorniceAndTransverseBeamsPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 183412623,
+      "sha256": "773c987a5ff417cfac69135923003d16f126d6c0ea0db5ff48b03198aa3d23c8",
+      "restore_to": "versions/KCL_Riverfront_dotR153_SeamensHallSeatedCorniceAndTransverseBeamsPilot.blend"
+    },
+    "KCL_Riverfront_dotR155_SomersetDixonJonesWestWalkwayConnectedPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 183981644,
+      "sha256": "c19a8ec9a423316ec95c57a0371699a61ffa27f3ff9a44a794625b43fe683b56",
+      "restore_to": "versions/KCL_Riverfront_dotR155_SomersetDixonJonesWestWalkwayConnectedPilot.blend"
+    },
+    "KCL_Riverfront_dotR158_WaterlooFootwayCurbAndApproachPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 184018229,
+      "sha256": "914b3a749cf07f0ff982960843b3b22b219f86c839d292ee67fbc6ca5b25dc2d",
+      "restore_to": "versions/KCL_Riverfront_dotR158_WaterlooFootwayCurbAndApproachPilot.blend"
+    },
+    "KCL_Riverfront_dotR161_GlassFootwayOverUnchanged62StoneStairContextPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 184022641,
+      "sha256": "6c7e6a5b3726227428e4d066fec1903a09f429ff938b3719ec3c9931a1324688",
+      "restore_to": "versions/KCL_Riverfront_dotR161_GlassFootwayOverUnchanged62StoneStairContextPilot.blend"
+    },
+    "KCL_Riverfront_dotR162_WaterlooShortProxyIronAndPenetratingPavingClearancePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 184032500,
+      "sha256": "d1132b71a5a191faa893509e04cd17a9d29b25dd632d2e641e4c9866923d4352",
+      "restore_to": "versions/KCL_Riverfront_dotR162_WaterlooShortProxyIronAndPenetratingPavingClearancePilot.blend"
+    },
+    "KCL_Riverfront_dotR164_WaterlooClearCentralWalkProtectedStoneReturnPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 184034544,
+      "sha256": "c7da879fa5649fa56c40c3c7f015c9225c1c3d8782d844dbe20470ed6491c4cf",
+      "restore_to": "versions/KCL_Riverfront_dotR164_WaterlooClearCentralWalkProtectedStoneReturnPilot.blend"
+    },
+    "KCL_Riverfront_dotR165_PhotoBoundedGlassToParapetSideFitPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 184046031,
+      "sha256": "037a1eb9c0053bdb83e85acf827cf10dcd0caf77be0ceb3ab00a466e000deefc",
+      "restore_to": "versions/KCL_Riverfront_dotR165_PhotoBoundedGlassToParapetSideFitPilot.blend"
+    },
+    "KCL_Riverfront_dotR168_WestTerraceSeasonalFurnitureGroundedContextPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 185217500,
+      "sha256": "3d718efc702f36155093e1c182c9e9f77363b572d0927cb3b44b123a177400c7",
+      "restore_to": "versions/KCL_Riverfront_dotR168_WestTerraceSeasonalFurnitureGroundedContextPilot.blend"
+    },
+    "KCL_Riverfront_dotR170_SeamensHallSouthExteriorStairsContextPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 185293758,
+      "sha256": "f203b26a464d7e088ff02af0cc8010546a1f45987404f78e081b3989b8f69a0f",
+      "restore_to": "versions/KCL_Riverfront_dotR170_SeamensHallSouthExteriorStairsContextPilot.blend"
+    },
+    "KCL_Riverfront_dotR171_SeamensHallNarrowCentralPortalAndPanelLeavesReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 185344922,
+      "sha256": "0854a7c7c28ec69783322f4008f5d6ccbc76ca94e0f06e6d2dde974c12ab243c",
+      "restore_to": "versions/KCL_Riverfront_dotR171_SeamensHallNarrowCentralPortalAndPanelLeavesReference.blend"
+    },
+    "KCL_Riverfront_dotR173_CentralSouthPortalNarrowContextFitCandidate.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 185829566,
+      "sha256": "ce65b406a00e935de2398f19082d6f9646c9f86fbd672454b370b8feb813b917",
+      "restore_to": "versions/KCL_Riverfront_dotR173_CentralSouthPortalNarrowContextFitCandidate.blend"
+    },
+    "KCL_Riverfront_dotR176_SeamensHallRealInteriorConnectedToSouthThresholdPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186268550,
+      "sha256": "9a236be28110a4f4474a20e30b68969f09e70c8497d1f96addc68c98ba443590",
+      "restore_to": "versions/KCL_Riverfront_dotR176_SeamensHallRealInteriorConnectedToSouthThresholdPilot.blend"
+    },
+    "KCL_Riverfront_dotR178_NorthCourtDoorGlazedLeavesAndThreeStepsReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186276282,
+      "sha256": "02e7d582318f2664ec98840c4822b32691566ac097afc2e21c2f7ec2c26ab702",
+      "restore_to": "versions/KCL_Riverfront_dotR178_NorthCourtDoorGlazedLeavesAndThreeStepsReference.blend"
+    },
+    "KCL_Riverfront_dotR180_NorthCourtTrueClearStairAndWetFlagLandingReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186322848,
+      "sha256": "712d5a25581f024b6936f06d1e181dacd97c7b0e608ff5661e40b5a8e91f33ed",
+      "restore_to": "versions/KCL_Riverfront_dotR180_NorthCourtTrueClearStairAndWetFlagLandingReference.blend"
+    },
+    "KCL_Riverfront_dotR181_NorthCourtDoorAndTwoTrueIndependentSashBaysReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186333398,
+      "sha256": "677fc9a1d0f74cae699b9a2354b26da6d9470214888b371e3313b49a894ab732",
+      "restore_to": "versions/KCL_Riverfront_dotR181_NorthCourtDoorAndTwoTrueIndependentSashBaysReference.blend"
+    },
+    "KCL_Riverfront_dotR185_NorthCourtOpenApronAndVisibleStoneReturnFootprintsReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186358214,
+      "sha256": "050d89b84ea6b5db9aee0058c3491fe23fbeea4f9700a751c5bc6907ca0febde",
+      "restore_to": "versions/KCL_Riverfront_dotR185_NorthCourtOpenApronAndVisibleStoneReturnFootprintsReference.blend"
+    },
+    "KCL_Riverfront_dotR191_SomersetNorthCourtScoutmoorYorkstoneApproachPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186412562,
+      "sha256": "1db0ce2af138204000ae138fc0135bc9afa99db5f258710b11a3cf638872b28e",
+      "restore_to": "versions/KCL_Riverfront_dotR191_SomersetNorthCourtScoutmoorYorkstoneApproachPilot.blend"
+    },
+    "KCL_Riverfront_dotR192_NorthDoorFourSolidStoneDripCapStudy.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186401844,
+      "sha256": "4f622774b8a9fbed031a892e6239b76c159ef98edb7b8670814b434706096504",
+      "restore_to": "versions/KCL_Riverfront_dotR192_NorthDoorFourSolidStoneDripCapStudy.blend"
+    },
+    "KCL_Riverfront_dotR194_StampOfficeEightStoneBalusterReferenceModule.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186562011,
+      "sha256": "ec0966a8a1468e193a509653fbd42fafbcbfc2de4ef28bf738b46a11e860fae8",
+      "restore_to": "versions/KCL_Riverfront_dotR194_StampOfficeEightStoneBalusterReferenceModule.blend"
+    },
+    "KCL_Riverfront_dotR196_LightwellOpenSkyOneTransverseArchReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186862526,
+      "sha256": "f8c7019026d4a8b6d146e0b03faeee62c2c9841fadc04019d862e3cce77df90b",
+      "restore_to": "versions/KCL_Riverfront_dotR196_LightwellOpenSkyOneTransverseArchReference.blend"
+    },
+    "KCL_Riverfront_dotR197_LightwellContinuousBrickHaunchReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 186957561,
+      "sha256": "247d4a58d39924c6afed551776bfb843943060f4e2d518fb463c78237a2cfa9c",
+      "restore_to": "versions/KCL_Riverfront_dotR197_LightwellContinuousBrickHaunchReference.blend"
+    },
+    "KCL_Riverfront_dotR200_SHEWDimensionedSeatAndGuardReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187024409,
+      "sha256": "670e96bb19fcc411ca844ccb1491eeb2f430927222563bdd2a9361ff2d97e25f",
+      "restore_to": "versions/KCL_Riverfront_dotR200_SHEWDimensionedSeatAndGuardReference.blend"
+    },
+    "KCL_Riverfront_dotR201_SHEWDocumentedFiveRiserBridgeStairReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187027356,
+      "sha256": "5ebcfe6bada6b92b8f09f1e7841fcfdda4964b469d4c716a90a70f5c9f200cd9",
+      "restore_to": "versions/KCL_Riverfront_dotR201_SHEWDocumentedFiveRiserBridgeStairReference.blend"
+    },
+    "KCL_Riverfront_dotR202_SHEWLowerLandingAndOneInTwentyRampReference.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187034809,
+      "sha256": "743d4fab3b5dbba3321dc0359e3565855de9da5e40d3cfe637959904b7118cee",
+      "restore_to": "versions/KCL_Riverfront_dotR202_SHEWLowerLandingAndOneInTwentyRampReference.blend"
+    },
+    "KCL_Riverfront_dotR205B_KingsStepsCastGunmetalNosingCameraPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187071591,
+      "sha256": "b192883cb404374b48b60fef7b300dd2d164e15ecffea17604a7fba7af3ee0e8",
+      "restore_to": "versions/KCL_Riverfront_dotR205B_KingsStepsCastGunmetalNosingCameraPilot.blend"
+    },
+    "KCL_Riverfront_dotR205C_KingsStepsObservedGunmetalAndPortland.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187070268,
+      "sha256": "fad7b94f5a4a4d6585dd3650b4720bcdc58ad868181a5c83b97fea94e780c3dd",
+      "restore_to": "versions/KCL_Riverfront_dotR205C_KingsStepsObservedGunmetalAndPortland.blend"
+    },
+    "KCL_Riverfront_dotR205_KingsStepsCastGunmetalNosingCameraPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187058967,
+      "sha256": "d323b97ee6c3d58cb8dc800b0b9dfd356364860abe5401ef8189787433da0add",
+      "restore_to": "versions/KCL_Riverfront_dotR205_KingsStepsCastGunmetalNosingCameraPilot.blend"
+    },
+    "KCL_Riverfront_dotR206_KingsQuadThreeRecessedFanlights.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187508868,
+      "sha256": "9ba6c6619317c8cdafa9f862fc08e5443d55943c074e688e1ba82d569c396113",
+      "restore_to": "versions/KCL_Riverfront_dotR206_KingsQuadThreeRecessedFanlights.blend"
+    },
+    "KCL_Riverfront_dotR209_KingsStepsPortlandStaggeredLimeJoints.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187543187,
+      "sha256": "89d3e48ae4700809ef6578d7541c055e16f57d772f1e9738008b82be573a0ae8",
+      "restore_to": "versions/KCL_Riverfront_dotR209_KingsStepsPortlandStaggeredLimeJoints.blend"
+    },
+    "KCL_Riverfront_dotR210_LowerEmbankmentSurveyBay5LensPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187677944,
+      "sha256": "ac65f3dbe911383bf65864fb075534d5bacc5127627e90bd201d14ccba1e1cba",
+      "restore_to": "versions/KCL_Riverfront_dotR210_LowerEmbankmentSurveyBay5LensPilot.blend"
+    },
+    "KCL_Riverfront_dotR211_LowerEmbankmentSurveyBay4SharedPier.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 187928967,
+      "sha256": "1faaac994c9c099192bd29196448a0db44d695112577987cdf12ac90900635a5",
+      "restore_to": "versions/KCL_Riverfront_dotR211_LowerEmbankmentSurveyBay4SharedPier.blend"
+    },
+    "KCL_Riverfront_dotR212B_A75ObservedDarkCastBase_Unplaced.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188043954,
+      "sha256": "180b53e425ce29a1dcc2435087b10f99219ee9ebdfcd64fea98af936b8fbce4a",
+      "restore_to": "versions/KCL_Riverfront_dotR212B_A75ObservedDarkCastBase_Unplaced.blend"
+    },
+    "KCL_Riverfront_dotR212_A75ObservedCastBase_Unplaced_recovered.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188036772,
+      "sha256": "e6bd17ecaa2e0f8081b0a8a6468be1427325fe59b0d5722acad3421a17ced9e8",
+      "restore_to": "versions/KCL_Riverfront_dotR212_A75ObservedCastBase_Unplaced.blend"
+    },
+    "KCL_Riverfront_dotR213C_KingsNarrowRecessAndSurveyStoneWeb_recovered.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188150020,
+      "sha256": "e38b0657499f89da5178fb07570b5bc76e8da7564bcc7fb2507fda578ec86a86",
+      "restore_to": "versions/KCL_Riverfront_dotR213C_KingsNarrowRecessAndSurveyStoneWeb.blend"
+    },
+    "KCL_Riverfront_dotR213_KingsLowerSmallArchRecessClosedGreenPanel_recovered.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188070214,
+      "sha256": "d6b300c9391ba2a9bd2b0b8c897e218207b864f4768a9b8eea32f06ab611d0d0",
+      "restore_to": "versions/KCL_Riverfront_dotR213_KingsLowerSmallArchRecessClosedGreenPanel.blend"
+    },
+    "KCL_Riverfront_dotR214B_KingsJoinedNarrowAndWideClosedBays_recovered.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188291221,
+      "sha256": "5e4cec27e65dd031e0291463945c77b2cc8e07a7d79e56e0f064647b70de6444",
+      "restore_to": "versions/KCL_Riverfront_dotR214B_KingsJoinedNarrowAndWideClosedBays.blend"
+    },
+    "KCL_Riverfront_dotR214C_KingsJoinedNarrowAndWideBays.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188330841,
+      "sha256": "09f654005193da6911b23736b313f912c051b72b4f15ffdc1bcef17bfeec81db",
+      "restore_to": "versions/KCL_Riverfront_dotR214C_KingsJoinedNarrowAndWideBays.blend"
+    },
+    "KCL_Riverfront_dotR214D_KingsJoinedNarrowAndWideBays.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188346573,
+      "sha256": "f75ee8dd8ed65c5d992044bc2954d2f9c4aef6348ece68ff83e20757e7cb8fa7",
+      "restore_to": "versions/KCL_Riverfront_dotR214D_KingsJoinedNarrowAndWideBays.blend"
+    },
+    "KCL_Riverfront_dotR214_KingsContinuousDoubleLevelEmbankmentBay.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188248342,
+      "sha256": "3af7eadb4f8ac0d982751b68ea29a4c1c7867bb5ddc1b9935f4e6f8dd2543f8e",
+      "restore_to": "versions/KCL_Riverfront_dotR214_KingsContinuousDoubleLevelEmbankmentBay.blend"
+    },
+    "KCL_Riverfront_dotR215B_WaterlooExistingRaisedFootwayAndProtectedCycleway.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188552630,
+      "sha256": "5fa817d9e7ea2a889226978ec89bd34ee1812e49d284d1a0e27b320b6ee29d50",
+      "restore_to": "versions/KCL_Riverfront_dotR215B_WaterlooExistingRaisedFootwayAndProtectedCycleway.blend"
+    },
+    "KCL_Riverfront_dotR215_WaterlooExistingCycleKerbVisibleInNativeRun.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188462895,
+      "sha256": "ed00b330829d2cfe7ac9b4b5b96c015ffd7620620c7ee10c3af8f4e9acd43f61",
+      "restore_to": "versions/KCL_Riverfront_dotR215_WaterlooExistingCycleKerbVisibleInNativeRun.blend"
+    },
+    "KCL_Riverfront_dotR216C_EmbankmentRainFilmAndAggregate.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188617207,
+      "sha256": "c618c2b60fb6b165b3b7ffcf63c764f386c6d6289fd037731edd67092fa7acc6",
+      "restore_to": "versions/KCL_Riverfront_dotR216C_EmbankmentRainFilmAndAggregate.blend"
+    },
+    "KCL_Riverfront_dotR216D_EmbankmentBrokenWetAsphalt.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188629842,
+      "sha256": "123266d43de5b722979fde0148eeb19195bfd4f89145dbcacd1425bb921b6b55",
+      "restore_to": "versions/KCL_Riverfront_dotR216D_EmbankmentBrokenWetAsphalt.blend"
+    },
+    "KCL_Riverfront_dotR216_EmbankmentRainFilmAndAggregate.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188616138,
+      "sha256": "d2715b51a60206cf9b469572dfbbdbf0ae330d6778d62f682a20a73897806209",
+      "restore_to": "versions/KCL_Riverfront_dotR216_EmbankmentRainFilmAndAggregate.blend"
+    },
+    "KCL_Riverfront_dotR217_KingsArchEastSashTrueStoneRecess.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 188956388,
+      "sha256": "b07efd5ecbd5fa9931a6388828983b11bc1bf74981ef4ff093877869be373d36",
+      "restore_to": "versions/KCL_Riverfront_dotR217_KingsArchEastSashTrueStoneRecess.blend"
+    },
+    "KCL_Riverfront_dotR218_KingsQuadSeatedEastRainwaterPipe.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 189559417,
+      "sha256": "27ad314a08876f445f3aed9c811e99e2bb2203b4ed4bea5208dbba507d27fc3c",
+      "restore_to": "versions/KCL_Riverfront_dotR218_KingsQuadSeatedEastRainwaterPipe.blend"
+    },
+    "KCL_Riverfront_dotR219B_KingsEastWindowRecessedChiselWork.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 190584488,
+      "sha256": "0042383116f1e1aa9322d0cb88121bf3ff31670fc2a3fdb1171843ff9a491673",
+      "restore_to": "versions/KCL_Riverfront_dotR219B_KingsEastWindowRecessedChiselWork.blend"
+    },
+    "KCL_Riverfront_dotR219_KingsEastWindowTrueRusticatedAshlar.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 190171423,
+      "sha256": "6d377e1f01ab2cdcc839ae8026e587ded87ee4247460fe45cf88a8c2a00b06be",
+      "restore_to": "versions/KCL_Riverfront_dotR219_KingsEastWindowTrueRusticatedAshlar.blend"
+    },
+    "KCL_Riverfront_dotR21_NorthBankRain.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119021292,
+      "sha256": "d0e46d491151a0ec05b8231b9f7929f174c3b8ef5c200312a345e5a9a7e9a101",
+      "restore_to": "versions/KCL_Riverfront_dotR21_NorthBankRain.blend"
+    },
+    "KCL_Riverfront_dotR220_WestWindowStraightRainwaterTrunk.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 191632614,
+      "sha256": "3e8f930b69f58fc6127f8dcd499bf343af371b6bb301d17a1e17ded43de2e234",
+      "restore_to": "versions/KCL_Riverfront_dotR220_WestWindowStraightRainwaterTrunk.blend"
+    },
+    "KCL_Riverfront_dotR221_KingsWestBroadRusticationAndSmoothArch.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 192448773,
+      "sha256": "f657cdfc2c25eab438766a321a018738027674788dbc59f0a7264efa5deb53a8",
+      "restore_to": "versions/KCL_Riverfront_dotR221_KingsWestBroadRusticationAndSmoothArch.blend"
+    },
+    "KCL_Riverfront_dotR222_SeatedTerraceDrainAtKingsArchExit.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 192709605,
+      "sha256": "8fae55d20802c9cc5d5214f926bee92066d3dd161c16812e32f1a6afc8d48fbe",
+      "restore_to": "versions/KCL_Riverfront_dotR222_SeatedTerraceDrainAtKingsArchExit.blend"
+    },
+    "KCL_Riverfront_dotR223_KingsTerraceSupportedReusedFlags.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 192826680,
+      "sha256": "fbb7cacd2557cae5c5bd1b37c143529add13bcc83ba23d4de997626212848428",
+      "restore_to": "versions/KCL_Riverfront_dotR223_KingsTerraceSupportedReusedFlags.blend"
+    },
+    "KCL_Riverfront_dotR224_KingsVaultCleanedDampStonePlinth.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 192861662,
+      "sha256": "7c17c2c0a0febc79e1e2ee00cb9afa427d5f764f0497bf832f1ffb72881012de",
+      "restore_to": "versions/KCL_Riverfront_dotR224_KingsVaultCleanedDampStonePlinth.blend"
+    },
+    "KCL_Riverfront_dotR225_SeparateRegisteredTerraceBoathouse.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 192907993,
+      "sha256": "0194975f3ce72ded121e859a57d15b4e7792b3496c41bb530520ae43e3a3d073",
+      "restore_to": "versions/KCL_Riverfront_dotR225_SeparateRegisteredTerraceBoathouse.blend"
+    },
+    "KCL_Riverfront_dotR226_SomersetRiverTwoVisibleEastPavilionStoneHoods.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 192937725,
+      "sha256": "a1d95d39e19aacb1ec753d671548fbcdfed9b820926101b8b3819974fb3741c4",
+      "restore_to": "versions/KCL_Riverfront_dotR226_SomersetRiverTwoVisibleEastPavilionStoneHoods.blend"
+    },
+    "KCL_Riverfront_dotR227_SomersetEastActualArchedGlazingBars.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 193398707,
+      "sha256": "7134554148ff7e45800c083b60b8d93461f60fe5dc62d2da6de6d368a7e49b52",
+      "restore_to": "versions/KCL_Riverfront_dotR227_SomersetEastActualArchedGlazingBars.blend"
+    },
+    "KCL_Riverfront_dotR228_SomersetEastInterruptedImpostStoneBands.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 193665827,
+      "sha256": "33875bcddc3b5990b2ecc215cddbc6ec39b6f01de653301c8925bc49de044fc3",
+      "restore_to": "versions/KCL_Riverfront_dotR228_SomersetEastInterruptedImpostStoneBands.blend"
+    },
+    "KCL_Riverfront_dotR22_ExploreNorthBank.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119115830,
+      "sha256": "086d5668090477c7f95552fb3df2de440ed8e5b2d7e4f1e9ae6cc7a1b767727d",
+      "restore_to": "versions/KCL_Riverfront_dotR22_ExploreNorthBank.blend"
+    },
+    "KCL_Riverfront_dotR22b_ExploreNorthBank.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119039954,
+      "sha256": "40a7dcf61921b564c7a425ab015c6dce605404c98d3c38c2de47b5722e393018",
+      "restore_to": "versions/KCL_Riverfront_dotR22b_ExploreNorthBank.blend"
+    },
+    "KCL_Riverfront_dotR233_SomersetTrueEastFourthBayStoneStudy.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 192979258,
+      "sha256": "5229822d6cf75df0354047b54d186c8f06f770951def341f42f03629dc7854d6",
+      "restore_to": "versions/KCL_Riverfront_dotR233_SomersetTrueEastFourthBayStoneStudy.blend"
+    },
+    "KCL_Riverfront_dotR234_SomersetFourthBayKeyedRealCourseShoulders.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 193018540,
+      "sha256": "fd40f759bfaf716454c16664df09d34e733d96473574683ec2bb8da7a8694f25",
+      "restore_to": "versions/KCL_Riverfront_dotR234_SomersetFourthBayKeyedRealCourseShoulders.blend"
+    },
+    "KCL_Riverfront_dotR235_SomersetEastProjectingThreeBaysStudy.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 193135532,
+      "sha256": "6a9e8e53a69533af3878b1c4e115ed3c621e113b2da91b6d3e46167a1af23405",
+      "restore_to": "versions/KCL_Riverfront_dotR235_SomersetEastProjectingThreeBaysStudy.blend"
+    },
+    "KCL_Riverfront_dotR236_SomersetTrueEastEntablatureDentilsAndOpenRail.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 193289610,
+      "sha256": "a655e69821a31758f53a5809a2b903f631d541f9db492baa711699e1ac12184c",
+      "restore_to": "versions/KCL_Riverfront_dotR236_SomersetTrueEastEntablatureDentilsAndOpenRail.blend"
+    },
+    "KCL_Riverfront_dotR237_SomersetEastWestPilasterAndThreeTracedHeads.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 193431627,
+      "sha256": "6cd0c992ebc857b736e18facf5d783a7f98b8d6efc83e4e67325bbfc6b101f5e",
+      "restore_to": "versions/KCL_Riverfront_dotR237_SomersetEastWestPilasterAndThreeTracedHeads.blend"
+    },
+    "KCL_Riverfront_dotR238_TwoRegisteredPiersSingleStoneTerraceBay.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 193742847,
+      "sha256": "90ae23ead1e0a6056c2483118d5d9cc0fa9a748379fabb6755b49052bd2df6d3",
+      "restore_to": "versions/KCL_Riverfront_dotR238_TwoRegisteredPiersSingleStoneTerraceBay.blend"
+    },
+    "KCL_Riverfront_dotR23_QuadGround.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119043277,
+      "sha256": "dfffff15836e6a73f36c468c36a01c4d9b4fceaf2065a00e8cb73a2e0e45c66b",
+      "restore_to": "versions/KCL_Riverfront_dotR23_QuadGround.blend"
+    },
+    "KCL_Riverfront_dotR241_SouthQuadNoFalsePavementLightwellBoxes.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 194318604,
+      "sha256": "fb5d2edee07c5f63b80a99370d35ffc7389934b50898052cc2b06862e13f55b1",
+      "restore_to": "versions/KCL_Riverfront_dotR241_SouthQuadNoFalsePavementLightwellBoxes.blend"
+    },
+    "KCL_Riverfront_dotR243_KingsTwoPhotographedOuterGunmetalRails.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 194348525,
+      "sha256": "f771102f80afdecea871b056982018a5a3ed58134704a6449eae5bfcac6dec9f",
+      "restore_to": "versions/KCL_Riverfront_dotR243_KingsTwoPhotographedOuterGunmetalRails.blend"
+    },
+    "KCL_Riverfront_dotR244_KingsOnePhotographedEW1PierLamp.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 194528329,
+      "sha256": "ac1c1b38a4497b98f1d378f210792709596b1204dc899e6135886465f7ab41a4",
+      "restore_to": "versions/KCL_Riverfront_dotR244_KingsOnePhotographedEW1PierLamp.blend"
+    },
+    "KCL_Riverfront_dotR247_KingsCentralPortlandDoubleArchitrave.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 194685270,
+      "sha256": "88773c78a26a5537a72abfa3758292ba125eafd845a19e6eb94d2d8c4adb09d6",
+      "restore_to": "versions/KCL_Riverfront_dotR247_KingsCentralPortlandDoubleArchitrave.blend"
+    },
+    "KCL_Riverfront_dotR24_OculusRain.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119059554,
+      "sha256": "ae164bc9b48e7cc8b212f5247a6ca99c5654b0e0dd4c1257231f233df784f4f6",
+      "restore_to": "versions/KCL_Riverfront_dotR24_OculusRain.blend"
+    },
+    "KCL_Riverfront_dotR25_StrandLaneRain.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119068781,
+      "sha256": "76584017dedc5e2fa058d782afbee45556e2a93fef384338a209e835057d3d3d",
+      "restore_to": "versions/KCL_Riverfront_dotR25_StrandLaneRain.blend"
+    },
+    "KCL_Riverfront_dotR26_StrandLaneWalk.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119089330,
+      "sha256": "5c994494567a06c417dad6968f295fb9a853d59dfaa8ec4446ac60832b204428",
+      "restore_to": "versions/KCL_Riverfront_dotR26_StrandLaneWalk.blend"
+    },
+    "KCL_Riverfront_dotR29_BuildingArrises.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119083197,
+      "sha256": "4faf2345e6f141d82b28e65b96c59575f04f74119c696d7072759297fdf3b87f",
+      "restore_to": "versions/KCL_Riverfront_dotR29_BuildingArrises.blend"
+    },
+    "KCL_Riverfront_dotR30_ChapelApse.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119092445,
+      "sha256": "370d4b4179bc6a89f2dcb2ffccb3260e6ae68c739ba29f7a139925485a10da7a",
+      "restore_to": "versions/KCL_Riverfront_dotR30_ChapelApse.blend"
+    },
+    "KCL_Riverfront_dotR31_MacadamServiceLouvres.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119084912,
+      "sha256": "89794226e838169b4d864bc0e4153ebbb8eaf2e797d08d2f0e204980fdcc61f5",
+      "restore_to": "versions/KCL_Riverfront_dotR31_MacadamServiceLouvres.blend"
+    },
+    "KCL_Riverfront_dotR32_EastWingStoneSills.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119102678,
+      "sha256": "0d1751eca5cc0786c0d1f51f8243ade462cad8ffc766e74485be9fd0de32ff7e",
+      "restore_to": "versions/KCL_Riverfront_dotR32_EastWingStoneSills.blend"
+    },
+    "KCL_Riverfront_dotR33_EastWingWeatheredSills.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119108565,
+      "sha256": "238ecc52d55b64f1c99d7b33cee8dd6d73112dd08fcbdcb567aa624607b15bdc",
+      "restore_to": "versions/KCL_Riverfront_dotR33_EastWingWeatheredSills.blend"
+    },
+    "KCL_Riverfront_dotR34_MacadamConcrete.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119123001,
+      "sha256": "7ac7ced9854591f12b0e17b05a65966394a24f20b124a660adceb9f79945b1fc",
+      "restore_to": "versions/KCL_Riverfront_dotR34_MacadamConcrete.blend"
+    },
+    "KCL_Riverfront_dotR35_KingsBarrelMasonry.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119564586,
+      "sha256": "98253f969574d7ede82c31a20718f4b126ad872d0061b608caf599baa394dc0a",
+      "restore_to": "versions/KCL_Riverfront_dotR35_KingsBarrelMasonry.blend"
+    },
+    "KCL_Riverfront_dotR36_SurreyGableCopings.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119610656,
+      "sha256": "8a9d3ad8e863cb5f033490cf3738cd760475e51ee6ee34a617699f6a30731aa3",
+      "restore_to": "versions/KCL_Riverfront_dotR36_SurreyGableCopings.blend"
+    },
+    "KCL_Riverfront_dotR37_TempleStationEntrance.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119630009,
+      "sha256": "fd762b72dbe32cb99312dafd8d3e7fa8b35e85d663d2e70f82aae1892c1e3a89",
+      "restore_to": "versions/KCL_Riverfront_dotR37_TempleStationEntrance.blend"
+    },
+    "KCL_Riverfront_dotR38_TwoTempleFlueCrowns.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119644395,
+      "sha256": "618fe72f45cf15e68ede9753d24f90a5c44a392ee78edea786a82f3079aef968",
+      "restore_to": "versions/KCL_Riverfront_dotR38_TwoTempleFlueCrowns.blend"
+    },
+    "KCL_Riverfront_dotR39_TwoTempleOrielStone.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119639290,
+      "sha256": "f033256c3cea5bc8b3f40f8aed14044791e6798248c94e9ba7f05e47ffa25c73",
+      "restore_to": "versions/KCL_Riverfront_dotR39_TwoTempleOrielStone.blend"
+    },
+    "KCL_Riverfront_dotR40_TwoTempleOrielTracery.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119644139,
+      "sha256": "60af1146b94eb636e5eee234de4203d872d9db34432c7f566f99c3413893ca24",
+      "restore_to": "versions/KCL_Riverfront_dotR40_TwoTempleOrielTracery.blend"
+    },
+    "KCL_Riverfront_dotR41_KingsVaultVoussoirs.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119654001,
+      "sha256": "d0bf064a71a0818ffd5144b4f0463c371bbd34e0bd3deea87086b3b38833159c",
+      "restore_to": "versions/KCL_Riverfront_dotR41_KingsVaultVoussoirs.blend"
+    },
+    "KCL_Riverfront_dotR42_QuadCloseWetOculus.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119679069,
+      "sha256": "1083eb204f154dc5113b85a4714a1a4a56b3cef868932f08aa98d6bcf7bf4e12",
+      "restore_to": "versions/KCL_Riverfront_dotR42_QuadCloseWetOculus.blend"
+    },
+    "KCL_Riverfront_dotR43_WestStairCloseGeometry.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119674637,
+      "sha256": "38b0e9a326b67f278e9af3d9192395249df5b7ea5e5aa2bd3d8f03a9c0b898d5",
+      "restore_to": "versions/KCL_Riverfront_dotR43_WestStairCloseGeometry.blend"
+    },
+    "KCL_Riverfront_dotR45_SWQuadWestBayClayPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119685115,
+      "sha256": "5d512b5a68ecd97770196a12d5a79cda94b391a4a0fd1f14f358a18b9e54ae1a",
+      "restore_to": "versions/KCL_Riverfront_dotR45_SWQuadWestBayClayPilot.blend"
+    },
+    "KCL_Riverfront_dotR46_SWQuadArchCourseClayPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119687600,
+      "sha256": "5574e317502a1a0df79ca663d9c5f78d6072ef7192440b782be8de6c90a4b98d",
+      "restore_to": "versions/KCL_Riverfront_dotR46_SWQuadArchCourseClayPilot.blend"
+    },
+    "KCL_Riverfront_dotR47_SWRiversideArchCourseClayPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 121919643,
+      "sha256": "f4aecccde3e485cbaaf56a412668d4b05bf2e1f0ce0d3ff9a5ce0a3525c77232",
+      "restore_to": "versions/KCL_Riverfront_dotR47_SWRiversideArchCourseClayPilot.blend"
+    },
+    "KCL_Riverfront_dotR48_TemplePlaceGradeClayPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 121930371,
+      "sha256": "5ec945014df312b65fd0959e2c9ba7ba2bcbd7332305447c8e5b6fe1cfc761ac",
+      "restore_to": "versions/KCL_Riverfront_dotR48_TemplePlaceGradeClayPilot.blend"
+    },
+    "KCL_Riverfront_dotR49_TemplePlaceShelterKerbClayPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 121967965,
+      "sha256": "ab0e6d4db030fc5cb9edba0e8261a2ecb2c1160f487f21c36768c95cadfcf0da",
+      "restore_to": "versions/KCL_Riverfront_dotR49_TemplePlaceShelterKerbClayPilot.blend"
+    },
+    "KCL_Riverfront_dotR50_TemplePlaceStationWallClayPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122118299,
+      "sha256": "b1fc869db7e66c9f24fa139bbdaf8c500ae77fe4e4066e4bfd03930b0c23dd26",
+      "restore_to": "versions/KCL_Riverfront_dotR50_TemplePlaceStationWallClayPilot.blend"
+    },
+    "KCL_Riverfront_dotR51_QuadPaleAshlarWeatheringPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122133523,
+      "sha256": "a9e39f22329907fa97d1e66385582e5160249fcc3af7fa7c6759e8d88459c999",
+      "restore_to": "versions/KCL_Riverfront_dotR51_QuadPaleAshlarWeatheringPilot.blend"
+    },
+    "KCL_Riverfront_dotR52_QuadPlainKeystoneClayPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122127059,
+      "sha256": "2b1fe8818993a9ee33c4e7a67f7707d98557ec6fea4586f722eddd558ea8f44f",
+      "restore_to": "versions/KCL_Riverfront_dotR52_QuadPlainKeystoneClayPilot.blend"
+    },
+    "KCL_Riverfront_dotR53_QuadDoubleMouldedArchivoltPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122176414,
+      "sha256": "7b659bb9aaf9b4b884d5a8250afb7ef7b4bf9cdf4adef07845cf96df105695ab",
+      "restore_to": "versions/KCL_Riverfront_dotR53_QuadDoubleMouldedArchivoltPilot.blend"
+    },
+    "KCL_Riverfront_dotR55_UpperTerraceStoneBalustradeFlanks.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122372081,
+      "sha256": "a4209b8bcfe56d574c3f22e1d819b94d751555f53af9938663b0fd5151dbbb36",
+      "restore_to": "versions/KCL_Riverfront_dotR55_UpperTerraceStoneBalustradeFlanks.blend"
+    },
+    "KCL_Riverfront_dotR56_LowerEmbankmentPortalIsolatedClay.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122519539,
+      "sha256": "285c42056caf787469dfbaa369000d38a2509fe36d71f227f13bbd81528f784b",
+      "restore_to": "versions/KCL_Riverfront_dotR56_LowerEmbankmentPortalIsolatedClay.blend"
+    },
+    "KCL_Riverfront_dotR57_EmbankmentPortalSupportedContextClay.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122518477,
+      "sha256": "3e6a2f35fca1d7ec2c75bbfcce829522640d9ad1f67fb3ee2e4315915eb624a5",
+      "restore_to": "versions/KCL_Riverfront_dotR57_EmbankmentPortalSupportedContextClay.blend"
+    },
+    "KCL_Riverfront_dotR58_EmbankmentExistingSurveyPortalClay.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122651467,
+      "sha256": "6a140c98ccc21b37a6d03e302d2a212268c9c79d429e9bc1bc0a7761afcd49d6",
+      "restore_to": "versions/KCL_Riverfront_dotR58_EmbankmentExistingSurveyPortalClay.blend"
+    },
+    "KCL_Riverfront_dotR59_EmbankmentSurveyPortalContinuousSoffitClay.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122654483,
+      "sha256": "25f5be63be6b00d8ee15d3677d6c2a0abe310f18f02d38eb0e17307589385895",
+      "restore_to": "versions/KCL_Riverfront_dotR59_EmbankmentSurveyPortalContinuousSoffitClay.blend"
+    },
+    "KCL_Riverfront_dotR60_EmbankmentSurveyPortalExplicitArchTopology.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 122663535,
+      "sha256": "42ded8daf338bff2f1c8ee3e98718e6171636dad0491415cdab1ae5d1cbfd59d",
+      "restore_to": "versions/KCL_Riverfront_dotR60_EmbankmentSurveyPortalExplicitArchTopology.blend"
+    },
+    "KCL_Riverfront_dotR62_LowerSurveyPortalIntegratedContext.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 123115245,
+      "sha256": "b14e8382b16045e41bd47407808bade970cfb39cf3b1af68df2160ae2d2b35d1",
+      "restore_to": "versions/KCL_Riverfront_dotR62_LowerSurveyPortalIntegratedContext.blend"
+    },
+    "KCL_Riverfront_dotR64_SurveyRaisedSwagAndEastParapetContext.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 123251609,
+      "sha256": "ce884a6c545b0694592c69f0a5895fbc2a9e67b05650e77d901735b2ed77e758",
+      "restore_to": "versions/KCL_Riverfront_dotR64_SurveyRaisedSwagAndEastParapetContext.blend"
+    },
+    "KCL_Riverfront_dotR65_ObservedEastLionAndSwagSeat.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 124592426,
+      "sha256": "ec4bd6c473b9b5941e674fe72092180348ee63f3f095cad4481d0b79b1d52f22",
+      "restore_to": "versions/KCL_Riverfront_dotR65_ObservedEastLionAndSwagSeat.blend"
+    },
+    "KCL_Riverfront_dotR66_EastLionCarvedStoneAndSupports.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 125156594,
+      "sha256": "338fcded58911d672fd29397c26a145a930af31be7550231e6a9f14f049b95c7",
+      "restore_to": "versions/KCL_Riverfront_dotR66_EastLionCarvedStoneAndSupports.blend"
+    },
+    "KCL_Riverfront_dotR69_TemplePlaceCrossingAndExteriorStepsPilots.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 125382642,
+      "sha256": "ff1b0550c02b1b83b18d2952f91cbca6c468d22ea3af5b1eaf20facaf10f3099",
+      "restore_to": "versions/KCL_Riverfront_dotR69_TemplePlaceCrossingAndExteriorStepsPilots.blend"
+    },
+    "KCL_Riverfront_dotR71_EastPublicWalkContinuityPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 125428690,
+      "sha256": "31c085c84a1dca7a35dc2e6d7bf4652cb295c14050c508a4c76af5af65129be6",
+      "restore_to": "versions/KCL_Riverfront_dotR71_EastPublicWalkContinuityPilot.blend"
+    },
+    "KCL_Riverfront_dotR74_EastWalkWestPlinthClearancePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 125157199,
+      "sha256": "eebc8c1035d73f8f93da2963dbc5ea0f2707f61ee2e98781c6a08553936d190d",
+      "restore_to": "versions/KCL_Riverfront_dotR74_EastWalkWestPlinthClearancePilot.blend"
+    },
+    "KCL_Riverfront_dotR76_TempleExisting17BaySouthElevationPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127235448,
+      "sha256": "42f16c310d4f15f866739932f1758d786a6ff3a6ae14256aa34b54dec1b76cb7",
+      "restore_to": "versions/KCL_Riverfront_dotR76_TempleExisting17BaySouthElevationPilot.blend"
+    },
+    "KCL_Riverfront_dotR77_TempleSurveyWallAndPublicWalkFit.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127286437,
+      "sha256": "3508d051de04c03deef1d067d6c2152007ac41a92ecb41b803575dc340dea57d",
+      "restore_to": "versions/KCL_Riverfront_dotR77_TempleSurveyWallAndPublicWalkFit.blend"
+    },
+    "KCL_Riverfront_dotR79_Temple17BayExteriorInNativeDistrict.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127290780,
+      "sha256": "5215f70be06906811793fbc2b3aa326f11d6f7eeb181211b33ff5156b2518af6",
+      "restore_to": "versions/KCL_Riverfront_dotR79_Temple17BayExteriorInNativeDistrict.blend"
+    },
+    "KCL_Riverfront_dotR81_TempleExteriorStairAndApronInDistrict.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127290905,
+      "sha256": "63c9a5955d5a2e03987c3de5070b5e22a3701127b3e293bdb32f735d89bee480",
+      "restore_to": "versions/KCL_Riverfront_dotR81_TempleExteriorStairAndApronInDistrict.blend"
+    },
+    "KCL_Riverfront_dotR83_TemplePlaceRefugeInNativeStreetContextPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127378950,
+      "sha256": "8d95d7a5e88252dd4671807cf62a64830a0dc553243326f4482b00a8124ba18c",
+      "restore_to": "versions/KCL_Riverfront_dotR83_TemplePlaceRefugeInNativeStreetContextPilot.blend"
+    },
+    "KCL_Riverfront_dotR84_TempleRefugeDroppedStoneKerbsPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127703848,
+      "sha256": "7d9f445a659cbcca068f8829f7ed76f0c858f1d42546b7c066fedd92d7e0db35",
+      "restore_to": "versions/KCL_Riverfront_dotR84_TempleRefugeDroppedStoneKerbsPilot.blend"
+    },
+    "KCL_Riverfront_dotR85_TempleTwoMinorArmsAndRealRefugeNative.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127741821,
+      "sha256": "88de45b6478871bf47409b589701d7aeb4a1a7b62665e9b665bd0ebb4cb5e303",
+      "restore_to": "versions/KCL_Riverfront_dotR85_TempleTwoMinorArmsAndRealRefugeNative.blend"
+    },
+    "KCL_Riverfront_dotR87_BrunelNorthPavementJoinedGradePilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127771629,
+      "sha256": "9541d8eaae6baa69422354ca482ea2b8d7ee80e5f7ee892a93f96fd01ea45efe",
+      "restore_to": "versions/KCL_Riverfront_dotR87_BrunelNorthPavementJoinedGradePilot.blend"
+    },
+    "KCL_Riverfront_dotR88_BrunelNorthBankFootwayNative.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 127776444,
+      "sha256": "a20d91f4f0db3ee235d162f35026fc3c1cc934ab3ab32e723859f0067fc0d712",
+      "restore_to": "versions/KCL_Riverfront_dotR88_BrunelNorthBankFootwayNative.blend"
+    },
+    "KCL_Riverfront_dotR90_BrunelListedStoneScreenPilot.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 129985878,
+      "sha256": "29a67087a603c9f5e96a07a616b071f377b573d405c7a25d62c22045f2411e02",
+      "restore_to": "versions/KCL_Riverfront_dotR90_BrunelListedStoneScreenPilot.blend"
+    },
+    "KCL_Riverfront_dotR92_BrunelBronzePhotoPoseStudy.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 135522405,
+      "sha256": "451ee7e25ac288968419c13865d9a1090c3bb8a33e93b08ca9eadd08a01ad592",
+      "restore_to": "versions/KCL_Riverfront_dotR92_BrunelBronzePhotoPoseStudy.blend"
+    },
+    "KCL_Riverfront_dotR93_BrunelSculptedStoneVolutesAndPhotoCoursework.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 136134734,
+      "sha256": "6a04f7bfb22fcef67a804d710545e7498b1feedb924ad28d4a2c468f1a88b094",
+      "restore_to": "versions/KCL_Riverfront_dotR93_BrunelSculptedStoneVolutesAndPhotoCoursework.blend"
+    },
+    "KCL_Riverfront_dotR94_BrunelPhotoPoseRefinedHeadAndJoinedDividers.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 141581082,
+      "sha256": "68badd7eb01db1f2937587381c8bc8ecdac62d521e029efa629413a2b8cd7932",
+      "restore_to": "versions/KCL_Riverfront_dotR94_BrunelPhotoPoseRefinedHeadAndJoinedDividers.blend"
+    },
+    "KCL_Riverfront_dotR95_BrunelListedMemorialNativeStreetscape.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 141573485,
+      "sha256": "b495bb1f37eb3e26798e1b4149313f7ba4e35adcb081800cb7397704b5467efc",
+      "restore_to": "versions/KCL_Riverfront_dotR95_BrunelListedMemorialNativeStreetscape.blend"
+    },
+    "KCL_Riverfront_dotR97_BrunelObservedIronRailReturnsNative.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 141615856,
+      "sha256": "804d50302e6e3af25339c01a0b60a5f0bd5cececd72daf12b3f34c0dc218834a",
+      "restore_to": "versions/KCL_Riverfront_dotR97_BrunelObservedIronRailReturnsNative.blend"
+    },
+    "KCL_Riverfront_winv01.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 7968001,
+      "sha256": "c6dbcdc56bb5d04a960722368e0f56225f507142a0453df51f42ceb378cb97cf",
+      "restore_to": "versions/KCL_Riverfront_winv01.blend"
+    },
+    "KCL_Riverfront_winv02.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 18353078,
+      "sha256": "83015aa1bdb7975a400639c103d695d4460d0290cff33b4b75cd0472587fdf34",
+      "restore_to": "versions/KCL_Riverfront_winv02.blend"
+    },
+    "KCL_Riverfront_winv03.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 25641447,
+      "sha256": "04defc66bd90d1a27695f04f6ddb4515a51fb6d4f0b29f401e71faefe6171b78",
+      "restore_to": "versions/KCL_Riverfront_winv03.blend"
+    },
+    "KCL_Riverfront_winv04.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 25844776,
+      "sha256": "ea7930290af6e7097e669f1a664a4007542a6d8cfe8fde819100a684a55b8468",
+      "restore_to": "versions/KCL_Riverfront_winv04.blend"
+    },
+    "KCL_Riverfront_winv05.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 26037802,
+      "sha256": "31c480b417016864ce09f6fef4df7eb1b4c8280385e1ca176bed11438016952f",
+      "restore_to": "versions/KCL_Riverfront_winv05.blend"
+    },
+    "KCL_Riverfront_winv05b.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 26032555,
+      "sha256": "ce53ed9417d06ed136d4b81cc937f11e59e5322ccae963a0af7feacace96e764",
+      "restore_to": "versions/KCL_Riverfront_winv05b.blend"
+    },
+    "KCL_Riverfront_winv06.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 26786925,
+      "sha256": "7604193b549a7c19cc588daeceac3248727e6c37dacea602655eae6bceb09425",
+      "restore_to": "versions/KCL_Riverfront_winv06.blend"
+    },
+    "KCL_Riverfront_winv06pre.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 25844694,
+      "sha256": "6261476115bfef11a2d93622b06e3637e32b8fa1cddf445213a3c194608fad35",
+      "restore_to": "versions/KCL_Riverfront_winv06pre.blend"
+    },
+    "KCL_Riverfront_winv07.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 27438726,
+      "sha256": "4c60535ca51bd04ff658fba8c1b110475385a0aecf9e8045ec9f93d8b34ba209",
+      "restore_to": "versions/KCL_Riverfront_winv07.blend"
+    },
+    "KCL_Riverfront_winv08.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 29000228,
+      "sha256": "8c30e6f7e1386956a3123353b258e92d724b337dfa871cd43a7fa3d99ff53683",
+      "restore_to": "versions/KCL_Riverfront_winv08.blend"
+    },
+    "KCL_Riverfront_winv08_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 29002376,
+      "sha256": "e231be82caa0c7d99f420d51fd50f461b0d8bf5840c04b7d7e9d44a1c7ca92cc",
+      "restore_to": "versions/KCL_Riverfront_winv08_Review.blend"
+    },
+    "KCL_Riverfront_winv08b.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 29045225,
+      "sha256": "67aea13d6ca3aca6bdf2b253033bb3fc00007d829f6236485c0df7c0dbba348b",
+      "restore_to": "versions/KCL_Riverfront_winv08b.blend"
+    },
+    "KCL_Riverfront_winv08b_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 29072758,
+      "sha256": "bf94f621c180b4174cea37e77bb3f4eef7f7eb8fa4c872f23daef50ca1624612",
+      "restore_to": "versions/KCL_Riverfront_winv08b_Review.blend"
+    },
+    "KCL_Riverfront_winv09.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 30366266,
+      "sha256": "40aa716fe9eae1a1c4e89e7ef56f8c6d77e25ca3a7464819fa74b9607ce1e30f",
+      "restore_to": "versions/KCL_Riverfront_winv09.blend"
+    },
+    "KCL_Riverfront_winv09_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 30390652,
+      "sha256": "e24370fad31f3a0cd30385d8cc577f40db36f4a61771cd339968e6d2c8644e6c",
+      "restore_to": "versions/KCL_Riverfront_winv09_Review.blend"
+    },
+    "KCL_Riverfront_winv10.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 43564892,
+      "sha256": "8ded9ce6e7c962251f8978755307a6758e22645ce9bac4b33608c56cb9c68f32",
+      "restore_to": "versions/KCL_Riverfront_winv10.blend"
+    },
+    "KCL_Riverfront_winv10_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 43622752,
+      "sha256": "95f9db9c5093124065acd960c1e0ef04e5f9383cdcacad1f03e18dc0b0294b61",
+      "restore_to": "versions/KCL_Riverfront_winv10_Review.blend"
+    },
+    "KCL_Riverfront_winv11TwoBankStudy.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 44596345,
+      "sha256": "fdbe4b65bc9690040d10466c653b35afa51f4286925766f853b1ac63a028f498",
+      "restore_to": "versions/KCL_Riverfront_winv11TwoBankStudy.blend"
+    },
+    "KCL_Riverfront_winv11TwoBankStudy_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 44686252,
+      "sha256": "4634f9582b5d4bc9184ffc51f28f30b4f8ad0e09b1f1899cb4b678cd94b54ca5",
+      "restore_to": "versions/KCL_Riverfront_winv11TwoBankStudy_Review.blend"
+    },
+    "KCL_Riverfront_winv12DistrictStudy.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 57254931,
+      "sha256": "55384773f8061a83849541668da7c6709d9e792fc2601f2c709e8316c104c34c",
+      "restore_to": "versions/KCL_Riverfront_winv12DistrictStudy.blend"
+    },
+    "KCL_Riverfront_winv12DistrictStudy_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 57392079,
+      "sha256": "19f16484f175ed391edcd13b82f784b1a66f74a0e9c95200d94319e15d8bef9f",
+      "restore_to": "versions/KCL_Riverfront_winv12DistrictStudy_Review.blend"
+    },
+    "KCL_Riverfront_winv13DistrictExpansion.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 66037259,
+      "sha256": "769fc8afc80cb7c995e5762905aac99e46c54a078c9057264bf06723e7d19c7f",
+      "restore_to": "versions/KCL_Riverfront_winv13DistrictExpansion.blend"
+    },
+    "KCL_Riverfront_winv13DistrictExpansion_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 66258070,
+      "sha256": "53df1cf173029cd3c680234b521a86cd73cf82932717397d861ca118dd177a01",
+      "restore_to": "versions/KCL_Riverfront_winv13DistrictExpansion_Review.blend"
+    },
+    "KCL_Riverfront_winv14CivicDistrict.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 83867799,
+      "sha256": "2ff8f77db5e3e38d83a872db8a3bbb066fddc31ecd35bbe210e8b1e19b62d81f",
+      "restore_to": "versions/KCL_Riverfront_winv14CivicDistrict.blend"
+    },
+    "KCL_Riverfront_winv14CivicDistrict_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 84198204,
+      "sha256": "ca92c33d5f9f0cf087bbf8abfee11ca36775b1aa8c3c912623912166eaae4aa2",
+      "restore_to": "versions/KCL_Riverfront_winv14CivicDistrict_Review.blend"
+    },
+    "KCL_Riverfront_winv15SurreyAndDistrict.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 99543547,
+      "sha256": "04479950a5e9e5303f680313b8dec79f42f9e63165ad3f372bc8daaf726a70e6",
+      "restore_to": "versions/KCL_Riverfront_winv15SurreyAndDistrict.blend"
+    },
+    "KCL_Riverfront_winv15SurreyAndDistrict_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 99982313,
+      "sha256": "ec7468e679fdce90710175a4c55845f560853ce590a65c70297a0cff5f048243",
+      "restore_to": "versions/KCL_Riverfront_winv15SurreyAndDistrict_Review.blend"
+    },
+    "KCL_Riverfront_winv16MaterialRealism.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 113559208,
+      "sha256": "8de3b9e168c465c6b760c110754e75c1f14284a86bc9fce26607f2eb690284b1",
+      "restore_to": "versions/KCL_Riverfront_winv16MaterialRealism.blend"
+    },
+    "KCL_Riverfront_winv16MaterialRealism_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 113956482,
+      "sha256": "28cb052f2e5c131a6d7b1312e017f7be1885df65a96ace316a70b6aa5184790c",
+      "restore_to": "versions/KCL_Riverfront_winv16MaterialRealism_Review.blend"
+    },
+    "KCL_Riverfront_winv17QueenWalkEast.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 114402398,
+      "sha256": "bbd7245371364f782d3860a0c28d09e5cab566f300ea51bd9244451145a5d849",
+      "restore_to": "versions/KCL_Riverfront_winv17QueenWalkEast.blend"
+    },
+    "KCL_Riverfront_winv17QueenWalkEast_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 114924793,
+      "sha256": "6f605c2b9e925e0b33828d6a2205b8830235e8b21b5389fac0d02545f0b01615",
+      "restore_to": "versions/KCL_Riverfront_winv17QueenWalkEast_Review.blend"
+    },
+    "KCL_Riverfront_winv18WinterBays.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119021557,
+      "sha256": "3a848b48ac227b5020f5690781b418d12561c548a0446ba2e90b97f65af24e5f",
+      "restore_to": "versions/KCL_Riverfront_winv18WinterBays.blend"
+    },
+    "KCL_Riverfront_winv18WinterBays_Review.blend": {
+      "tag": "v0.1.0-history-archive",
+      "bytes": 119583838,
+      "sha256": "294332df00ec254ce50316b5b688c031e196c9a96396e21a437411fd402f8552",
+      "restore_to": "versions/KCL_Riverfront_winv18WinterBays_Review.blend"
+    },
+    "versions_rounds_08_to_15.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 943054740,
+      "sha256": "39ec013026aad95544b4da6a2348c4e5d682cb1fc95531ba83daf8bf1b6e9425"
+    },
+    "versions_rounds_16_to_21_part01of02.zip": {
+      "tag": "v0.1.0-supplementary-archive",
+      "bytes": 1482773492,
+      "sha256": "6a7cde6c1d23b7dc4df83f8cef1e854a8d92ff31b6009d6b400d035a25f9d550"
+    }
+  }
+}
