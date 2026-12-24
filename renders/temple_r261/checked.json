@@ -1,0 +1,67 @@
+[
+  {
+    "frame": 451,
+    "seconds": 5.0,
+    "file": "R261_5.0s.png",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "depth": 16,
+    "luma": 118.6,
+    "old_luma": 120.18,
+    "sha256": "efab38e82038535376e63c8b445b35b80f05c4c7d0f2cf09485bb2d73f32b10b"
+  },
+  {
+    "frame": 481,
+    "seconds": 6.0,
+    "file": "R261_6.0s.png",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "depth": 16,
+    "luma": 125.15,
+    "old_luma": 127.15,
+    "sha256": "a3a5e806322434f1638c7ebbf8f3d1bb8f575c230c6e6ddd50f74797985e5511"
+  },
+  {
+    "frame": 511,
+    "seconds": 7.0,
+    "file": "R261_7.0s.png",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "depth": 16,
+    "luma": 131.52,
+    "old_luma": 134.49,
+    "sha256": "3b3e2f40531a006c57fb6fd23c4b53aede0a10651e53a292fb5b9b579336fbd8"
+  },
+  {
+    "frame": 535,
+    "seconds": 7.8,
+    "file": "R261_7.8s.png",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "depth": 16,
+    "luma": 133.39,
+    "old_luma": 136.69,
+    "sha256": "55121e749f68ec312c6c0aa4ebeb866cd6daf0dd483c7011a98da5a8e0faa779"
+  },
+  {
+    "frame": 562,
+    "seconds": 8.7,
+    "file": "R261_8.7s.png",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "depth": 16,
+    "luma": 134.67,
+    "old_luma": 137.02,
+    "sha256": "4ce283529b5d3dc3050ce76ac6d836bb5bc1afe3dbe7676c6934ffd1381ad7b9"
+  }
+]

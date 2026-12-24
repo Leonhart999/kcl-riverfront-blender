@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>After Rain · KCL R261 · 逐秒审片</title>
+<style>
+:root{color-scheme:dark;--gold:#f3c684;--fg:#efece5;--dim:#abb1b9}
+*{box-sizing:border-box}body{background:#101317;color:var(--fg);max-width:1580px;margin:auto;padding:24px 3vw;font:15px/1.4 "Segoe UI","Microsoft YaHei",sans-serif}
+header,nav,.group,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:normal 30px Georgia,serif;margin:0}small,footer{font-size:13px;color:var(--dim)}b,time{color:var(--gold);font-variant-numeric:tabular-nums}
+button,a{cursor:pointer;font:inherit;background:#1c2127;border:1px solid #333b44;color:inherit;border-radius:5px;padding:7px 13px;text-decoration:none}
+button:hover,a:hover,:focus-visible,button[aria-current=true]{color:var(--gold);border-color:var(--gold)}
+#viewer{margin:16px auto 10px;display:flex;align-items:center;justify-content:center;height:min(62vh,52vw);background:#080a0d;overflow:auto}
+#viewer img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#viewer.full{display:block}#viewer.full img{width:1920px;height:1080px;display:block;cursor:zoom-out}
+#grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));margin:16px auto}
+#grid button{position:relative;padding:0;overflow:hidden;border:2px solid transparent}#grid button[aria-current=true]{border-color:var(--gold)}
+#grid img{display:block;width:100%;aspect-ratio:16/9}#grid span{position:absolute;left:4px;bottom:4px;font:13px Consolas,monospace;padding:2px 6px;background:#000c;color:white;border-radius:3px}
+#grid button[aria-current=true] span{background:var(--gold);color:#111}
+input{width:100%;margin:15px 0 0;accent-color:var(--gold)}#tc{font:22px Consolas,monospace}
+@media(max-width:700px){body{padding:16px 3vw}#grid{grid-template-columns:repeat(3,1fr);gap:5px}button,a{padding:6px 8px}}
+</style>
+<header><div class="group"><h1>After Rain</h1><b>KCL &nbsp; / &nbsp; R261</b></div><small>金色斜阳 · 反射玻璃　 1920 × 1080　 Cycles 32 采样　 16 位 PNG</small></header>
+<div id="viewer"><img id="picture" alt="当前画面"></div>
+<nav><div class="group"><time id="tc"></time><strong id="shot"></strong></div><div class="group"><button id="prev" aria-label="前一秒">←</button><button id="play">逐秒播放</button><button id="next" aria-label="后一秒">→</button><button id="zoom">100%</button><a id="original" target="_blank" rel="noopener">查看原图 ↗</a></div></nav>
+<input type="range" min="0" max="59" step="1" id="seek" aria-label="影片秒数">
+<div id="grid"></div>
+<footer>按 ← → 逐秒切换，按空格播放或暂停，点击大图查看原始尺寸。<a href="overview.jpg">60 张总览 ↗</a></footer>
+<script>
+const $=id=>document.getElementById(id),img=$('picture'),v=$('viewer'),grid=$('grid'),pad=n=>String(n).padStart(2,'0');
+const names=[[0,'滨河立面'],[5,'泰晤士河'],[10,'滑铁卢桥'],[15,'埃塞克斯街屋顶'],[20,'Temple 至皇家法院'],[24,'斯特兰德街推进'],[28,'斯特兰德街固定机位'],[33,'斯特兰德街'],[35,'圣玛丽教堂屋顶'],[38,'萨默塞特宫'],[42,'河岸街景'],[45,'滨河建筑群'],[50,'城市拉远'],[55,'片尾远景']];
+const nameAt=n=>names.filter(x=>x[0]<=n).pop()[1];
+let n=-1,timer=null;
+function stop(){clearInterval(timer);timer=null;$('play').textContent='逐秒播放'}
+function show(i,manual=true){
+ if(manual)stop();n=(i+60)%60;
+ let s=pad(n),title=nameAt(n);
+ $('tc').textContent='00:'+s;$('shot').textContent=title;$('seek').value=n;
+ img.alt='00:'+s+' '+title;img.src='frames/'+s+'s.png';$('original').href=img.src;
+ for(let b of grid.children)b.setAttribute('aria-current',b.value==n?'true':'false');
+}
+for(let k=0;k<60;k++){
+ let b=document.createElement('button');b.value=k;b.title=nameAt(k);b.onclick=()=>show(k);
+ b.innerHTML='<img loading="lazy" alt="'+nameAt(k)+'" src="thumbs/'+pad(k)+'.jpg"><span>00:'+pad(k)+'</span>';grid.append(b)
+}
+$('prev').onclick=()=>show(n-1);$('next').onclick=()=>show(n+1);$('seek').oninput=e=>show(+e.target.value);
+$('play').onclick=()=>{if(timer)return stop();if(n===59)show(0);$('play').textContent='暂停';timer=setInterval(()=>n===59?stop():show(n+1,false),1000)};
+$('zoom').onclick=img.onclick=()=>{let full=v.classList.toggle('full');$('zoom').textContent=full?'适应窗口':'100%';if(full){v.scrollLeft=(1920-v.clientWidth)/2;v.scrollTop=(1080-v.clientHeight)/2}};
+document.addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft',' '].includes(e.key)){e.preventDefault();if(e.key===' ')$('play').click();else show(n+(e.key==='ArrowRight'?1:-1))}});
+show(Math.min(59,Math.max(0,parseInt(location.hash.slice(1),10)||0)))
+</script></html>

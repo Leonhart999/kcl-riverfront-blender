@@ -1,0 +1,35 @@
+{
+  "weathered materials": 14,
+  "wet surfaces": 18,
+  "rose cutout triangles": 67,
+  "leaded lights": 516,
+  "parallax panes": 4665,
+  "framed bays": 1937,
+  "solid slates": 28361,
+  "slopes": 74,
+  "terraces": 106,
+  "belfries": 4,
+  "plane trees": 123,
+  "added geometry": {
+    "01 | Reveals, cames and weather bars": 68878,
+    "02 | Lapped Welsh slates": 170248,
+    "03 | Rainwater and maintenance": 4650,
+    "04 | Clerkenwell skyline": 13715,
+    "05 | West pavement and railings": 2084
+  },
+  "samples": 32,
+  "active atmosphere": [
+    "Pack | Golden Hour Sun",
+    "Pack | Global Stratocumulus Deck",
+    "Pack | Global High Golden Wisps",
+    "Pack | Distant Horizon Cloud Bank",
+    "Pack | Cloud Gobo",
+    "Pack | Tyndall Volume Box"
+  ],
+  "key": [
+    1.0,
+    0.7310000061988831,
+    0.46799999475479126,
+    14.100000381469727
+  ]
+}
