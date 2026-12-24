@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KCL · 皇家法院 | R260 关键帧</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141618;color:#eeeae1;font:14px/1.4 system-ui,"Microsoft YaHei",sans-serif}main{width:min(96vw,162vh,1920px);margin:auto;padding:18px 0 32px}header,.line,aside{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:19px;font-weight:550;margin:2px 0 0}small,output{font:12px ui-monospace,Consolas,monospace;color:#d6b786;letter-spacing:1px}.modes,nav{display:flex;gap:5px}button,a{color:inherit;font:inherit;cursor:pointer;border:1px solid #47484a;background:transparent;padding:7px 15px;border-radius:4px;text-decoration:none}button:hover,a:hover{background:#353638}button[aria-pressed="true"]{color:#161718;background:#e2c094;border-color:#e2c094}
+#stage{position:relative;overflow:hidden;aspect-ratio:16/9;margin:15px 0 10px;background:#090a0b;--split:50%;user-select:none}#stage img{display:block;width:100%;position:absolute;inset:0;pointer-events:none}#old{clip-path:inset(0 calc(100% - var(--split)) 0 0)}.compare{display:none}#stage[data-mode="split"] .compare{display:block}
+#rule{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:white;box-shadow:0 0 5px #23232399;pointer-events:none}#rule:after{content:'‹   ›';background:#ece9e3;color:#141516;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);height:34px;width:34px;border-radius:50%;text-align:center;font:bold 21px/30px sans-serif}input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}#stage:focus-within{outline:2px solid #d3ae73}
+aside{color:#b6b5ae;font-size:13px}strong{color:#f0ece3;font-weight:500}nav{gap:10px;margin:14px 0 0}nav button{flex:1;min-width:0;text-align:left;padding:0 0 6px;border:1px solid transparent;overflow:hidden;background:#222528;line-height:1.35}nav img{width:100%;display:block;margin:0 0 6px}nav span,nav b{margin:0 9px;font-weight:500;display:inline-block;font-size:13px}nav b{font-family:monospace}nav [aria-pressed="true"]{box-shadow:0 0 0 1px #e2c094}a{padding:5px 11px}#note{margin:14px 0 0;color:#9f9f9b;font-size:12px}#issue{color:#fdab79}
+@media(max-width:780px){main{width:94vw}.modes button{padding:6px 12px}nav{gap:3px}nav span{display:none}nav b{margin:0 4px;font-size:12px}h1{font-size:17px}}
+</style>
+<main>
+<header><div><small>KCL &nbsp; / &nbsp; TEMPLE &nbsp; + &nbsp; STRAND</small><h1>皇家法院 · 屋顶与天际线</h1></div>
+<div class="modes" aria-label="版本"><button data-ver="old">R259c</button><button data-ver="split">滑动对比</button><button data-ver="new">R260</button></div></header>
+<div id="stage"><img id="new" alt="R260 渲染"><img id="old" alt="R259c 渲染"><div id="rule" class="compare"></div><input type="range" value="50" min="0" max="100" id="split" class="compare" aria-label="左侧为 R259c，右侧为 R260"></div>
+<aside><div class="line"><output id="status"></output><strong id="label"></strong></div><span id="key"></span><a target="_blank" rel="noopener" id="open">查看 R260 原图 ↗</a></aside>
+<nav id="shots" aria-label="选择关键帧"></nav>
+<p id="note">1920 × 1080　·　Cycles 32 采样　·　16 位 PNG　　按 ← → 切换时间，按 1、2、3 切换版本。R260 后半段抬高了相机，两版按时间对应，建筑轮廓会有位移。</p><div id="issue" role="alert"></div>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const frames=[
+[150,'画廊天窗','观察近景玻璃分格、铅皮收边和砖烟囱'],
+[180,'板岩屋面','观察左侧坡屋面与右侧天窗基座'],
+[210,'内院屋脊','观察后排山墙、尖拱窗和烟囱'],
+[234,'正门与机房','观察右下机房、百叶和门洞遮挡'],
+[261,'法院近景','观察尖塔、两翼屋脊和远景层次']]
+const url=i=>'final/R260_'+(frames[i][0]/30).toFixed(1)+'s.png'
+let current=3,mode='new'
+function setMode(ver){
+ mode=ver;$('stage').dataset.mode=ver
+ $('stage').style.setProperty('--split',(ver==='old'?100:ver==='new'?0:$('split').value)+'%')
+ document.querySelectorAll('[data-ver]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ver===ver)))
+ $('key').textContent=ver==='split'?'左侧为 R259c，右侧为 R260':frames[current][2]
+}
+function select(i){
+ current=(i+frames.length)%frames.length
+ const [k,name]=frames[current]
+ $('issue').textContent=''
+ $('new').src=url(current);$('old').src='../temple_r259/mac_farm/frames/'+k+'.png'
+ $('open').href=url(current)
+ $('status').textContent=(k/30).toFixed(1)+' s   /   F'+(k+301)
+ $('label').textContent=name
+ Array.from($('shots').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===current)))
+ setMode(mode)
+}
+frames.forEach(([k,n],i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<img alt="" src="'+url(i)+'"><b>'+(k/30).toFixed(1)+' s</b><span>'+n+'</span>'
+ b.onclick=()=>select(i);$('shots').append(b)
+})
+for(const id of ['old','new'])$(id).onerror=()=>{$('issue').textContent='原始帧加载失败。请在工程目录中打开本页，并保留两个版本的渲染目录。'}
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>setMode(b.dataset.ver))
+$('split').oninput=()=>setMode('split')
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return
+ if(e.key==='ArrowLeft' && e.target!==$('split'))select(current-1)
+ if(e.key==='ArrowRight' && e.target!==$('split'))select(current+1)
+ if(['1','2','3'].includes(e.key))setMode(['old','split','new'][Number(e.key)-1])
+})
+select(current)
+</script>
+</html>
