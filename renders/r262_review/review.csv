@@ -1,0 +1,61 @@
+﻿秒点,剪辑帧（从1开始）,镜头,审查记录,原图
+00:00,1,Facade,穹顶与正立面保留。右侧素墙压住了街巷深度。,../after_rain_r261/frames/00s.png
+00:01,31,Facade,核对两辆巴士的间距，防止树干把主体分割。,../after_rain_r261/frames/01s.png
+00:02,61,Facade,拱廊暗洞补内侧墙和地面反弹，保持进深。,../after_rain_r261/frames/02s.png
+00:03,91,Facade,右端空墙与背景长窗带同时入画，优先修墙顶收边。,../after_rain_r261/frames/03s.png
+00:04,121,Facade,开场末秒检查层叠檐口与天空交界，保留湿路暖反光。,../after_rain_r261/frames/04s.png
+00:05,151,The Thames,左下码头近景掠过，核对屋檐厚度、护舷和竖桩。,../after_rain_r261/frames/05s.png
+00:06,181,The Thames,白色船舱连续出现，区分甲板设备和船艏。,../after_rain_r261/frames/06s.png
+00:07,211,The Thames,船体横拖明显，先用连续帧判断快门，不全局锐化。,../after_rain_r261/frames/07s.png
+00:08,241,The Thames,玻璃楼前的拱廊顶面显薄，查与台地的连接。,../after_rain_r261/frames/08s.png
+00:09,271,The Thames,保留幕墙反射。相邻窗格补少量楼层差异。,../after_rain_r261/frames/09s.png
+00:10,301,Waterloo Bridge,桥面宽而标线偏弱，近端车辆切边。,../after_rain_r261/frames/10s.png
+00:11,331,Waterloo Bridge,巴士靠近底框，检查灯光、车道与行车轨迹。,../after_rain_r261/frames/11s.png
+00:12,361,Waterloo Bridge,留住桥面消失点，核对桥头与右侧人行道高差。,../after_rain_r261/frames/12s.png
+00:13,391,Waterloo Bridge,左侧道路进入街巷，检查标线终止和楼角净距。,../after_rain_r261/frames/13s.png
+00:14,421,Waterloo Bridge,右侧长条亮屋面、远处白盒与快速近擦同时出现。,../after_rain_r261/frames/14s.png
+00:15,451,Essex Street roofs,红砖与山墙是屋顶质感基准，保留天窗反射。,../after_rain_r261/frames/15s.png
+00:16,481,Essex Street roofs,右侧屋谷有尺度，少数平顶设备缺基础和接缝。,../after_rain_r261/frames/16s.png
+00:17,511,Essex Street roofs,烟囱和斜影生动，核查重复的烟囱帽和暗巷。,../after_rain_r261/frames/17s.png
+00:18,541,Essex Street roofs,保留斜瓦层次，平顶补局部排水和补片。,../after_rain_r261/frames/18s.png
+00:19,571,Essex Street roofs,补验由俯冲屋面切向法院的速度与方向。,../after_rain_r261/frames/19s.png
+00:20,601,Temple to Courts,法院第一帧层次好，核对背景尖塔和前景屋面分离。,../after_rain_r261/frames/20s.png
+00:21,631,Temple to Courts,屋脊与窗组已有节奏，保护中心花窗对比度。,../after_rain_r261/frames/21s.png
+00:22,661,Temple to Courts,远处窗格带略齐，保持前景石雕和烟囱清晰。,../after_rain_r261/frames/22s.png
+00:23,691,Temple to Courts,门洞很暗，控制拱下层次，避免抬亮整栋石材。,../after_rain_r261/frames/23s.png
+00:24,721,Strand approach,教堂顶出框，检查是否保留完整轮廓再开始近擦。,../after_rain_r261/frames/24s.png
+00:25,751,Strand approach,钟楼横越画面，调速度曲线和近端快门。,../after_rain_r261/frames/25s.png
+00:26,781,Strand approach,教堂向左退出，右侧柱网重复，核对人行区边缘。,../after_rain_r261/frames/26s.png
+00:27,811,Strand approach,左侧近树掠过，枝干转折生硬，行人偏密集在一角。,../after_rain_r261/frames/27s.png
+00:28,841,Light study,固定段起点。留住远端教堂轴线。,../after_rain_r261/frames/28s.png
+00:29,871,Light study,中央湿地反射有效，检查路面与步行区分界。,../after_rain_r261/frames/29s.png
+00:30,901,Light study,相机未动，红巴士停在同一画面位置。安排缓推。,../after_rain_r261/frames/30s.png
+00:31,931,Light study,右侧黑窗带重复，补玻璃层次和进深。,../after_rain_r261/frames/31s.png
+00:32,961,Light study,固定段末端，检查到下一秒的位移与焦距突变。,../after_rain_r261/frames/32s.png
+00:33,991,Strand,两侧近墙模糊明显，核查连续推进速度。,../after_rain_r261/frames/33s.png
+00:34,1021,Strand,路口转向和铺地边缘需要连续，远方灰盒外露。,../after_rain_r261/frames/34s.png
+00:35,1051,Church roof,教堂本体好，左下浅屋面压入构图。,../after_rain_r261/frames/35s.png
+00:36,1081,Church roof,两侧平顶和树梢掠过，控制设备密度和亮度。,../after_rain_r261/frames/36s.png
+00:37,1111,Church roof,左右白屋顶与教堂反光争抢视线，先分区处理反射。,../after_rain_r261/frames/37s.png
+00:38,1141,Somerset House,左翼长坡与院心方框最显眼。优先校正屋谷和铺装。,../after_rain_r261/frames/38s.png
+00:39,1171,Somerset House,转动中屋面接缝、院角和出入口最易露出断层。,../after_rain_r261/frames/39s.png
+00:40,1201,Somerset House,北侧黑带、三拱入口和裸露色块同框，作为首轮基准。,../after_rain_r261/frames/40s.png
+00:41,1231,Somerset House,总图核验两翼小塔、烟囱列、圆顶、东侧内院及树带。,../after_rain_r261/frames/41s.png
+00:42,1261,Embankment,明亮天空下枝条切过圆顶，尝试微移视点。,../after_rain_r261/frames/42s.png
+00:43,1291,Embankment,近树的折线分叉、栏杆和灯球需要柔化高光。,../after_rain_r261/frames/43s.png
+00:44,1321,Embankment,检查树冠遮挡和石材亮面，保持暖光方向。,../after_rain_r261/frames/44s.png
+00:45,1351,Riverfront,左下桥沿进入画面，控制遮挡长度和出画速度。,../after_rain_r261/frames/45s.png
+00:46,1381,Riverfront,浮台边缘和三辆巴士重复，调整尺度提示。,../after_rain_r261/frames/46s.png
+00:47,1411,Riverfront,拱廊正面光斑重复，检查幕墙前后的层次。,../after_rain_r261/frames/47s.png
+00:48,1441,Riverfront,亮白侧墙和空平台进入视觉中心，补墙脚与檐口。,../after_rain_r261/frames/48s.png
+00:49,1471,Riverfront,新旧建筑过渡处缺细部，核实通行路线与转折。,../after_rain_r261/frames/49s.png
+00:50,1501,Pullback,玻璃塔楼首次占主位，后方白塔开始抢视线。,../after_rain_r261/frames/50s.png
+00:51,1531,Pullback,检查玻璃顶部退台、窗帘和对面建筑反射。,../after_rain_r261/frames/51s.png
+00:52,1561,Pullback,下部拱廊平台整片同色，后方长楼窗带过齐。,../after_rain_r261/frames/52s.png
+00:53,1591,Pullback,码头复制感和岸墙白亮带明显，注意水线。,../after_rain_r261/frames/53s.png
+00:54,1621,Pullback,先看船体裁切，再核对拉远末段与下个镜头的镜头角。,../after_rain_r261/frames/54s.png
+00:55,1651,End title,切入定机变焦，左侧高亮盲墙、右上远景重复。,../after_rain_r261/frames/55s.png
+00:56,1681,End title,远景深色层与偏淡中景反差不顺，查距离雾。,../after_rain_r261/frames/56s.png
+00:57,1711,End title,重点看右上圆帽排布、左侧白墙、平台端面和浮桥。,../after_rain_r261/frames/57s.png
+00:58,1741,End title,保留主楼高光。检查下沿小船是否长期半截出框。,../after_rain_r261/frames/58s.png
+00:59,1771,End title,无字落幅应稳定，检查船、城市边界和主楼的视觉权重。,../after_rain_r261/frames/59s.png

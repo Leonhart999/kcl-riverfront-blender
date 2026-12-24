@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>R262 · KCL 航拍审查</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#11171a;color:#eeeae0;font:16px/1.75 "Segoe UI","Microsoft YaHei",sans-serif;max-width:1540px;padding:0 4vw 80px}a{color:#ecc992;text-underline-offset:4px}h1,h2,h3,p{margin:0}header{padding:36px 0 24px}small,.muted{color:#a1b5bd}h1{font:500 clamp(26px,3vw,48px)/1.45 Georgia,serif;margin:12px 0}h2{font-size:23px;margin:28px 0 12px}h3{margin:16px 0 8px}nav,footer,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}nav{justify-content:space-between;border-bottom:1px solid #344147;padding-bottom:12px}nav a{text-decoration:none}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.ref{margin:0}.ref a{display:block;position:relative;overflow:hidden;aspect-ratio:1.35;background:#070b0d}.ref img{width:100%;height:100%;object-fit:contain}#angle[data-id="0"] img{width:160%;height:auto;position:absolute;top:-58%;left:-18%}#render img{object-fit:cover}.ref figcaption{margin:6px 0;font-size:14px;color:#c2cfd0}button{background:#1a2328;border:1px solid #44535b;border-radius:5px;color:#d5dedf;font:inherit;cursor:pointer;padding:5px 12px}button:hover,button.on{border-color:#efca8d;color:#efca8d;background:#352f25}b,strong{color:#f6d6a1}.accent{color:#e5b576;font:600 14px monospace;letter-spacing:2px}#stage{position:relative;aspect-ratio:16/9}#scene{width:100%;height:100%;display:block}#stage button{position:absolute;transform:translate(-50%,-50%);height:29px;width:29px;padding:0;border:2px solid #fff;border-radius:50%;background:#12202be6;color:white;box-shadow:0 2px 10px #0008;font:600 14px monospace}#stage button.on{background:#f8be65;color:#12191b}.study{display:grid;grid-template-columns:3fr 1fr;gap:16px;align-items:start;margin-top:12px}
+aside{background:#1b2429;padding:14px;min-height:100%}aside p{font-size:15px;margin:6px 0}#detail{background-repeat:no-repeat;aspect-ratio:1.8;background-color:#101618;margin-bottom:10px}#rail{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:14px}#rail button{padding:0;position:relative;overflow:hidden}#rail img{width:100%;display:block}#rail span{position:absolute;bottom:0;left:0;background:#10191acc;font:12px monospace;padding:3px 5px}#rail button.on{outline:2px solid #f4bb67}article{max-width:960px;margin:40px auto}article h1{display:none}article h2{color:#f6d6a1;border-top:1px solid #415055;padding-top:16px}article p,article li{margin-bottom:12px;color:#d1dadd}article code{color:#e3cba9;overflow-wrap:anywhere}section{scroll-margin-top:10px}footer{border-top:1px solid #344147;padding-top:15px}
+@media(max-width:900px){.pair,.study{grid-template-columns:1fr}#rail{grid-template-columns:repeat(5,1fr)}#detail{max-width:480px}button{font-size:14px}}@media print{body{background:white;color:black}body *{color:#111!important}#rail,.row,nav{display:none}}
+</style>
+<header><nav><span class=accent>KCL　/　R262　　DESIGN REVIEW</span><div class=row><a href="#ref">四向参考</a><a href="#movie">录屏定位</a><a href="#frames">逐秒检查</a><a href="#plan">实施方案</a></div></nav>
+<h1>从喷泉庭院到泰晤士河</h1>
+<p class=muted>R261 金色玻璃版　·　60 张原图　·　14 段镜头　·　方案阶段</p></header>
+<section id=ref><div class=row id=angles></div>
+<div class=pair style="margin-top:14px"><figure class=ref><a id=render href="../after_rain_r261/frames/41s.png" target="_blank"><img src="../after_rain_r261/frames/41s.png"></a><figcaption>R261　/　00:41　·　南翼铜穹顶在下，北侧三拱在上</figcaption></figure>
+<figure class=ref><a id=angle target="_blank"><img id=refimg></a><figcaption id=caption></figcaption></figure></div>
+<p class=muted>以圆顶、庭院四角和北入口对照。参考图来自用户提供的地图截图，视角和季节不同，仅作结构观察。点击图片可打开完整版。</p></section>
+<section id=movie><h2>地图录屏　/　结构定位</h2><div class=row id=cuts></div>
+<div class=pair style="margin-top:14px"><video id=movieRef muted preload="metadata" controls playsinline src="reference.mp4" style="width:100%;max-height:60vh;aspect-ratio:1.2;object-fit:contain;background:#080d0f"></video>
+<div><b id=cliptitle></b><p id=clipdesc style="margin:6px 0 14px"></p><a id=moviePic target="_blank"><img id=still style="width:100%;display:block"></a><small id=clipmeta></small></div></div></section>
+<section id=frames><h2>逐秒检查</h2><div class=row id=jumper></div>
+<div class=study><div id=stage><img id=scene></div><aside><div id=detail></div><b id=title></b><p id=point></p><div class=row id=pins></div><p id=note></p><a id=original target="_blank">打开无标记原图 ↗</a></aside></div>
+<div class=row style="margin-top:10px"><button id=prev>←</button><b id=time></b><button id=next>→</button><small>选择编号查看局部，点击任意位置放大。用方向键切换秒点。</small></div>
+<div id=rail></div></section>
+<article id=plan><h1>R262｜从喷泉庭院到泰晤士河</h1>
+<p><strong>推荐先做第 40 秒和第 57 秒。</strong> 第 40 秒能同时检验屋顶、北入口、铺地和黑带。第 57 秒能看出远景分层、滨河平台和树冠能否把视线引回古典立面。先锁定 R261 的金色斜阳、玻璃反射、体积云、曝光和 32 采样，让同机位对比能看清几何改动。</p>
+<p>检查覆盖 00–59 秒的 60 张原图。第 60 秒是片尾边界。逐秒样张可以发现造型、遮挡和色调问题，帧间闪烁、车流和速度突变需要连续小样确认。以下是实施建议，原模型和相机未改动。</p>
+<h2>01　先修庭院的空间关系 · 38–41 秒</h2>
+<p><strong>第 40 秒的黑带最先处理。</strong> 北入口两旁的长条在第 38、40、41 秒尤其突出。第 40 秒有 1.37% 的像素三个通道都低于 9/255，是全组最高。两处采点 (605,287) 和 (1030,161) 分别接近纯黑，原点为画面左上角。对应位置 R106 混凝土与 R223 铺地的上表面都约为 Z 12.250 m，局部差约 0.004 mm。共面是排查线索，黑带成因还需隔离验证。</p>
+<ul>
+<li>在工程副本中分别隐藏两个面层做同曝光小区域对照，输出物体 ID、法线、深度和直射阴影。另查北翼底面、遮光片、背面和合成。若是重叠则裁开基底、每处只留一个可见表面。若是采光井或真实投影则保留深度，补压顶、侧壁、栏杆和反弹光。禁止用一层亮地面盖过去。</li>
+<li><strong>先确定庭院四角、北侧三拱、南侧圆顶和两翼中轴。</strong> 斜视参考能看到北门两侧突出体量与屋顶转折。当前北面像几块色盒，西翼北端显得悬空。按参考复核转角、间隙和进深，保留真实出入口及下沉空间，先出无材质俯视和斜视确认轮廓。</li>
+<li><strong>恢复上下两层的连接。</strong> 北门轴线要能读出平台、台阶、采光井石压顶及基座。长边沿墙核对下沉开口、短桥和护栏，避免把不同开口合成贯通黑槽。东侧相邻 KCL 内院单独核对长条玻璃采光顶、圆形开口和铺装，避免把两个庭院合并。</li>
+</ul>
+<h3>录屏校正与建模约束</h3>
+<p><a href="reference.mp4">30.47 秒参考录屏</a> 保留原始视频画面。时间来自地图录屏，与成片秒点分开计。以总图定位置，以斜视定遮挡，不照搬地图网格的锯齿与贴图。</p>
+<ul>
+<li><a href="reference.mp4#t=0.2">0.2 秒 · 全院基准</a>　按南穹顶、北三拱、两翼小塔与四角定位。中央白棚有坡顶与边墙，活动用途待核实。 对照 <a href="../after_rain_r261/frames/41s.png">R261 第 41 秒</a>。</li>
+<li><a href="reference.mp4#t=4.3">4.3 秒 · 西翼井槽</a>　院边的阴影有浅色石边、折角和横向连接。沿入口开间切分井槽，做出侧壁与桥板厚度。 对照 <a href="../after_rain_r261/frames/38s.png">R261 第 38 秒</a>。</li>
+<li><a href="reference.mp4#t=8.1">8.1 秒 · 北部半圆井</a>　中央有明显半圆形下沉区，两侧有短梯与长形开口。按 R136 和 R138 核坐标，独立处理更北的异常黑带。 对照 <a href="../after_rain_r261/frames/40s.png">R261 第 40 秒</a>。</li>
+<li><a href="reference.mp4#t=10.7">10.7 秒 · 东翼细部</a>　边井被短桥切断，屋脊内侧可见玻璃斜顶、砖烟囱和成组陶管。按门洞位置建立跨越关系。 对照 <a href="../after_rain_r261/frames/38s.png">R261 第 38 秒</a>。</li>
+<li><a href="reference.mp4#t=14.4">14.4 秒 · KCL 内院</a>　右侧内院有数个狭长、两端收圆的蓝灰采光面和圆形开口。与东翼屋脊小玻璃顶分开建模。 对照 <a href="../after_rain_r261/frames/41s.png">R261 第 41 秒</a>。</li>
+<li><a href="reference.mp4#t=23.7">23.7 秒 · 侧墙与短桥</a>　核对院内石立面、低层拱券、压顶、梯段与井槽的前后遮挡。保留真实深阴影。 对照 <a href="../after_rain_r261/frames/40s.png">R261 第 40 秒</a>。</li>
+<li><a href="reference.mp4#t=26.3">26.3 秒 · 东翼屋脊</a>　院侧板岩长坡、内槽烟囱和分格玻璃顶、外侧坡面是三层结构。小塔和立面中心对位。 对照 <a href="../after_rain_r261/frames/41s.png">R261 第 41 秒</a>。</li>
+<li><a href="reference.mp4#t=28.4">28.4 秒 · 南翼与西翼</a>　南翼内侧烟囱沿脊线分组排列，转角接西翼，北门三拱落在院落轴线上。 对照 <a href="../after_rain_r261/frames/41s.png">R261 第 41 秒</a>。</li>
+</ul>
+<p><strong>重要区别</strong>　录屏支持沿墙有分段井槽。第 40 秒两个纯黑采点位于场景 Y 约 121–122 m，旧版中央半圆井压顶的 Y 范围约 93–100 m。先对齐坐标并分别处理，不能用旧中央井解释两条黑带。北部井槽与院边横向短桥均要留出侧壁和实体石框。</p>
+<h3>可以复用的工程资产</h3>
+<p>当前主场景是 <code>R256 | London - both banks - north up</code>。抽样命中的是 R14 约 50.3 × 59.9 m 的庭院面，而 R129、R136、R138、R142 的具名试作对象还保存在其他场景。先查主场景是否有改名或合并后的等价构件，再局部移植缺项。逐一核对世界坐标、开孔、地面标高和既有通道，避免整组重复叠入。</p>
+<ul>
+<li>R129 只有一块弧形花岗岩实样。沿庭院边线重建连续弧形铺装和内圈排水带，宽石板做边框。中心保持开阔，雨后干湿沿坡向、排水和通行线变化，边缘放少量成组行人提供尺度。</li>
+<li>R136、R138 提供井壁、石压顶、护栏、基座和分层地面。北部局部替换并校准，不整体移动旧地面。</li>
+<li>R142 有 55 个齐平喷头。官方也记载了 <a href="https://www.somersethouse.org.uk/whats-on/circus-sampler">55 股喷水</a>。旧项目 5 × 11、约 3 m 的分布是定位参考，单个喷头未经实测。默认做雨后停喷版，用湿润带和金属圈呈现秩序。另试低矮疏喷版，先看运动稳定性。用户图中的大型白色坡顶棚单独保留为活动版选项，不把它固化到庭院。</li>
+</ul>
+<h2>02　两翼、南翼和相邻屋顶分别做</h2>
+<p><strong>先修轮廓，再做材质。</strong> 左侧 <code>N11 | roof.008</code> 约 12.2 × 79.5 m，单一浅色长坡最显眼。右侧 <code>08 | East Wing</code> 已有板岩材质，但大块深色屋面缺少屋谷、烟囱与天窗的投影。以用户的正俯视、两侧斜视和南北中轴图交叉核对，截图仅用于观察。材质分区参考 <a href="https://historicengland.org.uk/listing/the-list/list-entry/1237041">Historic England 建筑名录</a> 所记载的板岩、铅皮、波特兰石及附属院落砖墙。</p>
+<ul>
+<li><strong>西翼</strong>　先恢复内外坡、下凹屋谷、砖烟囱组、低天窗和中段浅色小塔。校正北端收口与南端转角。靠桥侧的附属屋面独立补阶梯式采光顶和后勤屋面，保留暗砖外墙。</li>
+<li><strong>东翼</strong>　沿院内浅石立面和外侧砖立面分出两个坡面。外侧按开间放老虎窗，内槽布置成组烟囱、低玻璃顶、铅沟与检修通道。对位另一座浅色小塔，保留两翼细节差异。</li>
+<li><strong>南翼</strong>　圆顶、灯亭、连接翼和内侧烟囱列形成一组。保留肋骨和灯亭，试低饱和铜绿与旧金属分区，避免跟随地图截图整体漂白或变绿。检查圆顶方基与屋面的交接。</li>
+<li><strong>成本控制</strong>　远处使用稳定的板岩行列法线、粗糙度与修补色差。能形成数像素轮廓的构件才做厚度与倒角。烟囱、窗套和泛水按开间实例化，避免每瓦建模。测试 38 秒近端和 41 秒远端，防止细缝变成跳动亮线。</li>
+</ul>
+<h2>03　片尾先清理城市轮廓 · 50–59 秒</h2>
+<p><strong>按第 57 秒实际射线距离拆分。</strong> 以下距离为相机到采样面的近似直线距离，建筑名称来自工程标签，实际改形前须核对足迹和参考。保留玻璃反光，降低最远一排屋顶的对比度，避免整张图一起发灰。</p>
+<ul>
+<li><strong>约 1.5–1.9 km</strong>　右上多次命中 <code>CityLife | Distant London Skyline Belt</code> 及 <code>R260 | 08 | Skyline parapets</code>。右边一排等高圆帽和中间深色墙状体量把地平线截平。按可见角度分段隔离两组，保留正确轮廓，替换重叠段。按街区留空隙，调整檐线退台、坡顶、烟囱和局部树冠。只在方位核实后补地标，不随意堆尖塔。</li>
+<li><strong>约 0.6–1.2 km</strong>　先查左边亮白山墙、左上白塔与中央灰盒。对应对象线索为 Savoy Hotel、175158240 和 Royal Opera House。核对照片后处理侧墙退进、檐口、屋顶机房和遮挡。真实盲墙保留，用材质、投影和合理遮挡打破空白。远处用距离控制雾色及对比，地平线层最淡，古典立面保持暖光。</li>
+<li><strong>约 0.3–0.5 km</strong>　玻璃楼后方长楼带有连续等距窗孔，大面积浅屋顶只点缀几块设备。依据退台、换层和竖向核心筒分段，补真实可见的机房、天窗和屏风。保留玻璃楼的金色高光和立柱节奏，分楼层轻微改变室内明暗。</li>
+<li><strong>右下角与河岸</strong>　截图最容易漏掉的是玻璃楼前一整块浅色平台。两处射线命中 R258 铺地，先查平台用途、标高和悬空端面，再收边、接阶梯、补护栏和排水，不按普通楼顶铺瓦。浮桥、驳船重复，补系缆、连接栈桥、护舷和水线变化，压住岸墙连续白亮带。树列采用参考的分布与冠幅，默认保持原片季相，避免一侧夏绿一侧冬枝。</li>
+<li><strong>收尾运镜</strong>　54 秒约 31.24 mm，55 秒约 37 mm，之后位置固定、焦距缓变到 59 秒约 35.40 mm。先核查 54.5–55.5 秒的逐帧衔接。无字幕版建议延续同一条拉远曲线、缓慢停稳，让船完整进入或退出下框，保留原版作为对照。</li>
+</ul>
+<h2>04　其他镜头按收益处理</h2>
+<ul>
+<li><strong>00–14、45–49 秒</strong>　片头与回望共用古典立面。优先修右侧素墙、深黑拱洞和重复红巴士。桥头检查车道线、路缘与标线接续。第 14 秒右侧亮白长块需要查体量归属。第 05–09 秒与第 50–54 秒共用码头和幕墙资产，集中修改。</li>
+<li><strong>15–23 秒</strong>　保留 Temple 红砖烟囱、玻璃天窗和法院玫瑰窗。只补平屋面接缝与积水边缘，查第 19 到 20 秒的剪切和第 23 秒门洞暗部，避免破坏目前最有层次的一段。</li>
+<li><strong>24–34 秒</strong>　第 25 秒教堂近擦、第 27 秒前景树干和第 33 秒两侧近墙需要连续看。第 28–32 秒五个整秒机位完全相同，旧片为材质展示。若无字成片保留 60 秒，改为低速推进和轻微横移，衔接第 33 秒，保留道路的雨后反光。</li>
+<li><strong>35–37、42–44 秒</strong>　先补教堂周围亮白屋面、过于规则的通风块和天沟。第 37 秒亮部占比全组最高，局部调湿度和反射。河岸镜头细枝横穿圆顶，优先微调机位避开灯亭，保留树列层次。树枝分叉、路灯和石材高光做局部测试。</li>
+</ul>
+<h2>05　交付与验收顺序</h2>
+<ol>
+<li><strong>结构确认</strong>　另存 R262，锁定 R261 对照。以 40、57 秒各做一张结构稿。先验证北侧黑带、院界、远景轮廓和前景平台，不改变全局曝光。</li>
+<li><strong>首批五张</strong>　38、40、41、54、57 秒，1920 × 1080、Cycles 固定 32 采样、完整光照、无字。与 R261 同机位切换，看两翼是否可区分、庭院铺装是否连贯、远处是否还像复制的一排街墙。第 40 秒同时核对原黑带采点和整段画面，真实深阴影允许保留。</li>
+<li><strong>回归检查</strong>　补 09、14、23、29、37、43、59 秒。连续检查 37.5–41.5、54.5–55.5 秒，另看 24–34 秒速度变化。先用半分辨率短样排查跳变，再用原分辨率检查细线。比对同设备耗时和峰值显存，若明显上升先简化远景和不可见几何。</li>
+<li><strong>整片复审</strong>　再出 60 张逐秒样张，保留版本对照，确认后排完整 1800 帧。当前按方案阶段交付，未进行重建或新渲染。</li>
+</ol>
+<p><a href="scene.log">场景射线记录</a> · <a href="variants.log">旧场景与标高</a> · <a href="levels.csv">全组明暗统计</a> · <a href="../after_rain_r261/index.html">R261 审片</a></p>
+</article><footer><a href=#>回到顶部 ↑</a><a href="R262.md">文字版</a><a href="review.csv">逐秒检查表</a></footer>
+<script>
+const notes=["穹顶与正立面保留。右侧素墙压住了街巷深度。", "核对两辆巴士的间距，防止树干把主体分割。", "拱廊暗洞补内侧墙和地面反弹，保持进深。", "右端空墙与背景长窗带同时入画，优先修墙顶收边。", "开场末秒检查层叠檐口与天空交界，保留湿路暖反光。", "左下码头近景掠过，核对屋檐厚度、护舷和竖桩。", "白色船舱连续出现，区分甲板设备和船艏。", "船体横拖明显，先用连续帧判断快门，不全局锐化。", "玻璃楼前的拱廊顶面显薄，查与台地的连接。", "保留幕墙反射。相邻窗格补少量楼层差异。", "桥面宽而标线偏弱，近端车辆切边。", "巴士靠近底框，检查灯光、车道与行车轨迹。", "留住桥面消失点，核对桥头与右侧人行道高差。", "左侧道路进入街巷，检查标线终止和楼角净距。", "右侧长条亮屋面、远处白盒与快速近擦同时出现。", "红砖与山墙是屋顶质感基准，保留天窗反射。", "右侧屋谷有尺度，少数平顶设备缺基础和接缝。", "烟囱和斜影生动，核查重复的烟囱帽和暗巷。", "保留斜瓦层次，平顶补局部排水和补片。", "补验由俯冲屋面切向法院的速度与方向。", "法院第一帧层次好，核对背景尖塔和前景屋面分离。", "屋脊与窗组已有节奏，保护中心花窗对比度。", "远处窗格带略齐，保持前景石雕和烟囱清晰。", "门洞很暗，控制拱下层次，避免抬亮整栋石材。", "教堂顶出框，检查是否保留完整轮廓再开始近擦。", "钟楼横越画面，调速度曲线和近端快门。", "教堂向左退出，右侧柱网重复，核对人行区边缘。", "左侧近树掠过，枝干转折生硬，行人偏密集在一角。", "固定段起点。留住远端教堂轴线。", "中央湿地反射有效，检查路面与步行区分界。", "相机未动，红巴士停在同一画面位置。安排缓推。", "右侧黑窗带重复，补玻璃层次和进深。", "固定段末端，检查到下一秒的位移与焦距突变。", "两侧近墙模糊明显，核查连续推进速度。", "路口转向和铺地边缘需要连续，远方灰盒外露。", "教堂本体好，左下浅屋面压入构图。", "两侧平顶和树梢掠过，控制设备密度和亮度。", "左右白屋顶与教堂反光争抢视线，先分区处理反射。", "左翼长坡与院心方框最显眼。优先校正屋谷和铺装。", "转动中屋面接缝、院角和出入口最易露出断层。", "北侧黑带、三拱入口和裸露色块同框，作为首轮基准。", "总图核验两翼小塔、烟囱列、圆顶、东侧内院及树带。", "明亮天空下枝条切过圆顶，尝试微移视点。", "近树的折线分叉、栏杆和灯球需要柔化高光。", "检查树冠遮挡和石材亮面，保持暖光方向。", "左下桥沿进入画面，控制遮挡长度和出画速度。", "浮台边缘和三辆巴士重复，调整尺度提示。", "拱廊正面光斑重复，检查幕墙前后的层次。", "亮白侧墙和空平台进入视觉中心，补墙脚与檐口。", "新旧建筑过渡处缺细部，核实通行路线与转折。", "玻璃塔楼首次占主位，后方白塔开始抢视线。", "检查玻璃顶部退台、窗帘和对面建筑反射。", "下部拱廊平台整片同色，后方长楼窗带过齐。", "码头复制感和岸墙白亮带明显，注意水线。", "先看船体裁切，再核对拉远末段与下个镜头的镜头角。", "切入定机变焦，左侧高亮盲墙、右上远景重复。", "远景深色层与偏淡中景反差不顺，查距离雾。", "重点看右上圆帽排布、左侧白墙、平台端面和浮桥。", "保留主楼高光。检查下沿小船是否长期半截出框。", "无字落幅应稳定，检查船、城市边界和主楼的视觉权重。"], $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0')
+function button(p,t,fn){let b=document.createElement('button');b.textContent=t;b.onclick=fn;$(p).append(b);return b}
+function select(p,k){[...$(p).children].forEach((b,i)=>b.classList.toggle('on',i===k))}
+let refs=[['aerial','正俯视','俯视局部　·　比较西翼北端、狭长屋谷与周边街树。'],['axis','中轴','向北看　·　两翼浅色小塔、三拱入口、北侧抬高的平台和侧廊。'],['west','西侧斜视','西侧斜视　·　内坡、后排砖烟囱、靠桥采光顶与河岸树冠。'],['east','东侧斜视','东侧斜视　·　砖墙上连续老虎窗，屋脊内侧的烟囱和小玻璃顶。']]
+function ref(i){let a=refs[i];$('angle').dataset.id=i;$('angle').href=$('refimg').src=a[0]+'.png';$('caption').textContent=a[2];select('angles',i)}
+refs.forEach((r,i)=>button('angles',r[1],()=>ref(i)));ref(0)
+const marks={
+38:[[25,46,'西翼长坡','在粗轮廓上分出双坡、屋谷、砖烟囱和小塔。'],[50,59,'庭院铺地','把单一方框细化为有边界、弧线和局部湿润的铺装。'],[74,46,'东翼长屋面','保留深色板岩，按开间补上屋脊构件及内槽。']],
+40:[[31.5,26.6,'北侧西段黑带','两层上表面高度几乎相同。先做隔离对照，确认是否有其他遮挡。'],[53.6,14.9,'北侧东段黑带','检查同一条地面接缝，沿三拱两侧查找真实下沉空间。'],[42,14,'三拱与北翼','对齐三拱、平台和两侧突出楼体，补石材分缝前先修体量。'],[48,61,'喷泉庭院','复用旧版喷头坐标与弧形铺装，先做雨后停喷状态。']],
+41:[[35,46,'西翼','核实北端进深及转折，恢复中部小塔与烟囱组。'],[60,44,'东翼','灰蓝板岩屋脊之间要看得到屋谷和烟囱。'],[67,45,'KCL 内院','玻璃顶与铺地按东侧相邻院落处理。'],[56,86,'南翼铜穹顶','保留肋骨与灯亭，补圆顶方基和内侧烟囱列。']],
+57:[[74,41,'深色远景带','约 1.77 km 的 CityLife 背景。分段检查过密、等高的屋顶。'],[92,36,'重复圆帽','R260 远景组约 1.9 km。先打断连续轮廓，降低远层对比。'],[33.6,34.3,'左上白塔','核对约 1.2 km 外的 175158240，保留真实高度，补屋冠和侧墙。'],[6,51,'亮白山墙','场景标注 Savoy Hotel。先核对实景，避免直接在盲墙上铺窗。'],[87,58,'长条楼带','按建筑核心筒和退台处理屋面与重复窗带。'],[65.6,83.3,'近景平台','命中铺地。核对端头、侧墙、台阶与高差，先别当作屋顶。'],[31,86,'浮桥与船','码头分出连接桥、系桩、护舷和水线，减弱重复。']],
+37:[[83,48,'旁侧白屋面','反光和过疏的设备抢走了教堂的注意力。']],
+54:[[50,42,'远景显露','检查移动拉远切到定机变焦时的屋顶相对位移。']],
+59:[[23,98,'收尾边界','末秒小船贴着画面底边，调整落幅避免长期截断。']]}
+let current=40,file=''
+function focusAt(x,y,t,desc,k){let box=$('detail');box.style.backgroundImage='url("'+file+'")';box.style.backgroundSize='320% auto';box.style.backgroundPosition=Math.min(100,Math.max(0,(x*3.2-50)/2.2))+'% '+Math.min(100,Math.max(0,(y*3.2-50)/2.2))+'%';$('title').textContent=t;$('point').textContent=desc;select('pins',k);[...$('stage').querySelectorAll('button')].forEach((v,i)=>v.classList.toggle('on',k===i))}
+function show(n){current=(n+60)%60;let s=pad(current);file='../after_rain_r261/frames/'+s+'s.png';$('original').href=$('scene').src=file;$('note').textContent=notes[current];$('time').textContent='00:'+s;$('pins').replaceChildren();$('stage').querySelectorAll('button').forEach(b=>b.remove());select('rail',current);select('jumper',jumps.indexOf(current))
+let pts=marks[current]||[];pts.forEach(([x,y,t,d],k)=>{let cb=()=>focusAt(x,y,t,d,k),b=button('stage',k+1,cb);b.style.left=x+'%';b.style.top=y+'%';b.title=t;button('pins',k+1,cb)});if(pts.length)$('pins').firstChild.click();else focusAt(50,50,'00:'+s+'　局部检查','',-1)}
+$('scene').onclick=e=>focusAt(100*e.offsetX/e.target.width,100*e.offsetY/e.target.height,'自选局部','',-1)
+let jumps=[37,38,40,41,54,57,59];jumps.forEach(n=>button('jumper','00:'+pad(n),()=>show(n)))
+notes.forEach((note,i)=>{let b=button('rail','',()=>{show(i);$('frames').scrollIntoView({block:'start'})});b.innerHTML='<img loading="lazy" alt="" src="../after_rain_r261/thumbs/'+pad(i)+'.jpg"><span>00:'+pad(i)+'</span>';b.title=note})
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1)
+document.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}})
+show(40)
+const chapters=[[0.2,"全院基准","按南穹顶、北三拱、两翼小塔与四角定位。中央白棚有坡顶与边墙，活动用途待核实。",41],[4.3,"西翼井槽","院边的阴影有浅色石边、折角和横向连接。沿入口开间切分井槽，做出侧壁与桥板厚度。",38],[8.1,"北部半圆井","中央有明显半圆形下沉区，两侧有短梯与长形开口。按 R136 和 R138 核坐标，独立处理更北的异常黑带。",40],[10.7,"东翼细部","边井被短桥切断，屋脊内侧可见玻璃斜顶、砖烟囱和成组陶管。按门洞位置建立跨越关系。",38],[14.4,"KCL 内院","右侧内院有数个狭长、两端收圆的蓝灰采光面和圆形开口。与东翼屋脊小玻璃顶分开建模。",41],[23.7,"侧墙与短桥","核对院内石立面、低层拱券、压顶、梯段与井槽的前后遮挡。保留真实深阴影。",40],[26.3,"东翼屋脊","院侧板岩长坡、内槽烟囱和分格玻璃顶、外侧坡面是三层结构。小塔和立面中心对位。",41],[28.4,"南翼与西翼","南翼内侧烟囱沿脊线分组排列，转角接西翼，北门三拱落在院落轴线上。",41]];
+function seekClip(k){let [t,name,why,f]=chapters[k],v=$('movieRef');v.pause();v.currentTime=t;$('cliptitle').textContent=name+'　/　录屏 '+t.toFixed(1)+' 秒';$('clipdesc').textContent=why;$('moviePic').href=$('still').src='../after_rain_r261/frames/'+pad(f)+'s.png';$('clipmeta').textContent='R261 第 '+f+' 秒　·　对应区域参考，非同一透视';select('cuts',k)}
+chapters.forEach(([t,name],k)=>button('cuts',t.toFixed(1)+'s '+name,()=>seekClip(k)))
+if($('movieRef').readyState)seekClip(2);else $('movieRef').addEventListener('loadedmetadata',()=>seekClip(2),{once:true})
+</script></html>
