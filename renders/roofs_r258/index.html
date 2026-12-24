@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Rain · 屋顶运镜</title>
+<style>
+*{box-sizing:border-box}body{color:#f0eae0;background:#131a1e;font:16px/1.55 "Microsoft YaHei UI",system-ui;margin:0}main{width:min(96%,1510px);margin:18px auto 44px}header,.bar,.links,.tools,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font:36px Georgia,serif;margin:0}h1 span{font:20px "Microsoft YaHei UI",sans-serif;color:#d5dddf}small,.sub{color:#a7b6bc;font-size:14px}a{color:#f3ca92;text-underline-offset:5px;text-decoration-thickness:1px}button{color:inherit;cursor:pointer;font:inherit;background:#1b282f;border:1px solid #465658;border-radius:6px;padding:5px 14px}button:hover,button:focus-visible{border-color:#efc79a}button[aria-pressed=true]{background:#e9c69b;color:#0d1c25}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:15px 0}nav button{text-align:left;padding:8px 12px}nav span{font:13px/1.6 Consolas,monospace;opacity:.78}#viewer{display:grid;place-items:center;background:#090e11;overflow:hidden;border-radius:5px}video{width:100%;max-height:66vh;aspect-ratio:16/9;display:block}video[hidden]{display:none}#viewer:fullscreen video{max-height:100vh}.tools{gap:10px;margin:10px 0 16px;justify-content:flex-start}.tools button{font-size:14px;min-width:54px;font-family:inherit}input{min-width:100px;flex:1;accent-color:#e6b37b}output{font:14px Consolas;color:#c8d3d8}h2{font-size:20px;margin:0}p{margin:6px 0 0;color:#d0d7d9}.foot{border-top:1px solid #324047;padding-top:14px;margin-top:20px;font-size:14px}.eyebrow{font:13px/1.7 Consolas,monospace;letter-spacing:.12em;color:#eac89f}.links{gap:20px}@media(max-width:770px){nav{grid-template-columns:1fr 1fr}h1{font-size:29px}nav button{font-size:14px}nav span{display:block}#full{display:none}#progress{order:5;flex-basis:100%}header .links{font-size:14px}}
+</style>
+<main><header><div><div class="eyebrow">R258　 /　00:15 – 00:20　 /　30 FPS</div><h1>After Rain　<span>屋顶运镜</span></h1></div><div class="links"><a href="Bridge_to_Temple.mp4">前后衔接 · 11 秒 ↗</a><a href="After_Rain_Roofs.mp4">完整预演 · 60 秒 ↗</a></div></header>
+<nav id="shots"></nav>
+<div id="viewer"></div>
+<div class="tools"><button id="toggle">播放</button><button id="prev" title="上一帧">−1 帧</button><button id="next" title="下一帧">+1 帧</button><input id="progress" type="range" min="0" max="149" step="1" value="0" aria-label="镜头帧"><output id="tc">00:15:00</output><button id="full">全屏</button></div>
+<div class="bar"><h2 id="title"></h2><div class="links"><small id="meta"></small><a id="mp4" href="Somerset.mp4">单独播放 ↗</a></div></div>
+<p id="desc"></p>
+<div class="foot"><small>按 1–4 同步切换，空格播放或暂停，左右方向键逐帧检查。短片循环播放，音乐保留在衔接版与完整预演里。</small><a href="../../versions/KCL_Riverfront_dotR258_RoofFlights.blend">Blender 相机工程 ↗</a></div>
+<p class="sub">三条新路线均由 Blender 实景相机逐帧渲染。快速预演关闭体积层和运动模糊。工程保留黄金时刻、体积云、运动模糊与 32 采样。原镜头取自早期预演，光照与版本存在差异。</p>
+</main>
+<script>
+const q=id=>document.getElementById(id)
+const data=[
+['穹顶绕行 · 主剪','SOMERSET HOUSE','Somerset.mp4','Somerset House · 肋纹穹顶','从高处靠近风向标，沿穹顶转过 61°，下降 21 米。金属肋条上的高光随视角移动，内院和窗列在后景展开。','1080p　·　43 mm　·　帧 1–150'],
+['烟囱与天窗','TEMPLE','Temple.mp4','Temple · Essex Street 一带','沿街区斜向推进。前景的红砖烟囱先掠过，后方天窗和坡顶依次显露。适合保留原先的俯拍感。','720p　·　44 mm　·　帧 151–300'],
+['尖塔横移','ROYAL COURTS','Courts.mp4','皇家法院 · 尖塔和玫瑰窗','从西向东横移，利用近处的尖塔和后方山墙之间的视差，让石雕窗花逐渐显露。下一镜也会看到皇家法院。','720p　·　38 mm　·　帧 301–450'],
+['原片俯拍','STRAND','../after_rain/work/s0450.mp4','原片 · Strand 街区','旧版相机位置较高，平屋顶占据前景。切换到任一新镜头可对比同一剪辑时刻。','720p　·　旧版预演']]
+let active=0,clips=[],buttons=[],playing=false
+function tick(){
+ const n=Math.min(149,Math.floor(clips[active].currentTime*30+.001))
+ q('progress').value=n;q('tc').textContent='00:'+(15+Math.floor(n/30))+':'+String(n%30).padStart(2,'0')
+ requestAnimationFrame(tick)
+}
+function play(flag){playing=flag;const v=clips[active];if(flag)v.play().catch(()=>{if(v===clips[active])play(false)});else v.pause();q('toggle').textContent=flag?'暂停':'播放'}
+function show(i){const prev=clips[active],pos=prev.currentTime;prev.pause();prev.hidden=true;active=i;const v=clips[i];v.hidden=false;v.currentTime=pos;play(playing);buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const k=data[i];q('title').textContent=k[3];q('desc').textContent=k[4];q('meta').textContent=k[5];q('mp4').href=k[2]}
+data.forEach((x,i)=>{const v=document.createElement('video');v.src=x[2];v.preload='auto';v.hidden=true;v.muted=true;v.loop=true;v.playsInline=true;v.onclick=()=>play(!playing);q('viewer').append(v);clips.push(v);const b=document.createElement('button');b.innerHTML='<span>0'+(i+1)+'　'+x[1]+'</span><br>'+x[0];b.onclick=()=>show(i);q('shots').append(b);buttons.push(b)})
+function seek(n){play(false);clips[active].currentTime=(Math.min(149,Math.max(0,n))+.05)/30}
+q('prev').onclick=()=>seek(+q('progress').value-1);q('next').onclick=()=>seek(+q('progress').value+1);q('progress').oninput=e=>seek(+e.target.value);q('toggle').onclick=()=>play(!playing);q('full').onclick=()=>q('viewer').requestFullscreen()
+window.onkeydown=e=>{if(e.ctrlKey||e.altKey||e.metaKey)return;if('1234'.split('').includes(e.key))show(+e.key-1);else if(e.key===' '){e.preventDefault();play(!playing)}else if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(+q('progress').value+(e.key==='ArrowLeft'?-1:1))}}
+show(0);tick();play(true)
+</script></html>

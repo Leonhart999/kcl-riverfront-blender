@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After Rain · KCL R258</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:20px 2.5vw 40px;background:#101719;color:#f3efe5;font:16px/1.6 "Microsoft YaHei",system-ui;max-width:1990px}header,.line,nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}nav{justify-content:flex-start;margin:16px 0 12px}h1,p,h2{margin:0}h1{font:36px/1.25 Georgia,serif;letter-spacing:.03em}h2{font-size:21px}small,footer,p{color:#afbfbe;font-size:14px}.gold{color:#f4c38c;letter-spacing:.08em;font:14px/1.6 Consolas,monospace}a{color:#ffd899;text-underline-offset:4px}button{font:inherit;font-size:15px;cursor:pointer;background:#1c282b;color:#d3dedc;border:1px solid #3c4e51;padding:6px 14px;border-radius:6px}button:hover{border-color:#efc595}button[aria-pressed=true]{background:#ebc28e;border-color:#ebc28e;color:#122123}#window{overflow:auto;max-height:83vh;margin:12px auto;background:#071013}#stage{position:relative;max-width:100%;width:min(100%,125vh);aspect-ratio:16/9;margin:auto;isolation:isolate}#stage.drag{cursor:ew-resize;touch-action:pan-y}#stage img{width:100%;display:block;position:absolute;inset:0;user-select:none;pointer-events:none}#stage.full{width:1920px;max-width:none}#bar{position:absolute;inset:0 auto 0 50%;width:2px;background:white;box-shadow:0 0 6px #172325}#bar:after{content:"↔";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:#172325;border:2px solid white;border-radius:50%;font-size:18px;padding:2px 7px}#slide{accent-color:#efc595;width:min(440px,63vw)}#compare{display:flex;align-items:center;gap:14px;justify-content:center;font:15px Consolas;color:#f4d7af;margin:10px 0 14px}#stage img[hidden],[hidden]{display:none!important}footer{margin-top:22px;border-top:1px solid #2d4043;padding-top:16px}#tools{display:flex;align-items:center;gap:12px}section{padding:10px 0}.dot{color:#7fd6bd}#hint{max-width:65em}#list{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px}#list button{text-align:left;padding:5px;border-radius:3px;font-size:13px}#list img{display:block;width:100%;margin-bottom:3px}#list span{padding:5px}.label{font-family:Consolas;font-size:13px;letter-spacing:.1em}@media(max-width:720px){body{padding:14px}nav{gap:5px}button{font-size:14px;padding:6px 9px}h1{font-size:27px}#tools{gap:8px}#list{grid-template-columns:1fr 1fr}#slide{width:48vw}}
+</style>
+<header><div><div class="gold">KING’S COLLEGE LONDON　 /　R258</div><h1>After Rain</h1></div><div><div class="label"><span class="dot">●</span>　COLAB T4　 /　CYCLES</div><small>1920 × 1080　·　32 采样　·　黄金时刻</small></div></header>
+<nav id="tabs" aria-label="机位"></nav>
+<div class="line"><h2 id="title"></h2><div id="tools"><button id="swap">对比 R257</button><button id="size">原始尺寸</button><a id="open" target="_blank">打开 PNG ↗</a></div></div>
+<div id="window"><div id="stage"><img id="new" alt="R258"><img id="old" hidden alt="R257"><i id="bar" hidden></i></div></div>
+<div id="compare" hidden>R257 <input id="slide" type="range" min="0" max="100" value="50" aria-label="对比位置"> R258</div>
+<div class="line"><p id="hint"></p><small id="frame"></small></div><div id="list"></div>
+<footer><div>街景和滨河可拖动分界线对照同机位原图。方向键切换镜头。</div><div><a href="../after_rain/road_review/index.html">原片问题标注</a>　<a href="../../logs/roads258.csv">路面检测</a>　<a href="../../logs/vehicles258.csv">车辆检测</a></div></footer>
+<script>
+const keys=[
+["Strand 街景","Strand · Surrey Street 转弯","5_32_0.5","检查近处弧形路缘、车道分界和远处的公交回环。",true],
+["路口俯拍","Strand · Aldwych 与 Arundel Street","1_32_0.8","沿东西向车道向教堂岛看，检查两条引道和原先中断的路段。",false],
+["滨河立面","Victoria Embankment · 滨河立面","13_32_0.5","对照步道、车辆和安全岛的位置，查看沿河车流。",true],
+["教堂近景","St Clement Danes · 教堂岛","5_32_0.83","沿 Strand 向东推进，检查铺装、材质交接和教堂周边的车行边界。",false],
+["桥面","Waterloo Bridge · 进城方向","4_32_0.32","查看双向车流、桥边步道和桥面反射。",false]];
+const el=id=>document.getElementById(id),src=k=>'R258_'+k[2]+'.png',stage=el('stage'),slide=el('slide');
+let active=0,compare=false,drag=false;
+function draw(){const x=+slide.value;el('bar').style.left=x+'%';el('old').style.clipPath='inset(0 '+(100-x)+'% 0 0)'}
+function mode(v){compare=v;for(const id of ['old','bar','compare'])el(id).hidden=!v;el('swap').setAttribute('aria-pressed',v);el('swap').textContent=v?'只看 R258':'对比 R257';stage.classList.toggle('drag',v);draw()}
+function show(i){active=(i+5)%5;let k=keys[active];el('new').src=src(k);el('new').alt=k[1];el('title').textContent=k[1];el('hint').textContent=k[3];el('open').href=src(k);el('frame').textContent='GoldenKeys 工程 · 第 '+(active*3+2)+' 帧';el('swap').hidden=!k[4];if(k[4])el('old').src='../colab_t4_r257/golden/gold_'+k[2]+'.png';mode(false);for(let id of ['tabs','list'])[...el(id).children].forEach((e,j)=>e.setAttribute('aria-pressed',j===active));el('window').scrollTo(0,0)}
+keys.forEach((k,i)=>{for(let id of ['tabs','list']){const b=document.createElement('button');b.onclick=()=>{show(i);if(id==='list')el('tabs').scrollIntoView()};b.innerHTML=(id==='list'?'<img alt="" src="'+src(k)+'">':'')+'<span>0'+(i+1)+'　'+k[0]+'</span>';el(id).appendChild(b)}});
+el('size').onclick=()=>{let f=stage.classList.toggle('full');el('size').textContent=f?'适应窗口':'原始尺寸';if(f){el('window').scrollLeft=(1920-el('window').clientWidth)/2;el('window').scrollTop=(1080-el('window').clientHeight)/2}};
+el('swap').onclick=()=>mode(!compare);slide.oninput=draw;
+function move(e){if(!compare||!drag)return;const r=stage.getBoundingClientRect();slide.value=(e.clientX-r.x)/r.width*100;draw()}
+stage.onpointerdown=e=>{if(compare){drag=true;stage.setPointerCapture(e.pointerId);move(e)}};stage.onpointermove=move;stage.onlostpointercapture=()=>drag=false;
+window.onkeydown=e=>{if(e.target===slide)return;if(e.key==='ArrowRight')show(active+1);if(e.key==='ArrowLeft')show(active-1)};show(0);
+</script></html>

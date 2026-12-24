@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Rain · KCL 影像方案</title>
+<style>
+*{box-sizing:border-box}body{background:#111919;color:#ece9df;font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;margin:0}main{max-width:1460px;margin:auto;padding:32px 4vw 68px}
+header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}header,footer{color:#cbb690;border-block-end:1px solid #54605c;padding-bottom:15px;font-size:12px;letter-spacing:.14em}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(56px,7.2vw,112px)/1.2 Georgia,serif;letter-spacing:-.055em;margin:20px 0 4px}h1 em{font-weight:400;color:#dfb77c}
+a{color:#f4d39f;text-decoration:none;border-bottom:1px solid #886e49}a:hover{color:white}nav{justify-content:flex-start;gap:10px 26px;font-size:14px;margin:18px 0 26px}
+.intro{color:#c3cec9;font-size:17px;max-width:56em}
+.cut{display:grid;grid-template-columns:minmax(0,1fr) 318px;gap:32px}video{width:100%;display:block;background:#000}
+h2{font-size:22px;font-weight:500}h3{font-size:17px;color:#f2d2a4;font-weight:500}p{color:#c1c8c1}button{font:inherit;background:none;color:#d6ddd9;border:0;cursor:pointer;text-align:left}
+#list button{border-top:1px solid #35413f;padding:13px 6px;width:100%;display:flex;align-items:center;gap:14px;font-size:15px}
+#list button:hover,#list button.on{background:#253533;color:#ffd8a4}b,time{font:normal 13px/1.4 Consolas,monospace;color:#d6ae74}
+#note{border-left:2px solid #c19157;margin-top:17px;padding:0 0 0 16px;min-height:88px}
+#note p{font-size:15px;margin-top:5px}
+section{border-top:1px solid #4c5854;margin-top:32px;padding-top:24px}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.facts p{font-size:15px;margin:8px 0 0}
+small{display:block;color:#aebdb4;font-size:13px;margin:16px 0}aside h2{margin-bottom:12px}
+.tail{display:grid;grid-template-columns:minmax(136px,220px) 1fr;gap:32px;align-items:center}.tail p{margin:8px 0 22px;max-width:54em}
+footer{margin-top:32px;border:none;letter-spacing:.06em}
+@media(max-width:940px){.cut,.facts{grid-template-columns:1fr;gap:18px}#list{display:grid;grid-template-columns:1fr 1fr}#list button{font-size:13px;gap:6px}.tail{grid-template-columns:1fr}.tail video{max-width:250px}main{padding:21px 5vw}h2{font-size:20px}header{letter-spacing:.06em}}
+</style></head>
+<body><main>
+<header><span>KING’S COLLEGE LONDON　 /　 THE STRAND</span><span>BLENDER　·　60″ + 15″</span></header>
+<h1>After <em>Rain</em></h1>
+<p class="intro">雨后的伦敦，阳光沿着河岸扫过石拱。飞进街区，城市褪成一座白色模型。镜头在教堂前停住，玻璃、石材、路面的倒影和云影依次回来。</p>
+<nav><a href="After_Rain_Preview.mp4">横版预演 60 秒</a><a href="After_Rain_Vertical.mp4">竖版预演 15 秒</a><a href="Cover.jpg">横版封面</a><a href="edit.csv">剪辑帧表</a><a href="../colab_t4_r257/golden/compare.html">完整光照对比</a></nav>
+<div class="cut"><div><video id="film" controls playsinline preload="metadata" poster="Cover.jpg" src="After_Rain_Preview.mp4"></video>
+<div id="note" aria-live="polite"><h3>河岸立面</h3><p>开场直接展示建模成果。白模沿窗列逐渐变为雨后实景质感，第二秒再显片名。</p></div>
+<small>本页用于定剪。横版 1280 × 720，30 fps。部分运动素材来自 12 fps 旧版样片，帧率、灯光和远景细节待统一。选右侧镜头可直接跳看。</small>
+</div><aside><h2>分镜与剪辑</h2><div id="list"></div></aside></div>
+<section class="facts"><div><h3>画面与声音</h3><p>横版保留建筑的横向尺度。用桥面、钟楼和拱廊串起镜头，切换机位时直接切。只在讲建模时用同机位擦拭。原创预演音乐为 96 BPM，每 2.5 秒一小节。街景变白时抽掉鼓点，暖光回来时让旋律重新展开。保留无旁白版。</p></div>
+<div><h3>正式输出</h3><p>统一采用 R257、Blender 4.3.2、Cycles、32 采样和降噪。运行 setup_golden_hour() 后再逐帧渲染，保留三层云、低角度日光、体积光与合成。以 1920 × 1080、30 fps、16 位 PNG 作为母版，合成 H.264、Rec.709、48 kHz AAC 的发布文件。</p></div>
+<div><h3>Colab 时间预算</h3><p>全片 1,800 帧。按这版剪辑，约 1,125 帧需要逐帧完整光照，余下用白模、同机位静帧和片名。T4 样帧 92.76–106.18 秒，推算约 29–33 GPU 小时。全部逐帧完整光照约 46–53 小时。均未计启动、白模、上传下载、重试和排队。</p></div></section>
+<section class="tail">
+<video controls playsinline preload="metadata" src="After_Rain_Vertical.mp4"></video>
+<div><h2>竖版先让人看懂建模，横版再让人逛完街区</h2>
+<p>15 秒竖版可用于 Shorts、Reels 或抖音。把教堂保留在中线，先让观众看到成品，再用街道白模前进、材质铺开和阳光出现解释制作过程。正式版按 9∶16 重排镜头，避免裁掉塔尖和主立面。横版适合 YouTube、B 站和作品集。</p>
+<h3>发布标题</h3><p>雨后的伦敦｜我用 Blender 重建了 KCL 和泰晤士河岸<br>After Rain · King’s College London and the Thames in Blender</p>
+<h3>简介草案</h3><p>我想把一场雨过后的伦敦留在 Blender 里。从滑铁卢桥向北看，阳光掠过河岸的石拱，路面还映着云。片中同一条街出现了三次，分别展示白模、材质和完整光照。这是个人建筑可视化作品，部分远景与街道细节经过概化。</p>
+</div></section>
+<section><h2>开渲前先验 3 段</h2><p>河岸横移、白模转彩色、镜头掠过教堂各试 15 帧。连续播放检查细窗闪烁、反光噪点、云层稳定性和近景穿模。检查 Linux 环境缺少 times.ttf 的文字对象。先解决局部问题，再定是否增加个别镜头采样。静帧对比不能代替这一轮检查。</p>
+<small>按机位拆成约 90 帧一批。每批保存到持久存储，核实帧数和文件可读性，记录断点。正常收工前确认本地有副本，再释放专用运行时。明暗变化靠剪辑控制，源镜头不烘焙黑场。</small></section>
+<footer><span>AFTER RAIN　/　PREVIS 01</span><span>R257　·　STRAND CAMPUS　·　LONDON</span></footer>
+</main><script>
+const data=[
+[0,'白模见光','13 · 河岸立面','第一秒从建筑几何切入。白模沿窗列变为雨后石材，第二秒再显片名。正式版复用 R257 同机位 32 采样图。'],
+[150,'贴水看河岸','03 · 泰晤士河','把视线从拱廊引到倒影。正式版缩短低模驳船占据前景的时长，向河岸调转落幅。'],
+[300,'沿桥进入街区','04 · 滑铁卢桥','顺着桥面的消失点向前推，再抬升越过檐口。检查外围浅色体块和桥面反光。'],
+[450,'街区尺度','01 → 12 · 俯拍与 Temple 屋脊','从俯视路网切到红砖烟囱，保持运动方向。正式版避开大块素屋面，保留屋脊和街道的高差。'],
+[712,'穿进白模','05 · Strand','113 帧白模推进由 R257 实际渲染。绕过教堂后减速停稳，停在与后两层完全相同的机位。'],
+[825,'材质与光照','05 · 同机位三层对比','先擦入有材质的基础光照，再加上云层、空气散射和金色阳光。以湿路面、窗户和尖塔作为视觉锚点。'],
+[975,'街道回到城市','05 → 06 → 02 · 教堂与庭院','由街道向前滑行，切到屋顶和庭院。正式版重调 06 的转弯半径，避免裁掉尖塔，02 缩短空地停留。'],
+[1238,'人的视角','Victoria Embankment · 河岸步道','用路灯与树枝做前景，放慢呼吸。预演采用 R255a2 的 50 mm 步道静帧，正式版在 R257 重建同角度。'],
+[1350,'沿河横移','13 · 回到开场立面','此处让观众看完整的临河立面。保持水平运动，避免车辆和桥栏遮挡拱廊。'],
+[1500,'全景拉远','14 · 城市与河流','从建筑扩展到整个街区，留出天际线，让河流重新进入画面。正式版在落幅前减速。'],
+[1650,'片尾落款','14 · 最后一帧','旧预演用 Cinema V9 全景作停格。正式版直接延用上一镜的落幅，叠加作品名和 Blender 制作说明，音乐自然尾收。']]
+const film=document.getElementById('film'),list=document.getElementById('list'),note=document.getElementById('note')
+let idx=-1
+const tc=n=>[Math.floor(n/1800),Math.floor(n/30)%60,n%30].map(k=>String(k).padStart(2,'0')).join(':')
+function show(i){if(idx===i)return;idx=i;Array.from(list.children).forEach((b,j)=>b.classList.toggle('on',i===j));note.innerHTML='<h3>'+data[i][2]+'</h3><p>'+data[i][3]+'</p>'}
+data.forEach(([n,t],i)=>{let b=document.createElement('button');b.innerHTML='<time>'+tc(n)+'</time>'+t;b.onclick=()=>{film.currentTime=n/30;show(i);film.play()};list.appendChild(b)})
+film.ontimeupdate=()=>show(data.reduce((j,a,k)=>a[0]<=film.currentTime*30+.01?k:j,0))
+show(0)
+</script></body></html>
