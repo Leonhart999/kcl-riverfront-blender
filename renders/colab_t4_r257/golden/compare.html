@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KCL · R257 光照对比</title>
+<style>body{margin:3vw auto;background:#13171a;color:#f8f5eb;font:16px/1.6 system-ui;width:94vw;max-width:1920px}h1{font-size:clamp(22px,3vw,36px);margin:0}p{color:#c5c9c7}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}select,button{font:inherit;color:inherit;background:#252d31;padding:7px;border:1px solid #667174;border-radius:6px}main{position:relative;margin:14px 0;cursor:ew-resize;touch-action:none}img{display:block;width:100%}#a{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}i{position:absolute;top:0;height:100%;width:2px;background:#fff;left:50%;box-shadow:0 0 6px #222}input{width:100%;accent-color:#efb974}section{overflow:auto}section.full main{width:1920px}</style>
+<h1>KCL · 黄金时刻</h1><p>Blender 4.3.2　/　Cycles OptiX　/　1920 × 1080　/　16 位 PNG</p>
+<header><select id="shot" aria-label="机位"><option value="13">13　KCL 河岸</option><option value="5">05　Strand 街景</option><option value="14">14　全景</option></select><label>左侧 <select id="L"></select></label><button id="zoom">查看原尺寸</button><label>右侧 <select id="R"></select></label></header>
+<section><main><img id="b" alt="右侧样张"><img id="a" alt="左侧样张"><i></i></main></section>
+<input aria-label="分割位置" type="range" min="0" max="100" value="50" step=".1">
+<p>拖动画面或滑块比较同一帧。左右两边都可以切换为旧版 Cinema V9 参考图。参考图会缩放至同一画幅。</p>
+<script>
+const find=s=>document.querySelector(s),bar=find('input'),view=find('main')
+function setup(){
+const s=find('#shot').value
+const ref={13:'13_Reveal_KCL_Riverfront',5:'05_Flyover_Strand_Corridor',14:'14_PullBack_Grand_Sunset'}[s]
+const opts=[['基础光照 · 32','../test_'+s+'_32_0.5.png'],['黄金时刻 · 32','gold_'+s+'_32_0.5.png'],['Cinema V9 参考','../../golden_shots_pack/cinema_v9/keyframes/'+ref+'_mid.png']]
+if(s==='13')opts.push(['黄金时刻 · 64','gold_13_64_0.5.png'])
+for(const [id,pic,v] of [['#L','#a',0],['#R','#b',1]]){let el=find(id);el.replaceChildren();opts.forEach(([n,f])=>el.add(new Option(n,f)));el.selectedIndex=v;el.onchange=()=>find(pic).src=el.value;el.onchange()}
+}
+setup();find("#shot").onchange=setup
+bar.oninput=()=>{find('#a').style.clipPath='inset(0 '+(100-bar.value)+'% 0 0)';find('i').style.left=bar.value+'%'}
+function drag(e){let r=view.getBoundingClientRect();bar.value=100*(e.clientX-r.left)/r.width;bar.oninput()}
+view.onpointerdown=e=>{view.setPointerCapture(e.pointerId);drag(e)};view.onpointermove=e=>{if(view.hasPointerCapture(e.pointerId))drag(e)};view.ondragstart=()=>false
+find('#zoom').onclick=e=>e.target.textContent=find('section').classList.toggle('full')?'适应窗口':'查看原尺寸'
+</script></html>
