@@ -1,0 +1,37 @@
+{
+  "roof_slates_02": {
+    "Diffuse": "roof_slates_02_diff_2k.jpg",
+    "nor_gl": "roof_slates_02_nor_gl_2k.jpg",
+    "Rough": "roof_slates_02_rough_2k.jpg"
+  },
+  "roof_slates_03": {
+    "Diffuse": "roof_slates_03_diff_2k.jpg",
+    "nor_gl": "roof_slates_03_nor_gl_2k.jpg",
+    "Rough": "roof_slates_03_rough_2k.jpg"
+  },
+  "brick_wall_02": {
+    "Diffuse": "brick_wall_02_diff_2k.jpg",
+    "nor_gl": "brick_wall_02_nor_gl_2k.jpg",
+    "Rough": "brick_wall_02_rough_2k.jpg"
+  },
+  "metal_plate_02": {
+    "Diffuse": "metal_plate_02_diff_2k.jpg",
+    "nor_gl": "metal_plate_02_nor_gl_2k.jpg",
+    "Rough": "metal_plate_02_rough_2k.jpg"
+  },
+  "concrete_floor_worn_001": {
+    "Diffuse": "concrete_floor_worn_001_diff_1k.jpg",
+    "nor_gl": "concrete_floor_worn_001_nor_gl_1k.jpg",
+    "Rough": "concrete_floor_worn_001_rough_1k.jpg"
+  },
+  "asphalt_03": {
+    "Diffuse": "asphalt_03_diff_1k.jpg",
+    "nor_gl": "asphalt_03_nor_gl_1k.jpg",
+    "Rough": "asphalt_03_rough_1k.jpg"
+  },
+  "brick_4": {
+    "Diffuse": "brick_4_diff_1k.jpg",
+    "nor_gl": "brick_4_nor_gl_1k.jpg",
+    "Rough": "brick_4_rough_1k.jpg"
+  }
+}

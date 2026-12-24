@@ -1,0 +1,15 @@
+﻿in_30,out_exclusive_30,shot,source,src_in,src_out_exclusive
+0,150,Facade,pass_13,0,0
+150,300,The Thames,3,5,65
+300,450,Waterloo Bridge,4,5,65
+450,600,Essex Street roofs,Temple_R259b.mp4,0,150
+600,712,Temple to Courts,To_Courts.mp4,0,112
+712,825,Strand approach,clay_05,0,113
+825,975,Light study,pass_05,0,0
+975,1050,Strand,5,37,67
+1050,1125,Church roof,6,38,68
+1125,1238,Somerset House,2,21,66
+1238,1350,Embankment,R255a2_02,0,0
+1350,1500,Riverfront,13,6,66
+1500,1650,Pullback,14,6,66
+1650,1800,End title,V9_14_end,0,0

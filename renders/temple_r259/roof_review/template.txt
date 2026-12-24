@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KCL · R259c 屋顶审片</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#14181b;color:#eae9e4;font-family:'Microsoft YaHei UI',sans-serif;max-width:1770px;padding:24px 3vw}header,footer,.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}h1{font-size:24px;margin:6px 0 16px}small,footer,.muted{font-size:13px;color:#b9bcc2}button,a{font:inherit;color:inherit;background:#272e33;border:1px solid #394047;padding:8px 12px;border-radius:5px;cursor:pointer;text-decoration:none}button:hover,button.active{background:#473624;color:#ffcf91;border-color:#e6ad64}main{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(340px,1fr);gap:24px;margin-top:12px}#scene{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}#scene img{display:block;width:100%}#region{position:absolute;border:2px solid #ffbe68;box-shadow:0 0 0 1px #563d21,0 0 0 2000px #0b0b0b55;pointer-events:none}#zoom{position:relative;overflow:hidden;background:#090b0c;aspect-ratio:2.55;margin-top:12px}#zoom img{position:absolute}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:20px}nav button{font-size:14px}h2{font-size:21px;line-height:1.45;margin:8px 0}h3{font-size:14px;color:#ffbf74;margin:20px 0 5px}p{font-size:15px;line-height:1.75;margin:4px 0 8px}#obj{font-size:14px;color:#bbc1c6}.bar{margin-top:12px;font-size:13px}footer{border-top:1px solid #3a4045;margin-top:24px;padding:16px 0;line-height:1.8}#tag{color:#ffc380}#scene{cursor:zoom-in}@media(max-width:930px){main{display:block}aside{margin-top:24px}nav{grid-template-columns:repeat(3,1fr)}}
+</style>
+<header><div><small>KCL　 /　 TEMPLE → ROYAL COURTS　 /　 R259c</small><h1>法院周边屋顶 · 成片检查</h1></div><a href="../Temple_Flight_R259c_Mac_T4_1080p30.mp4">打开成片 ↗</a></header>
+<main><section><div id="scene"><img id="frame" alt="成片关键帧"><div id="region"></div></div><div class="bar"><span id="tc"></span><button id="hide">隐藏标记</button><button id="prev">← 上一处</button><button id="next">下一处 →</button></div><h3>选区放大</h3><div id="zoom"><img id="closeup" alt="屋顶局部放大"></div></section>
+<aside><nav id="nav"></nav><small id="tag"></small><h2 id="name"></h2><p id="issue"></p><h3>模型定位</h3><p id="obj"></p><h3>建议调整</h3><p id="fix"></p></aside></main>
+<footer>法院段为 5.00–8.73 秒，帧号从 0 开始。选区基于成片截图，模型定位来自打包工程应用法院补丁后的相机射线取样。<br>用键盘左右键切换问题，点画面可隐藏标记。镜头与材质调整均为建议，工程与成片保持原样。</footer>
+<script>
+const data=__data__,images=__images__,labels=['后排山墙','浅灰坡顶','远景街区','机房遮挡','左翼小塔','机房收口','天窗烟囱','锥形塔帽','跨镜平顶'],el=id=>document.getElementById(id)
+let pos=0;const buttons=labels.map((s,i)=>{let b=document.createElement('button');b.textContent=(i+1)+'  '+s;b.onclick=()=>show(i);el('nav').appendChild(b);return b})
+function show(i){pos=(i+data.length)%data.length;buttons.forEach((b,k)=>b.classList.toggle('active',k===pos))
+ const [f,x,y,w,h,tag,name,issue,obj,fix,t]=data[pos];el('frame').src=el('closeup').src=images[f]
+ Object.assign(el('region').style,{display:'block',left:x/19.2+'%',top:y/10.8+'%',width:w/19.2+'%',height:h/10.8+'%'})
+ const width=Math.min(1920,Math.max(w*1.12,h*2.55*1.1,425)),height=width/2.55
+ const a=Math.max(0,Math.min(x+w/2-width/2,1920-width)),b=Math.max(0,Math.min(y+h/2-height/2,1080-height))
+ Object.assign(el('closeup').style,{width:192000/width+'%',left:-100*a/width+'%',top:-100*b/height+'%'})
+ for(let [id,v] of Object.entries({tag:tag+'　·　'+t+' 秒',name,issue,obj,fix,tc:'第 '+f+' 帧　/　'+(f/30).toFixed(2)+' 秒',hide:'隐藏标记'}))el(id).textContent=v}
+el('prev').onclick=()=>show(pos-1);el('next').onclick=()=>show(pos+1)
+el('hide').onclick=el('scene').onclick=()=>{let on=el('region').style.display==='none';el('region').style.display=on?'block':'none';el('hide').textContent=on?'隐藏标记':'显示标记'}
+document.onkeydown=e=>{if(e.key==='ArrowLeft')show(pos-1);if(e.key==='ArrowRight')show(pos+1)};show(0)
+</script></html>

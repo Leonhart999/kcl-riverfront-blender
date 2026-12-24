@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Temple · R259b | After Rain</title>
+<style>
+*{box-sizing:border-box}body{background:#10191f;color:#f4eadd;font:16px/1.6 "Microsoft YaHei UI","Microsoft YaHei",system-ui;margin:0}main{width:min(94%,1536px);margin:22px auto 54px}h1{font:34px/1.3 Georgia;margin:0}h2{font-size:20px;margin:0}header,.row,.links,nav,.transport{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.links{gap:18px}a{color:#efba85;text-underline-offset:4px}small,p{color:#a8bcc3;font-size:14px}p{margin:7px 0 18px}button{font:inherit;font-size:14px;color:inherit;background:#17262e;border:1px solid #42585f;border-radius:6px;padding:6px 13px;cursor:pointer}button:hover,button:focus-visible{border-color:#ffcb8d}button[aria-pressed=true]{background:#ebbc8d;border-color:#ebbc8d;color:#112129}.over{font:14px/1.7 Consolas;letter-spacing:.13em;color:#c0c9c7}nav{justify-content:flex-start;margin:16px 0 10px}#film{position:relative;aspect-ratio:16/9;width:min(100%,122vh);margin:auto;isolation:isolate;touch-action:pan-y;cursor:ew-resize;background:#091218}video,#divider{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#divider{background:white;width:2px;box-shadow:0 0 5px black}#divider:after{content:"↔";display:grid;place-items:center;position:absolute;left:-17px;top:48%;width:33px;height:33px;color:#fff;background:#151f25;border:2px solid;border-radius:50%}#film b{position:absolute;top:10px;left:12px;background:#0f191ece;padding:3px 10px;font-size:13px;border-radius:4px}#film b:last-child{left:auto;right:12px}.transport{margin:12px 0;gap:8px}input{accent-color:#f4c58e;min-width:70px;flex:1}output{font:14px Consolas}section{border-top:1px solid #354953;padding-top:20px;margin-top:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}.grid img{display:block;width:100%;aspect-ratio:16/9;margin-bottom:8px}figure{margin:0}.grid a{text-decoration:none}.grid small{display:block}.note{margin-top:16px}#film:fullscreen{width:100%;margin:auto;aspect-ratio:16/9}#film:fullscreen video{object-fit:contain}#film[hidden],[hidden]{display:none!important}
+@media(max-width:735px){.grid{grid-template-columns:1fr}.links{font-size:14px}button{padding:5px 9px}h1{font-size:28px}#film b{font-size:11px}#time{order:10;flex-basis:100%}#full{display:none}}
+</style>
+<main><header><div><div class="over">KCL RIVERFRONT　/　AFTER RAIN</div><h1>Temple · Essex Street</h1></div><div class="links"><a href="Temple_R259b.mp4">单镜头 · 5 秒</a><a href="Temple_Flight.mp4">带音乐 · 8.73 秒</a><a href="After_Rain_Temple.mp4">完整预演 · 60 秒</a></div></header>
+<nav><button id="newbtn">R259b 石板瓦</button><button id="ab">左右对比</button><button id="oldbtn">R259 金属立缝</button><button id="match">定位截图帧</button><small>原相机轨迹　/　30 fps　/　150 帧</small></nav>
+<div id="film"><video id="fresh" playsinline loop muted preload="auto" src="Temple_R259b.mp4"></video><video id="old" playsinline loop muted preload="auto" src="Temple_R259.mp4"></video><i id="divider"></i><b id="lbl">R259</b><b id="rbl">R259b</b></div>
+<div class="transport"><button id="play">暂停</button><button id="back">−1 帧</button><button id="next">+1 帧</button><input id="time" type="range" min="0" max="149" value="0" aria-label="画面帧"><output id="tc">001 / 150</output><button id="full">全屏</button></div>
+<p>拖动画面中的白线对比屋顶。空格暂停，左右方向键逐帧查看。点击「定位截图帧」可查看最后一帧。拖过前景的陶土烟囱，比较两侧屋脊、瓦片排布和天窗高度。</p>
+<section><div class="row"><h2>完整光照样图</h2><small>本机 RTX 4090 Laptop　·　Cycles OptiX　·　1920 × 1080　·　32 采样</small></div>
+<div class="grid">
+<figure><a href="full_b/000.png"><img src="full_b/000.png" alt="Temple 第一帧">01　入镜 ↗</a><small>背光下的烟囱与天窗</small></figure>
+<figure><a href="full_b/075.png"><img src="full_b/075.png" alt="Temple 中间帧">02　街区中段 ↗</a><small>露出砖缝的烟囱和坡面石板瓦</small></figure>
+<figure><a href="full_b/149.png"><img src="full_b/149.png" alt="Temple 最后一帧">03　落幅 ↗</a><small>四坡顶与后排防水层，和截图同机位</small></figure></div>
+<p>连续片段用 720p 快速预演，关闭了体积层和运动模糊，曝光略作调整。三张样图用完整光照渲染，保留云层和运动模糊。对比区左右两版均使用预演光照。</p></section>
+<section><div class="row"><h2>模型与材质</h2><a href="../../versions/KCL_Riverfront_dotR259b_Temple.blend">打开 R259b 工程 ↗</a></div><p>主镜头在 Blender 时间轴第 151–300 帧，法院方向的续镜在第 451–562 帧。纹理已打包到工程内。改动依据原模型的体量和相机可见范围，补充构件为视觉设计，未经逐栋现场核实。</p><a href="sources.md">查看纹理来源和使用说明</a></section>
+</main>
+<script>
+const el=i=>document.getElementById(i),a=el('fresh'),b=el('old'),film=el('film'),seek=el('time');let split=50,playing=false,drag=false;
+function mode(n){split=Math.min(100,Math.max(0,n));b.style.clipPath='inset(0 '+(100-split)+'% 0 0)';el('divider').style.left=split+'%';el('divider').hidden=split===0||split===100;el('lbl').hidden=split<18;el('rbl').hidden=split>82;[split===0,split>0&&split<100,split===100].forEach((v,i)=>[el('newbtn'),el('ab'),el('oldbtn')][i].setAttribute('aria-pressed',v))}
+function play(v){playing=v;if(v){b.currentTime=a.currentTime;Promise.all([a.play(),b.play()]).catch(()=>{if(playing)play(false)})}else{a.pause();b.pause();if(b.readyState)b.currentTime=a.currentTime}el('play').textContent=v?'暂停':'播放'}
+function tick(){let f=Math.min(149,Math.floor(30*a.currentTime+.0005));if(playing&&!b.seeking&&!a.seeking&&Math.abs(a.currentTime-b.currentTime)>.029)b.currentTime=a.currentTime;seek.value=f;el('tc').textContent=String(f+1).padStart(3,'0')+' / 150';requestAnimationFrame(tick)}
+function jump(k){play(false);a.currentTime=b.currentTime=(Math.max(0,Math.min(k,149))+.1)/30}
+el('play').onclick=()=>play(!playing);seek.oninput=e=>jump(+e.target.value);el('next').onclick=()=>jump(+seek.value+1);el('back').onclick=()=>jump(+seek.value-1);el('newbtn').onclick=()=>mode(0);el('oldbtn').onclick=()=>mode(100);el('ab').onclick=()=>mode(50);el('full').onclick=()=>film.requestFullscreen()
+function move(e){if(!drag)return;let r=film.getBoundingClientRect();mode(100*(e.clientX-r.x)/r.width)}
+film.onpointerdown=e=>{film.setPointerCapture(e.pointerId);drag=true;move(e)};film.onpointermove=move;film.onlostpointercapture=()=>drag=false
+window.onkeydown=e=>{if(e.key===' '){e.preventDefault();play(!playing)}if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();jump(+seek.value+(e.key==='ArrowRight'?1:-1))}}
+el('match').onclick=()=>{jump(149);mode(24)};mode(0);tick();if(location.hash==='#match'){Promise.all([a,b].map(vid=>vid.readyState?Promise.resolve():new Promise(res=>vid.addEventListener('loadedmetadata',res,{once:true})))).then(()=>el('match').click())}else play(true)
+</script></html>
+
+

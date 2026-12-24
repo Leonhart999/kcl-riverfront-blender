@@ -1,0 +1,7 @@
+file 'D:/modeling/KCL_Riverfront_20261214/assets/temple_r259/asphalt_03_diff_1k.jpg'
+file 'D:/modeling/KCL_Riverfront_20261214/assets/temple_r259/brick_4_diff_1k.jpg'
+file 'D:/modeling/KCL_Riverfront_20261214/assets/temple_r259/brick_wall_02_diff_2k.jpg'
+file 'D:/modeling/KCL_Riverfront_20261214/assets/temple_r259/concrete_floor_worn_001_diff_1k.jpg'
+file 'D:/modeling/KCL_Riverfront_20261214/assets/temple_r259/metal_plate_02_diff_2k.jpg'
+file 'D:/modeling/KCL_Riverfront_20261214/assets/temple_r259/roof_slates_02_diff_2k.jpg'
+file 'D:/modeling/KCL_Riverfront_20261214/assets/temple_r259/roof_slates_03_diff_2k.jpg'
