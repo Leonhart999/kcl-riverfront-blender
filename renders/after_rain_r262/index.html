@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>雨后斜阳 · 伦敦河岸 / R262</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#141516;color:#f0e8db;font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}body{margin:0}button,a{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,.viewer:focus-visible{outline:2px solid #f5bf77;outline-offset:3px}button:disabled{opacity:.31;cursor:default}a:hover,button:hover{color:#ffce88}button{padding:0}
+main{width:min(97vw,1920px,calc((100dvh - 275px) * 1.77778));min-width:min(96vw,880px);margin:auto;padding:16px 0}
+header,nav,.meta,.bar,.title,.actions,.text{display:flex;align-items:center}
+header,.meta,.bar{justify-content:space-between;gap:12px}header{margin:0 0 13px}.brand{display:flex;align-items:center;gap:14px}.brand svg{width:41px;color:#e4b57b}
+h1{font:500 24px/1.25 Georgia,"Songti SC","SimSun",serif;letter-spacing:.06em;margin:3px 0 0}small{font-size:10px;font-weight:600;color:#d6ab72;letter-spacing:.2em}nav{padding:3px;border:1px solid #494743;border-radius:7px;gap:3px}nav button{font-size:13px;font-weight:500;color:#bab9b4;padding:7px 15px;border-radius:4px}nav button[aria-pressed="true"]{background:#e5bb82;color:#201d18}
+.title{gap:12px}.bar{padding:10px 0 12px}.title b{color:#eac28c;font-family:Consolas,monospace;font-size:16px;font-weight:500}.title span{color:#f0ede6;font-size:15px;font-weight:500}.actions{gap:16px;color:#c4c5c5;font-size:13px}.actions button,.actions a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:28px}.actions svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6}
+.viewer{position:relative;background:#090908;aspect-ratio:16/9;overflow:hidden;isolation:isolate;touch-action:none;user-select:none;cursor:zoom-in;--split:50%}
+.viewer img{display:block;width:100%;height:100%;position:absolute;top:0;left:0;transform-origin:0 0;pointer-events:none;-webkit-user-drag:none}
+.old,.new{position:absolute;inset:0}
+.viewer[data-mode="new"] .old,.viewer[data-mode="old"] .new,.viewer:not([data-mode="split"]) .handle{display:none}
+.viewer[data-mode="split"] .old{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.viewer[data-mode="split"]{cursor:ew-resize}
+.handle{position:absolute;top:0;bottom:0;left:var(--split);width:1.5px;background:#fff9eb;box-shadow:0 0 3px #0006;pointer-events:none}
+.handle svg{position:absolute;left:50%;top:50%;width:34px;height:34px;transform:translate(-50%,-50%);filter:drop-shadow(0 2px 2px #2225)}
+.meta{color:#adaea9;font-size:12px;line-height:1.45;min-height:34px}.meta .hint{color:#a4a29f}.meta a{color:#e7c495}.meta a:hover{text-decoration:underline}
+#outputs{display:flex;align-items:center;gap:16px;font-size:13px}#note{max-width:80%;color:#c3bcb1}
+.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;border-top:1px solid #414241;padding-top:13px}.gallery button{text-align:left;position:relative;color:#aaa9a6}.gallery img{display:block;width:100%;aspect-ratio:2.88/1;object-fit:cover;object-position:center 57%;opacity:.6;border-radius:2px}.gallery button[aria-current="true"] img{opacity:1;outline:2px solid #e6b37b;outline-offset:1px}.gallery button:hover img{opacity:.98}
+.gallery .text{gap:9px;margin-top:8px;font-size:12px;white-space:nowrap}.gallery .key{font:13px Consolas,monospace;color:#d4caba}.gallery [aria-current="true"] .key,.gallery [aria-current="true"] .text{color:#f0c891}.footer{display:flex;justify-content:space-between;line-height:1.5;color:#a19e97;font-size:11px;gap:12px;padding-top:15px}
+#problem{font-size:14px;color:#f0ad6a;margin:4px 0 8px}
+main:fullscreen{width:100vw;max-width:none;margin:0;display:grid;place-content:center;background:#090908;padding:0}
+main:fullscreen .viewer{width:min(100vw,177.778vh)}
+main:fullscreen>*:not(.viewer){display:none}
+@media(min-width:1650px){.gallery img{aspect-ratio:3.45/1}}
+@media(max-width:830px){main{width:94vw;min-width:0;padding:15px 0}header{flex-wrap:wrap;margin-bottom:14px}h1{font-size:22px}.gallery{gap:8px}.gallery img{aspect-ratio:1.65/1}.gallery .text{margin-top:5px;font-size:11px;display:block}.gallery .key{display:block}.actions{gap:12px}.meta{flex-wrap:wrap;gap:5px;padding-bottom:11px}.bar{flex-wrap:wrap;gap:5px}.footer{flex-wrap:wrap;gap:6px}.title{flex:1 1 290px}.meta #note{max-width:100%}}
+@media(max-width:560px){.gallery .label{display:none}nav{width:100%}nav button{flex:1;padding:7px 1px}.meta .hint{display:none}.brand{gap:11px}.gallery{gap:6px}.gallery .key{font-size:12px}#outputs{font-size:12px}.footer span:first-child{display:none}.brand svg{width:34px}}
+@media(min-width:831px){
+ main{padding:10px 0 8px;min-width:min(95vw,690px);width:min(96vw,1920px,calc((100dvh - 282px)*1.777778))}
+ header{margin-bottom:8px}.bar{padding:6px 0 4px}.meta{min-height:26px}
+ .gallery{padding-top:10px}.gallery img{aspect-ratio:auto;height:clamp(39px,6.58dvh,73px)}
+ .footer{padding-top:8px}
+}
+@media(min-width:831px) and (max-height:690px){
+ .brand svg,.footer{display:none}
+ .brand h1{margin:0;font-size:18px}main{width:min(95vw,calc((100dvh - 217px)*1.77778));min-width:min(92vw,600px)}
+ .gallery img{height:40px}.meta{font-size:11px}
+ .gallery .label{font-size:11px}.gallery .text{gap:6px}
+}
+</style>
+</head>
+<body>
+<main id="app">
+<header>
+ <div class="brand"><svg viewBox="0 0 54 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 28H52M10 28a17 17 0 0 1 34 0M4 34h26m4 0h11M10 40h8m3 0h17M22 46h9"/><path d="M13 27a14 14 0 0 1 28 0" fill="currentColor" stroke="none"/></svg><div><small>KCL &nbsp; / &nbsp; AFTER RAIN &nbsp; · &nbsp; R262</small><h1>伦敦河岸 · 雨后斜阳</h1></div></div>
+ <nav aria-label="显示模式"><button data-m="old" title="按 A 查看 R261">R261</button><button data-m="split" title="按 S 拖动分界线">滑动对比</button><button data-m="new" title="按 B 查看 R262">R262</button></nav>
+</header>
+<section class="viewer" id="view" tabindex="0" data-mode="new" aria-label="同机位画面对比，双击放大，滚轮缩放">
+ <div class="new"><img id="after" alt="R262 新版" draggable="false"></div>
+ <div class="old"><img id="before" alt="R261 旧版" draggable="false"></div>
+ <div class="handle"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="#fff6e8"/><path d="m14 13-5 5 5 5m8-10 5 5-5 5" fill="none" stroke="#312d28" stroke-width="1.6"/></svg></div>
+</section>
+<div class="bar">
+ <div class="title" aria-live="polite"><b id="tc"></b><span id="scene"></span></div>
+ <div class="actions">
+  <button id="minus" title="缩小" aria-label="缩小"><svg viewBox="0 0 20 20"><path d="M3 10H17"/></svg></button>
+  <button id="fit" title="恢复全图">100%</button>
+  <button id="plus" title="放大" aria-label="放大"><svg viewBox="0 0 20 20"><path d="M3 10H17M10 3V17"/></svg></button>
+  <button id="full" title="按 F 全屏，Esc 返回"><svg viewBox="0 0 20 20"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg>全屏</button>
+  <a id="png" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 20 20"><path d="M12 2H18V8M18 2L8 12M9 4H3V17H16V11"/></svg>新版原图</a>
+ </div>
+</div>
+<div id="problem" role="alert" hidden></div>
+<div class="meta"><span id="note"></span><div id="outputs"><a id="source" href="#" target="_blank" rel="noopener">旧版原图</a><a href="verification.json" target="_blank">渲染记录</a></div></div>
+<div class="gallery" id="gallery" aria-label="选择秒点"></div>
+<div class="footer"><span>← → 切换镜头　 A / B 切换版本　 S 滑动对比　 双击放大，拖动画面　 F 全屏</span><span>1920 × 1080　·　16 位 PNG　·　Cycles 32 采样　·　OptiX</span></div>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const shot=[
+ [38,'屋谷与天窗','两翼的分段屋谷、砖烟囱和玻璃斜顶。'],
+ [40,'喷泉庭院','北入口与半圆采光井，沿墙短桥和雨后停喷的喷泉阵列。'],
+ [41,'萨默塞特宫全景','南翼铜穹顶、两翼小塔和右侧 KCL 内院的采光顶。'],
+ [54,'河岸与码头','近处的码头、船只、树列和玻璃楼前的双层露台。'],
+ [57,'伦敦天际线','夕阳下的玻璃幕墙，中景屋顶和薄雾中的 BT 塔。']
+];
+const view=$('view'),after=$('after'),before=$('before'),modes=[...document.querySelectorAll('nav button')];
+const limit=(n,a,b)=>Math.max(a,Math.min(b,n));
+const src=n=>'final/'+n+'s.png',old=n=>'../after_rain_r261/frames/'+n+'s.png';
+let idx=1,mode='new',z=1,tx=0,ty=0,boundary=.5,drag=null;
+const buttons=shot.map(([num,title],i)=>{
+ const el=document.createElement('button');
+ el.innerHTML='<img alt="" src="'+src(num)+'"><span class="text"><span class="key">00:'+num+'</span><span class="label">'+title+'</span></span>';
+ el.setAttribute('aria-label','00:'+num+' '+title);el.addEventListener('click',()=>choose(i));
+ $('gallery').append(el);return el;
+});
+function zoom(value,x=.5,y=.5){
+ let f=z;z=limit(value,1,5);
+ tx=limit(x-(x-tx)*z/f,1-z,0);ty=limit(y-(y-ty)*z/f,1-z,0);
+ redraw();
+}
+function redraw(){
+ after.style.transform=before.style.transform='translate('+tx*100+'%,'+ty*100+'%) scale('+z+')';
+ $('fit').textContent=z===1?'全图':z.toFixed(1)+'×';
+ $('minus').disabled=z<=1;$('plus').disabled=z>=5;
+ view.style.setProperty('--split',(boundary*100)+'%');
+ view.style.cursor=drag?.action==='pan'?'grabbing':mode==='split'&&z<=1?'ew-resize':z>1?'grab':'zoom-in';
+}
+function updateLink(){
+ const h='#'+shot[idx][0]+'-'+mode;
+ if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){location.hash=h}}
+}
+function choose(i){
+ idx=(i+shot.length)%shot.length;
+ const [n,title,note]=shot[idx];
+ $('tc').textContent='00:'+n;$('scene').textContent=title;
+ $('note').textContent=note;$('problem').hidden=true;
+ $('png').href=after.src=src(n);$('source').href=before.src=old(n);
+ buttons.forEach((b,j)=>b.setAttribute('aria-current',String(idx===j)));
+ zoom(1);updateLink();
+}
+function setmode(value){
+ mode=value;
+ view.dataset.mode=mode;
+ for(const el of modes)el.setAttribute('aria-pressed',String(el.dataset.m===mode));
+ redraw();updateLink();
+}
+const norm=e=>{const r=view.getBoundingClientRect();return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]};
+function split(x){boundary=limit(x,.004,.996);redraw()}
+view.onpointerdown=e=>{
+ if(e.button!==0)return;
+ const [x,y]=norm(e);view.setPointerCapture(e.pointerId);
+ drag={action:mode==='split'&&(z===1||Math.abs(x-boundary)*view.offsetWidth<25)?'line':'pan',x,y,tx,ty};
+ if(drag.action==='line')split(x)
+};
+view.onpointermove=e=>{
+ if(!drag)return;let [x,y]=norm(e);
+ if(drag.action==='line')split(x);
+ else{tx=limit(drag.tx+x-drag.x,1-z,0);ty=limit(drag.ty+y-drag.y,1-z,0);redraw()}
+};
+view.onlostpointercapture=view.onpointerup=view.onpointercancel=()=>{drag=null;redraw()};
+view.ondblclick=e=>zoom(z>1?1:2.35,...norm(e));
+view.addEventListener('wheel',e=>{e.preventDefault();zoom(z*Math.exp(-e.deltaY*.00134),...norm(e))},{passive:false});
+$('minus').onclick=()=>zoom(z/1.5);$('plus').onclick=()=>zoom(z*1.5);$('fit').onclick=()=>zoom(1);
+$('full').onclick=async()=>{
+ try{if(document.fullscreenElement)await document.exitFullscreen();else await $('app').requestFullscreen()}
+ catch(e){window.open(mode==='old'?before.src:after.src,'_blank','noopener')}
+};
+for(const m of modes)m.onclick=()=>setmode(m.dataset.m);
+for(const im of [before,after])im.onerror=()=>{
+ $('problem').textContent=im===before?'找不到 R261 原图。请保留两个版本的相对目录。':'R262 原图读取失败。请检查 final 目录。';
+ $('problem').hidden=false;
+};
+document.onkeydown=e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;const k=e.key.toLowerCase();
+ if(k==='arrowright'||k==='arrowleft'){e.preventDefault();choose(idx+(k==='arrowright'?1:-1))}
+ if(/^[1-5]$/.test(k))choose(Number(k)-1);
+ if(k==='a')setmode('old');if(k==='s')setmode('split');if(k==='b')setmode('new');
+ if(k==='f')$('full').click();
+ if(k==='0')zoom(1);if(k==='+'||k==='=')zoom(z*1.5);if(k==='-')zoom(z/1.5);
+};
+function route(){
+ const [anchor,display]=location.hash.slice(1).split('-');
+ const i=shot.findIndex(s=>s[0]===Number(anchor));
+ mode=['split','old','new'].includes(display)?display:'new';
+ choose(i<0?1:i);setmode(mode);
+}
+window.addEventListener('hashchange',route);route();
+</script>
+</body></html>

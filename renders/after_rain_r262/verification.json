@@ -1,0 +1,379 @@
+{
+  "source_sha256": "9581db28d4a28f71fb3ef480d2db3745b5700494372761c9c1d24aab7b657c8e",
+  "project_sha256": "06d3e99610a8c81965053b4df5e13303215cac61d7dd5762ff198692b6e1f5ae",
+  "project_size": 417576189,
+  "build": {
+    "baseline": [
+      1920,
+      1080,
+      32,
+      8,
+      2,
+      0.04800000041723251,
+      "R255a2 | cool upper vault, champagne at the western break"
+    ],
+    "counts": {
+      "old elements retired": 4,
+      "cupolas": 2,
+      "chimney groups": 118,
+      "multi pitch lanterns": 78,
+      "new faces": 378239,
+      "geometry batches": 31,
+      "adapted R142 site records": 11,
+      "cut surfaces": 162,
+      "dry flush fittings": 55,
+      "service stairs": 10,
+      "crossings": 9,
+      "figures": 90,
+      "station infill bays": 4,
+      "existing trees dressed": 27,
+      "trees": 24,
+      "repointed wall faces": 25545,
+      "refitted vessels": 6,
+      "mechanical enclosures": 38,
+      "curtain wall breaks": 8,
+      "context returns": 27,
+      "retired distant verts": 165214,
+      "city objects with depth falloff": 1012,
+      "background buildings": 1428,
+      "weathered zinc roof faces": 273,
+      "edit shots": 14,
+      "verified frame anchors": 5
+    },
+    "objects": 5417,
+    "elapsed": 11.307134628295898
+  },
+  "gpu": "OptiX / RTX 4090 Laptop GPU",
+  "process_priority": "Idle 64",
+  "wddm_class": 0,
+  "spp": 32,
+  "adaptive": false,
+  "format": "RGB PNG 16 bits/channel",
+  "frames": [
+    {
+      "second": 38,
+      "scene_frame": 1141,
+      "file": "final\\38s.png",
+      "sha256": "1f5f17487bbdaaf3849e2d8cb7eca657e2c2ac9f44a8a506db640e4903ba0c6e",
+      "size": 10213821,
+      "render_seconds": 38.7,
+      "R261": {
+        "black_percent": 0.92655,
+        "hot_percent": 0.0,
+        "meanRGB": [
+          97.525,
+          87.374,
+          79.449
+        ],
+        "test_points": [
+          [
+            108,
+            100,
+            96
+          ],
+          [
+            117,
+            103,
+            91
+          ]
+        ]
+      },
+      "R262": {
+        "black_percent": 0.02025,
+        "hot_percent": 0.00024,
+        "meanRGB": [
+          88.026,
+          78.328,
+          71.418
+        ],
+        "test_points": [
+          [
+            97,
+            90,
+            88
+          ],
+          [
+            138,
+            115,
+            98
+          ]
+        ]
+      },
+      "mean_abs_difference": 24.465,
+      "metadata": {
+        "File": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_dotR262_After_Rain.blend",
+        "Date": "2026/12/25 06:33:37",
+        "Time": "00:00:38:01",
+        "Frame": "1141",
+        "Camera": "R262 | 10 Somerset House",
+        "Scene": "R256 | London - both banks - north up",
+        "RenderTime": "00:37.35",
+        "Memory": "3705.59M",
+        "cycles.� � �� .samples": "32",
+        "cycles.� � �� .total_time": "00:35.86",
+        "cycles.� � �� .render_time": "00:34.17",
+        "cycles.� � �� .synchronization_time": "00:01.69"
+      }
+    },
+    {
+      "second": 40,
+      "scene_frame": 1201,
+      "file": "final\\40s.png",
+      "sha256": "65fe1477a6ffbec70b370a526a91da4c3f3c44866b8c1c2e3f7cb7d95accbfe3",
+      "size": 10609963,
+      "render_seconds": 36.6,
+      "R261": {
+        "black_percent": 1.36974,
+        "hot_percent": 0.00029,
+        "meanRGB": [
+          94.056,
+          83.881,
+          76.367
+        ],
+        "test_points": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "R262": {
+        "black_percent": 0.04581,
+        "hot_percent": 0.0001,
+        "meanRGB": [
+          86.616,
+          78.201,
+          71.896
+        ],
+        "test_points": [
+          [
+            24,
+            29,
+            36
+          ],
+          [
+            54,
+            61,
+            66
+          ]
+        ]
+      },
+      "mean_abs_difference": 17.518,
+      "metadata": {
+        "File": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_dotR262_After_Rain.blend",
+        "Date": "2026/12/25 06:32:24",
+        "Time": "00:00:40:01",
+        "Frame": "1201",
+        "Camera": "R262 | 10 Somerset House",
+        "Scene": "R256 | London - both banks - north up",
+        "RenderTime": "00:35.03",
+        "Memory": "3705.59M",
+        "cycles.� � �� .samples": "32",
+        "cycles.� � �� .total_time": "00:31.09",
+        "cycles.� � �� .render_time": "00:19.62",
+        "cycles.� � �� .synchronization_time": "00:11.46"
+      }
+    },
+    {
+      "second": 41,
+      "scene_frame": 1231,
+      "file": "final\\41s.png",
+      "sha256": "5201cd5392db309f0343c829aa816063a6b9fd673111ed88fc120e07657beafd",
+      "size": 10752889,
+      "render_seconds": 42.8,
+      "R261": {
+        "black_percent": 0.97111,
+        "hot_percent": 0.00019,
+        "meanRGB": [
+          97.594,
+          86.507,
+          78.297
+        ],
+        "test_points": [
+          [
+            70,
+            70,
+            71
+          ],
+          [
+            190,
+            115,
+            69
+          ]
+        ]
+      },
+      "R262": {
+        "black_percent": 0.01119,
+        "hot_percent": 5e-05,
+        "meanRGB": [
+          91.494,
+          81.682,
+          74.322
+        ],
+        "test_points": [
+          [
+            27,
+            36,
+            45
+          ],
+          [
+            43,
+            53,
+            63
+          ]
+        ]
+      },
+      "mean_abs_difference": 14.566,
+      "metadata": {
+        "File": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_dotR262_After_Rain.blend",
+        "Date": "2026/12/25 06:34:17",
+        "Time": "00:00:41:01",
+        "Frame": "1231",
+        "Camera": "R262 | 10 Somerset House",
+        "Scene": "R256 | London - both banks - north up",
+        "RenderTime": "00:38.68",
+        "Memory": "3705.59M",
+        "cycles.� � �� .samples": "32",
+        "cycles.� � �� .total_time": "00:37.62",
+        "cycles.� � �� .render_time": "00:37.48",
+        "cycles.� � �� .synchronization_time": "00:00.14"
+      }
+    },
+    {
+      "second": 54,
+      "scene_frame": 1621,
+      "file": "final\\54s.png",
+      "sha256": "601e3f94c6d42e220dc3b10dd24d323bcbbcabf36eab57b339bb3932cabe97fa",
+      "size": 9997421,
+      "render_seconds": 42.2,
+      "R261": {
+        "black_percent": 0.0,
+        "hot_percent": 0.00641,
+        "meanRGB": [
+          166.557,
+          149.653,
+          133.517
+        ],
+        "test_points": [
+          [
+            210,
+            201,
+            190
+          ],
+          [
+            207,
+            196,
+            184
+          ]
+        ]
+      },
+      "R262": {
+        "black_percent": 0.0,
+        "hot_percent": 0.0068,
+        "meanRGB": [
+          159.276,
+          143.011,
+          127.532
+        ],
+        "test_points": [
+          [
+            210,
+            201,
+            190
+          ],
+          [
+            206,
+            194,
+            181
+          ]
+        ]
+      },
+      "mean_abs_difference": 9.883,
+      "metadata": {
+        "File": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_dotR262_After_Rain.blend",
+        "Date": "2026/12/25 06:35:01",
+        "Time": "00:00:54:01",
+        "Frame": "1621",
+        "Camera": "R262 | 13 Pullback",
+        "Scene": "R256 | London - both banks - north up",
+        "RenderTime": "00:40.37",
+        "Memory": "3705.59M",
+        "cycles.� � �� .samples": "32",
+        "cycles.� � �� .total_time": "00:34.87",
+        "cycles.� � �� .render_time": "00:33.39",
+        "cycles.� � �� .synchronization_time": "00:01.48"
+      }
+    },
+    {
+      "second": 57,
+      "scene_frame": 1711,
+      "file": "final\\57s.png",
+      "sha256": "7e526d06101444f71feae53761d4da9475cdc38f2a6c983b022d72cc02914568",
+      "size": 9934647,
+      "render_seconds": 33.7,
+      "R261": {
+        "black_percent": 0.0,
+        "hot_percent": 0.00743,
+        "meanRGB": [
+          169.803,
+          153.307,
+          137.845
+        ],
+        "test_points": [
+          [
+            221,
+            209,
+            196
+          ],
+          [
+            210,
+            198,
+            185
+          ]
+        ]
+      },
+      "R262": {
+        "black_percent": 0.0,
+        "hot_percent": 0.00709,
+        "meanRGB": [
+          162.916,
+          147.059,
+          132.18
+        ],
+        "test_points": [
+          [
+            221,
+            208,
+            196
+          ],
+          [
+            209,
+            196,
+            182
+          ]
+        ]
+      },
+      "mean_abs_difference": 10.048,
+      "metadata": {
+        "File": "D:\\modeling\\KCL_Riverfront_20261214\\versions\\KCL_Riverfront_dotR262_After_Rain.blend",
+        "Date": "2026/12/25 06:32:58",
+        "Time": "00:00:57:01",
+        "Frame": "1711",
+        "Camera": "R262 | 14 River • ease out",
+        "Scene": "R256 | London - both banks - north up",
+        "RenderTime": "00:32.46",
+        "Memory": "3705.59M",
+        "cycles.� � �� .samples": "32",
+        "cycles.� � �� .total_time": "00:30.52",
+        "cycles.� � �� .render_time": "00:30.37",
+        "cycles.� � �� .synchronization_time": "00:00.14"
+      }
+    }
+  ]
+}

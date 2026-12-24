@@ -1,0 +1,87 @@
+# Existing packed surface scans are mapped at their calibrated physical scale.
+slate=m60('Welsh | blue black');slate2=m60('Welsh | pearl')
+buff=mat('Grey buff brick');brick=mat('Sooted red stock');yellow=mat('Weathered London stock')
+lead=mat('Dressed lead');lime=mat('Lime coping');cap=mat('Aged hip dressing')
+iron=mat('Blackened steel');black=mat('Carbon and flue');clay=mat('Chimney clay 1')
+zinc=mat('Zinc flashing')
+glass=m60('Overcast | laminated glass');pane=m60('Skylight | cool grey');dull=m60('Bloom | soot')
+brown=m60('Lintel | old oak');light=m60('Blind | linen');sash=m60('Frames | linseed')
+bronze=m60('Oxidised bronze');ash=m60('Grey Bath stone');cop=m60('Honed stone')
+old=m60('Lichen stock');warm=m60('Hearth');tar=m60('Gravel and tar');patina=m60('Lightly oxidised flashing')
+grout=solid('Dark hydraulic lime',(.075,.081,.082),.86)
+shadow=solid('Lightwell sandstone in shade',(.093,.077,.057),.86)
+channel=solid('Cast drainage slot',(.034,.032,.028),.64,.48)
+leadcap=solid('Raised lead joint',(.166,.18,.191),.48,.42)
+honey=solid('Sunlit sandstone trim',(.43,.36,.27),.68)
+ceramic=solid('Warm terracotta liner',(.23,.103,.057),.68)
+rail=solid('Iron rain rail',(.045,.052,.054),.42,.62)
+blue=solid('Crown glass | silver-blue',(.082,.151,.19),.153,.46)
+blue2=solid('Crown glass | deep',(.035,.082,.137),.187,.36)
+greyglass=solid('Crown glass | smoky',(.119,.159,.176),.228,.38)
+windowglass=solid('Lantern | historic sash',(.033,.052,.066),.213,.31)
+def varmat(m,name,scale=(1,1,1),uv=True):
+    ma=m.copy();ma.name='R262 | '+name
+    t=Shader(ma);t.set(0,t.vec('MULTIPLY',t.old(0),scale))
+    if uv:ma['r262_uv']=True
+    return ma
+def texture(m,name,low,high,scale,rough,metal=.05):
+    c=solid(name,low,rough,metal)
+    t=Shader(c);pos=t.new('NewGeometry').outputs['Position']
+    n=t.noise(pos,scale,4,'Metal bloom')
+    t.set(0,t.mix(t.span(n,.28,.71,0,1),low,high))
+    t.set('Roughness',t.span(n,.2,.81,rough-.14,rough+.11))
+    t.bump(t.noise(pos,8.,2),.15,.018)
+    return c
+copper=texture(None,'Verdigris | rain-washed upper lantern',(.071,.130,.112),(.23,.366,.273),.80,.49,.28)
+copper2=texture(None,'Copper valley',(.061,.097,.089),(.136,.207,.181),1.26,.56,.38)
+chalk=varmat(cop,'Stone | pale carved face',(1.18,1.185,1.21))
+cloudslate=varmat(slate2,'Valleys | aged slate',(1.25,1.27,1.31))
+dry=varmat(lead,'Broad lead pans',(1.19,1.14,1.1))
+bricksoot=varmat(warm,'Soot line',(.5,.53,.59))
+limestone=varmat(ash,'Service wall',(1.16,1.09,1.02))
+def stone_tiles(name,across,deep,lo,hi,wet=.5,court=False,axis=0):
+    m=solid(name,lo)
+    t=Shader(m);p=t.new('NewGeometry').outputs['Position'];x,y,z=t.split(p)
+    if axis==1:x,y=y,x
+    jitter=t.noise(p,5.3,2)
+    xg=t.add(t.mul(x,1/across),t.mul(jitter,.04))
+    yg=t.add(t.mul(y,1/deep),t.mul(jitter,.036))
+    xg=t.add(xg,t.mul(t.math('FLOOR',yg),.5))
+    def seam(a):
+        f=t.math('FRACT',a)
+        return t.math('MINIMUM',f,t.math('SUBTRACT',1,f))
+    dist=t.math('MINIMUM',t.mul(seam(xg),across),t.mul(seam(yg),deep))
+    edge=t.span(dist,.009,.026 if deep>.35 else .017,0,1)
+    cells=t.combine(t.math('FLOOR',xg),t.math('FLOOR',yg),.52)
+    tile=t.new('TexWhiteNoise','Separate stone blocks');t.put(tile,'Vector',cells)
+    mottled=t.noise(p,.186,5,'Dirt and mineral runs')
+    chips=t.noise(p,8.67,3)
+    power=t.add(t.add(t.mul(tile.outputs[0],.205),t.mul(chips,.25)),t.mul(mottled,.545))
+    color=t.mix(t.span(power,.25,.73,0,1),lo,hi)
+    color=t.mix(edge,(.092,.084,.076) if deep>.35 else (.197,.181,.152),color)
+    broad=t.noise(p,.081,5,'Drying patches')
+    damp=t.span(broad,.455,.65,.0,wet)
+    if court:
+        # Registered centre of the five by eleven array. Patches follow fixtures and catchment.
+        def ad(y,o):return t.math('ABSOLUTE',t.add(y,o))
+        u=ad(x,51.09);v=ad(y,-60.22)
+        def grid(d):return t.math('ADD',t.math('ABSOLUTE',t.math('SUBTRACT',d,t.mul(t.math('ROUND',t.mul(d,1/3)),3))),t.math('MULTIPLY',mottled,.4))
+        a=grid(u);b=grid(v)
+        falloff=t.mul(t.span(u,6.5,8.7,1,0),t.span(v,15.7,18.2,1,0))
+        pool=t.span(t.add(t.mul(a,a),t.mul(b,b)),.175,2.63,1,0)
+        dap=t.mul(falloff,t.add(t.mul(pool,.26),t.span(broad,.36,.57,.075,.68)))
+        damp=t.math('MINIMUM',1,t.add(damp,dap))
+    color=t.mix(damp,color,t.vec('MULTIPLY',color,(.665,.692,.723)))
+    t.set(0,color);t.set('Roughness',t.math('MAXIMUM',.205,t.add(t.span(mottled,.27,.71,.76,.6),t.mul(damp,-.45))))
+    t.set('Coat Weight',t.mul(damp,.39));t.set('Coat Roughness',t.add(.16,t.mul(mottled,.10)))
+    t.bump(t.add(t.mul(edge,.68),t.mul(chips,.28)),.43,.021)
+    return m
+court=stone_tiles('Fountain Court | warm granite, damp around drainage',.325,.18,(.223,.212,.177),(.471,.428,.356),.47,True)
+flags=stone_tiles('Yorkstone | large staggered flags',1.37,.79,(.277,.248,.212),(.51,.456,.374),.55)
+pavers=stone_tiles('Yorkstone | turned border',1.2,.68,(.27,.237,.185),(.409,.373,.31),.43,axis=1)
+terraceMat=stone_tiles('Riverside | wet paving',1.38,.88,(.181,.16,.123),(.376,.338,.278),.71)
+setts=stone_tiles('Mews | motor setts',.43,.25,(.092,.086,.082),(.256,.219,.174),.6)
+
+bedrock=stone_tiles('Lightwells | bleached flagstones',1.28,.68,(.259,.229,.183),(.449,.398,.32),.26)
+ledge=varmat(ash,'Exposed ledge',(.99,.97,.96))
+
