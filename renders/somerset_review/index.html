@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Somerset House | R262 庭院重塑方案</title>
+<style>
+:root{--ink:#142e38;--muted:#536672;--line:#d6dedb;--paper:#f7f7f3;--green:#066859;--rust:#a7452b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1620px,94%);margin:auto}
+header{padding:24px 0 18px}header>div,.row,nav,.cap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.kicker,.tag{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--green)}.kicker{border-bottom:1px solid #b1bdb8;padding-bottom:12px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,2.25vw,42px);line-height:1.35;margin:17px 0 6px;letter-spacing:-.02em}
+h1 i{font:italic 1em Georgia;color:var(--green);margin-right:.43em}h2{font-size:24px;line-height:1.4;margin:7px 0 14px}h3{font-size:17px;line-height:1.5}p{color:var(--muted)}
+a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}b,strong{color:var(--ink)}button{font:inherit;cursor:pointer;background:none;border:none;color:inherit;transition:.15s}
+nav{justify-content:flex-start;gap:0;border-bottom:1px solid #b1bdb8;border-top:1px solid #b1bdb8;margin-bottom:20px}
+nav button{padding:11px clamp(7px,1.17vw,24px);font-size:15px;font-weight:600}
+nav button:hover,.toggle button:hover{background:#e3ebe6}nav button[aria-pressed=true],.toggle button[aria-pressed=true]{background:var(--ink);color:white}
+nav button em{font:12px Consolas;margin-right:8px;opacity:.69}#work{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(325px,1fr);gap:clamp(18px,2.25vw,44px);align-items:start}
+#picture{min-width:0}#picture>img,.frame img{width:100%;display:block}#picture>img{border:1px solid var(--line);max-height:78vh;object-fit:contain;background:#fbfaf6;cursor:zoom-in}
+aside{padding-top:4px}.point{border-top:1px solid var(--line);padding:13px 0 14px}.point p{margin-top:4px;font-size:15px}.point span{color:var(--rust);font:600 15px Consolas;display:inline-block;width:31px}
+.go{display:block;width:100%;background:var(--green);text-align:left;padding:11px 18px;color:white;margin:9px 0 10px;font-size:15px}.go:hover{background:#004b40}.go i{float:right}
+.cap{font-size:13px;color:var(--muted);margin:8px 0 11px;gap:5px}
+.toggle{display:flex;gap:0;border:1px solid #adbcb7;border-radius:4px;overflow:hidden;font-size:14px}.toggle button{padding:5px 11px}.row{margin:0 0 10px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:9px;align-items:start}.plate{position:relative;display:block;overflow:hidden;aspect-ratio:116/138;background:#d6ddda;cursor:zoom-in}
+.plate img{transform-origin:0 0;position:absolute;left:0;top:0;max-width:none}.plate svg{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+.frame{position:relative;background:#dedfd9;overflow:hidden;cursor:zoom-in}.frame img{position:absolute;max-width:none;left:0;top:0;height:auto}
+.label{position:absolute;top:12px;left:12px;font-size:13px;background:#142e38e8;color:white;padding:3px 10px;pointer-events:none;letter-spacing:.04em}
+figure{margin:0 0 10px}.pin{position:absolute;width:25px;height:25px;color:white;background:#b13416;border:2px solid white;border-radius:50%;display:grid;place-content:center;transform:translate(-50%,-50%);font:bold 13px Arial;box-shadow:0 1px 6px #0005;pointer-events:none}
+.hidden .pin,.hidden svg{display:none}.frame+.frame{margin-top:10px}.hint{font-size:13px;color:var(--muted)}
+section{border-top:1px solid #a9b7b1;margin-top:30px;padding:22px 0 10px}.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.stages>div{border-top:3px solid var(--green);padding-top:12px}.stages small{font:600 12px Consolas;color:var(--green);letter-spacing:.1em}.stages p{margin:8px 0;font-size:15px}
+details{border-top:1px solid var(--line);padding:13px 0}summary{font-size:17px;font-weight:650;cursor:pointer}details p{margin:9px 0;font-size:15px}td,th{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}th{background:#e6ece8}table{width:100%;border-collapse:collapse;margin:15px 0;font-size:15px}td:first-child{font-weight:600}
+.scroll{overflow:auto}code{font:14px Consolas,monospace;overflow-wrap:anywhere}.links{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}footer{padding:16px 0 28px;border-top:1px solid #adbcb7;color:var(--muted);font-size:13px}dialog{padding:0;border:none;max-width:98vw;max-height:96vh;background:#0f2026;overflow:auto}dialog::backdrop{background:#0b1824e6}dialog img{display:block;max-width:95vw;max-height:92vh;cursor:zoom-in}dialog img.big{max-width:none;max-height:none;cursor:zoom-out}dialog button{position:fixed;top:12px;right:16px;background:#fff;border-radius:20px;padding:5px 16px;font-size:14px;z-index:2}
+@media(max-width:980px){#work{grid-template-columns:1fr}.stages{grid-template-columns:1fr 1fr}nav button{padding:8px 10px;font-size:14px}.point{padding:10px 0}#picture>img{max-height:none}table{min-width:720px}}
+@media(max-width:580px){header{padding:16px 0}h1 i{display:block}.kicker{gap:4px;letter-spacing:.07em}.stages{grid-template-columns:1fr}.duo{grid-template-columns:1fr}.frame .label{font-size:11px;top:5px;left:5px}.pin{width:19px;height:19px;font-size:11px}nav button em{display:none}nav{margin-bottom:12px}.toggle button{padding:4px 8px}.hint{font-size:12px}}
+</style>
+</head><body>
+<header><div class="kicker"><span>KCL  /  RIVERFRONT　　R262</span><span>建筑复核　 ·　 FOUNTAIN COURT</span></div>
+<h1><i>Somerset House</i> 喷泉庭院重塑方案</h1>
+<p>先校准庭院宽度与十字轴线，再按门洞重排短桥、柱廊和屋顶。保留现有光照、镜头和 KCL 侧的通行关系。</p>
+</header>
+<main>
+<nav id="tabs" aria-label="对照内容"></nav>
+<div id="work"><div id="picture"></div><aside id="notes"></aside></div>
+<section><div class="tag">WORK SEQUENCE</div><h2>分四步改模，每步都留可比较的画面</h2>
+<div class="stages">
+<div><small>01　/　LAYOUT</small><h3>搭建独立的校准白模</h3><p>保留 R262。以南翼内墙和北三拱为起点，建局部坐标系。按井口、半圆井、中央桥和门洞两两复核，喷头网格作为尺度检查。</p><p><b>验收</b>　先看正投影，再看 40 秒。两侧井间长直段约 54 m，两翼中桥相对。主轴上的模型构件中心偏差建议控制在 0.15 m 内。</p></div>
+<div><small>02　/　GROUND</small><h3>把井、桥、门和台地连起来</h3><p>先建院墙、桥台和标高剖面，依门位切开井沿。修好北端平台和两侧通道后再排喷头，孔、盖、排水带和铺地共用坐标。</p><p><b>验收</b>　逐桥从院内走到门槛，检查台阶末级和跨井净空。平视能看到井壁、栏杆和桥下阴影，门前没有挡墙。</p></div>
+<div><small>03　/　ELEVATION</small><h3>按四个方向分别做立面</h3><p>先做 P5 北立面和 P4 南立面，再补东、西翼的中央门廊。保留西翼可用的拱券和柱子。共用窗型、柱式与檐口构件，各面独立排开间。</p><p><b>验收</b>　关掉贴图，正反向仍能认出北三拱、南穹顶和两座小塔。对照 P1、P3，看侧院入口和转角是否被挡。</p></div>
+<div><small>04　/　ROOFLINE</small><h3>最后校正屋脊与材质</h3><p>复核南翼山花、鼓座和穹顶比例。沿真实屋谷分组布置砖烟囱、陶管和玻璃顶。主院用浅石，侧院保留砖墙，板岩、铅皮、铜绿分材质。</p><p><b>验收</b>　锁定 R262 的 38、40、41 秒，再以 54、57 秒看临河轮廓。最后检查连续运镜中的遮挡、共面闪烁和栏杆跳动。</p></div>
+</div></section>
+<section><div class="tag">MEASUREMENTS  /  SOURCES</div><h2>尺寸依据和实施边界</h2>
+<details open><summary>模型坐标与对照量</summary>
+<div class="scroll"><table><thead><tr><th>检查位置</th><th>R262 现状，单位 m</th><th>校准依据与建议</th></tr></thead><tbody>
+<tr><td>东西井间宽度</td><td>西井东缘 X −77.89，东井西缘 X −33.88，差 44.01。</td><td>P6 的 40 m 标尺约 243 px。取 y≈610 px 处两条石边，x≈1111 和 1444，相距约 55 m。场地图复核约 54 m。白模先试 54 m，留约 1 m 复核余量。</td></tr>
+<tr><td>南北主轴</td><td>北拱 −53.60，半圆井 −52.33，雕像 −52.22，外圈 −53.969，喷头 −51.09，穹顶 −51.00。</td><td>井间中线 X −55.885，喷头中心偏东 4.795 m。先拟合轴线角度，再处理残差。即使整体略有旋转，也解释不了同一深度的内外圈错位。</td></tr>
+<tr><td>两翼横轴</td><td>西、东塔 Y 60.08 / 65.49。西、东中央桥 Y 60.015 / 65.145。对应差 5.41 / 5.13。</td><td>场地图中桥一左一右相对。P6 旋正后两塔近乎齐平。门廊、桥和塔应共享同一条横轴，喷泉中心不必被强制吸附到横轴。</td></tr>
+<tr><td>庭院前后位置</td><td>南翼内墙参考 Y 24.638。喷头中心距其约 35.58，半圆井直边距其约 74.9。</td><td>场地图推算分别约 41 和 80 m。保留南墙时，两者都可先向北试移约 5 m，再用桥位、平台和 P5 复核。</td></tr>
+<tr><td>喷泉和外铺地</td><td>内圈最外尺寸约 18.3 × 39，外圈约 39 × 54。55 个喷头为 5 × 11，间距 3 m。</td><td>保留网格。场地图推算内带直段间约 19 m，外铺地包络约 48 × 65 m。北端有反向弧，不能用两个对称圆角矩形替代。</td></tr>
+<tr><td>屋顶与侧界</td><td>两翼屋面内缘参考宽 54.92，翼深西 15.16、东 20.73，塔心距约 61.1。</td><td>场地图内墙间距推算约 64 m。P6 塔距粗读约 74 m。屋顶有视差，塔心距仅作复核。先锁住 KCL 院、河侧两拱和西侧附院，再调两翼进深。</td></tr>
+<tr><td>北侧台阶</td><td>X −72 和 −36 两剖面，Y 95.31 至 97.55 逐级采得 Z 12.370、12.529、12.688、12.847、13.006。Y 97.85 已回落至 12.253。</td><td><a href="steps.png">最高一级后方</a>有约 0.75 m 的落差。北门中段另有坡面，不能用它代替两侧平台。分段补齐台面、梯段及挡墙。</td></tr>
+</tbody></table></div>
+<p>场地图原图宽 3000 px。55 个圆点的横纵间距约 79 px，按 <a href="https://www.independent.co.uk/incoming/how-to-make-capital-out-of-a-liquid-asset-697245.html">《独立报》对建成时 3 m 网格的记述</a>，每米约 26.3 px。井边两直段相隔约 1420 px。<a href="https://www.somersethouse.org.uk/venue-hire/our-spaces/the-edmond-j-safra-fountain-court">场地出租页</a>列出的 60.3 × 44.2 m 未标明端点，不能直接当作井间或墙间宽度。上述推算用于重塑初稿，未经现场测绘。</p>
+</details>
+<details><summary>构件、脚本和应保留的部分</summary>
+<p><b>工程基准</b>　P7 与 <a href="../after_rain_r262/final/40s.png">R262 第 40 秒</a>构图一致。白模从主场景提取本地网格，以 Workbench 单色模式检查几何。未改写原工程，未包含全部远景、灯光和材质。白模仅说明当前做法。</p>
+<p><b>院子</b>　<a href="../after_rain_r262/courtyard.py">courtyard.py</a> 的 landing、well 负责切地和造桥。调整 R142 铺地、喷头和各圈时要一起移动孔位。保留 R138 半圆井壁、石压顶及可用基座。三条拱道中线的两档射线均未遇到挡面。</p>
+<p><b>立面</b>　<a href="../after_rain_r262/returns.py">returns.py</a> 的 return_block 以宽度除以 3.56 排窗，北面两座主突出体均排成五开间。<a href="../../architecture.py">architecture.py</a> 的 09 东翼、18 南翼沿用通用窗墙。实施时应在 R262 副本里局部替换现存网格，单改早期脚本不会刷新已保存的场景。</p>
+<p><b>屋顶</b>　<a href="../after_rain_r262/wings.py">wings.py</a> 中的两塔和屋面内外缘分开设定。重做内轮廓时，同步处理外墙、屋谷、排水和角部咬合。东侧 KCL 长形采光顶、圆孔及通往河侧平台的拱道独立保留。</p>
+<p><b>复查资料</b>　<a href="inspect.py">只读检查脚本</a>　<a href="_checks/scene.json">网格范围和相机</a>　<a href="_checks/rays.json">标高及门洞采样</a>。立面细节以实拍优先，地图纹理只核对体量。P4 标注 2024 年 4 月 13 日，P6 标注 2026 年 7 月 20 日或更早。两期棚架、设备及车辆不进入常态雨后版。</p>
+</details>
+<details open><summary>参考资料</summary>
+<p><a href="refs/venue_plan.jpg">场地方平面图原图</a>取自 <a href="https://www.somersethouse.org.uk/venue-hire/our-spaces/the-edmond-j-safra-fountain-court">Somerset House · Floor Plan</a>。喷头数量见<a href="https://www.somersethouse.org.uk/whats-on/circus-sampler">场地方说明</a>，铺地与喷泉用途见 <a href="https://fpdesign.studio/project/somerset-house-london/">FPdesign 项目记录</a>。</p>
+<p><a href="https://historicengland.org.uk/listing/the-list/list-entry/1237041">Historic England 建筑名录</a>区分临街九开间、院侧突出体、东西小塔与河侧五开间中央段。<a href="https://historicengland.org.uk/listing/the-list/list-entry/1237087">雕像名录</a>记录了乔治三世、狮子、泰晤士河神和半圆井的组合。</p>
+<div class="links" id="originals"></div></details></section>
+</main><footer>R262　 /　现状检查与建议尺寸　 ·　 图纸及截图仅用于此项目的比例核对。点击照片可查看原图。</footer>
+<dialog id="zoom"><button>关闭　×</button><img alt="放大查看"></dialog>
+<script>const $=s=>document.querySelector(s), original=i=>'refs/P'+i+'.png', dims=[[0,0],[1780,1207],[1968,1131],[1887,1198],[2559,1288],[2047,1282],[2559,1281],[1920,1080]];
+const pages=[
+['平面校准','优先调整的是庭院宽度','先看两侧采光井之间的广场，再看喷泉北端和两座突出体。',[
+['井间少了约 10 米','R262 的两道井沿相距 44.01 m。P6 标尺和场地方平面图分别给出约 54–55 m、54 m。这个差值会直接压窄两侧步行区。'],
+['两组轴线都错开了','喷头比外圈中心偏东 2.88 m，比两条井沿的中线偏东 4.80 m。东侧中桥比西侧靠北 5.13 m，东塔也比西塔靠北 5.41 m。先按建筑轴线定位，再放构件。'],
+['保留 55 个喷头，重画两圈','按原有 3 m 网格复用喷头。外侧铺装放宽，北端绕过半圆井前场，内侧排水线接入弧线。保持地面齐平。'],
+['给庭院腾出空间','先锁定河侧拱门、KCL 内院和西附院。对照两翼的进深与位置分配差值，避免把整个街区横向放大。']],'场地图推算 · 非实测'],
+['俯视对照','排除相机旋转与透视的影响','两图以半圆井直边中点配准，取相同地面尺度。点开可看未经变换的原图。',[
+['绿线和橙线取同一部位','量两条朝向广场的井沿，避开短桥和中央折角。测的是庭院通行面，和楼顶间距、出租场地尺寸不同。'],
+['北面退进关系变了','P6 能读出两个前凸端部、中央的后退立面和通向侧院的横向空间。P7 的四块大屋顶挤在一起，南北长翼一直顶到北面。'],
+['屋顶要分开比较','P7 的东翼是连续双列烟囱和宽大的玻璃顶，南翼屋谷却很空。参考里两翼都有疏密变化，南翼朝院一侧也有成排烟囱。先复核屋脊再排设备。'],
+['别把活动搭建固化','P1–4 的白棚与 P6 的舞台占据不同位置。常态沿用 P5 的开敞喷泉广场，活动搭建单列。']],'P6  /  P7　·　地面校准'],
+['北门正面','三拱保留，重建上部与两侧','P5 和白模均从院内朝 Strand。相机高度与焦距不同，按开间与遮挡比较。',[
+['中央段少了两列主窗','P5 的院侧主层可数出七扇高窗，中央三扇有三角窗楣。模型只有五列，三拱上方直接收成坡顶。补通高壁柱、栏杆、三圆窗和顶部雕饰。'],
+['两旁三开间被做成五开间','P5 两栋前凸体各有三列主窗，中央是带半圆装饰的门。现状沿四排普通窗连续布置，角柱还压住边窗。收窄前脸，做出门、柱和深窗洞。'],
+['中央屋面应退到石额墙之后','P5 先看见三圆窗和雕塑轮廓，绿色屋面只露上部。P7 的绿色坡面又宽又靠前。保留三条现有通道，改屋面和檐口位置。']],'P5  /  R262　·　朝北'],
+['平台与侧门','台阶需要真正通向上层','看北侧半圆井、两条石栏和通往附院的门洞。',[
+['半圆井存在，周边构造不完整','保留井壁和基座，补连续的弧形石栏、侧向梯段与两边横井。把简化人形换成乔治三世立像、狮子与下方斜卧的河神。'],
+['两侧台阶尽头落空','两段台阶的末级后方都回落约 0.75 m，前面又有横向石栏。先画贯通的纵剖面，把高台、短梯、挡墙和栏杆一起建，再收口到半圆井。'],
+['北端转角封住了侧向开口','建筑名录确认两翼北端有通往附院的门。P1、P3 仅局部可见。白模的东西两角均被窗墙封住。拆分长翼端墙、低连接门和北翼，门洞尺寸待核。']],'P1 · P3 · P5  /  R262'],
+['东西两翼','两翼要共享开间秩序','P4 朝南，画面左侧为东翼。模型图分别正对东翼、西翼。',[
+['东塔下面少了整组门廊','东翼院内面从上到下都是四排近似的方窗。把中段前推，改为底层拱券、主层高窗、上部矮窗，中央用跨层柱式和凸檐收束。'],
+['西翼可复用，不能整段镜像','西翼已有拱券和四柱。保留可用模块，补齐中央门洞、柱头与上层窗楣，并校核同一高度的腰线和檐口。东侧钟面、西侧百叶分别核实。'],
+['按门位重新分井和架桥','现状两翼各有三座桥，中桥沿轴线看向玻璃或窗墙。先打通门槛，井沿在中部做斜折，短桥、侧梯与石栏随门位生成。不要在每格都复制同一条楼梯。']],'P4  /  R262　·　横向对照'],
+['南翼内侧','南翼穹顶下缺少中央柱廊','院内图从北向河看。屋面图用河侧斜视和正投影核对穹顶及烟囱分布。',[
+['院内正面被做成普通窗墙','P4 中央有突出的柱廊、拱券、檐口和三角山花。现状院内是平直四排方窗。保留河侧立面，另建一套院侧中央门厅和两旁窗列。'],
+['穹顶比例偏重，先用山花复核','现状穹面直径约 14.2 m，下方方座大面积外露。先建山花和鼓座遮挡，再用 P2、P4 的穹宽与中央开间宽度比判断需要缩多少。'],
+['补齐南翼内坡和烟囱带','P4 屋面在两角转回侧翼，后面露出密集烟囱。现状侧翼与南面各自封头。补转角斜脊、连续内坡、内谷烟囱和顶部石栏。']],'P4  /  R262　·　朝南'],
+['临河外侧','保留河侧构件，复查两座大拱','P2 与白模均从河向北。只看上层平台所在立面。',[
+['西拱开合状态不同','P2 的西拱有通道纵深。模型里是扇形铁栅和整片封底，透不过去。核实目标时段后，把可开合铁栅与固定拱道分开，西侧通道接入附院。'],
+['两座大拱到中央的距离不等','模型西拱距中央较近，东侧还多出一段平直窗墙。以 P2 的中央五开间和两翼柱屏作约束，先复核拱心、柱廊宽和墙身退进，保留东拱的 KCL 动线。'],
+['注意平台与沿河街道的高差','P2 画面下方的露台与低处河堤分属不同标高。保留既有高平台和下层拱券，优先补横向石栏、转折、中央踏步及沿檐阴影。']],'P2  /  R262　·　河侧']
+];
+const shots={
+2:[['正面',[5,'P5　院内实拍',[0,303,2047,792],[[1050,672],[684,666],[1053,538]]],['north','R262　同方向白模',[0,129,1500,581],[[750,400],[416,405],[747,270]]]],['三拱近看',[5,'P5　北立面',[494,433,1120,476],[[1050,665],[718,659],[1050,544]]],['gate','R262　三拱及侧墙',[0,60,1440,612],[[716,405],[147,412],[716,196]]]]],
+3:[['平台',[5,'P5　北面平台',[404,580,1328,427],[[1054,840],[738,846]]],['terrace','R262　半圆井及北面',[0,144,1440,666],[[718,700],[130,647]]]],['台阶近看',[5,'P5　石栏与台地',[391,637,974,359],[[778,849,2]]],['steps','R262　孤立的西侧阶梯',[0,38,1440,575],[[812,398,2]]]],['东侧转角',[1,'P1　东翼北端，近侧有遮挡',[748,189,719,427],[[1220,536,3]]],['northeast','R262　东北角',[0,90,1440,680],[[840,571,3]]]],['西侧转角',[3,'P3　西侧与北翼交接',[241,224,745,438],[[500,561,3]]],['northwest','R262　西北角',[0,45,1440,770],[[566,544,3]]]]],
+4:[['东翼',[4,'P4　东翼在画面左侧',[372,245,999,477],[[774,463,1],[910,558,3]]],['east','R262　东翼内墙',[0,64,1440,688],[[722,410,1],[726,633,3]]]],['西翼',[4,'P4　西翼在画面右侧',[1210,240,1000,478],[[1813,460,2],[1637,586,3]]],['west','R262　西翼内墙',[0,64,1440,688],[[710,404,2],[719,644,3]]]],['白模互看',['east','R262　东翼',[0,72,1440,663],[]],['west','R262　西翼',[0,72,1440,663],[]]]],
+5:[['院内',[4,'P4　从北向南',[532,8,1490,630],[[1278,341],[1280,149],[1606,198]]],['south','R262　南翼内墙',[0,0,1440,610],[[701,365],[691,177],[984,221]]]],['屋面',[2,'P2　河侧屋顶',[150,557,1490,533],[[901,707,2],[1089,735,3]]],['top','R262　正投影屋顶',[126,1303,1190,425],[[744,1540,2],[934,1475,3]]]]],
+6:[['全景',[2,'P2　河侧外立面',[0,518,1968,613],[[216,926],[899,909],[1184,1005]]],['river','R262　河侧白模',[0,47,1680,523],[[492,369],[839,291],[1100,437]]]],['西拱',[2,'P2　西拱',[1,650,487,361],[[217,942]]],['westarch','R262　西拱',[0,0,1000,740],[[500,501]]]]]
+};
+const $pic=$('#picture'),$n=$('#notes'),nav=$('#tabs'),zoom=$('#zoom');
+let active=0,sub=0,marked=true;
+function picture([src,title,[x,y,w,h],pins]){
+ let url=typeof src==='number'?original(src):src+'.png';
+ let iw=typeof src==='number'?dims[src][0]:({north:1500,river:1680,westarch:1000}[src]||1440)
+ return '<figure class="frame" data-src="'+url+'" style="aspect-ratio:'+w+'/'+h+'"><img alt="'+title+'" src="'+url+'" style="width:'+100*iw/w+'%;left:'+(-100*x/w)+'%;top:'+(-100*y/h)+'%"><b class="label">'+title+'</b>'+pins.map(([a,b,id],j)=>'<span class="pin" style="left:'+100*(a-x)/w+'%;top:'+100*(b-y)/h+'%">'+(id||j+1)+'</span>').join('')+'</figure>'
+}
+function plate(id){
+ let six=id===6, c=six?'#71ffe1':'#ffad78',a=six?-27.05:-25.564,b=six?27.1:18.446, txt=six?'≈ 54–55 m':'44.01 m';
+ return '<div class="plate" data-src="'+original(id)+'"><img id="p'+id+'" src="'+original(id)+'" alt="P'+id+'"><svg viewBox="-58 -44 116 138"><path d="M0 -29V82" stroke="white" stroke-width=".35" stroke-dasharray="1.1 1" opacity=".85"/><g stroke="'+c+'" stroke-width=".6"><path d="M'+a+' 32 H'+b+' M'+a+' 28 v8 M'+b+' 28 v8"/><circle cx="0" cy="0" r="1.5" fill="#142e38"/></g><rect x="-14.5" y="28.6" width="29" height="6.8" rx="1" fill="#142e38"/><text x="0" y="33.25" text-anchor="middle" font-size="3.65" font-weight="700" fill="'+c+'">'+txt+'</text><path d="M-52 87h20m-20 -1v2m20 -2v2" stroke="white" stroke-width=".45"/><text x="-42" y="85" font-size="3.2" fill="white" text-anchor="middle">20 m</text></svg><span class="label">'+(six?'P6　2026 俯视图':'P7　R262 · 40 秒')+'</span></div>'
+}
+function sync(){
+ let q=$('#p6');if(!q)return;
+ let s=q.parentElement.getBoundingClientRect().width/116;
+ const c=Math.cos(.025)/6.075,r=Math.sin(.025)/6.075;
+ q.style.transform='matrix('+[s*c,s*r,-s*r,s*c,s*(58-1272*c+458*r),s*(44-1272*r-458*c)]+')'
+ // Inverse of the frame-1201 ground-plane projection at z=12.254 m.
+ let h=[.137825631,-.0443667504,-104.50596686,.044415503,.141103692,-90.764768,1.3997124e-7,8.9307973e-5,1];
+ let m=i=>[s*(h[i]+58*h[i+6]),s*(h[i+3]+44*h[i+6]),0,h[i+6]];
+ $('#p7').style.transform='matrix3d('+[...m(0),...m(1),0,0,1,0,...m(2)]+')';
+}
+function switcher(labels){return '<div class="row"><div class="toggle">'+labels.map((t,i)=>'<button data-sub="'+i+'" aria-pressed="'+(i===sub)+'">'+t+'</button>').join('')+'</div><div class="toggle" '+((active===1&&sub===1)||(active===4&&sub===2)?'style="display:none"':'')+'><button id="mark">'+(marked?'隐藏标记':'显示标记')+'</button></div></div>'}
+function draw(){
+ const [label,h,desc,checks,tag]=pages[active];
+ nav.innerHTML=pages.map((p,i)=>'<button data-tab="'+i+'" aria-pressed="'+(i===active)+'"><em>0'+(i+1)+'</em>'+p[0]+'</button>').join('');
+ $n.innerHTML='<div class="tag">'+tag+'</div><h2>'+h+'</h2>'+checks.map(([t,c],i)=>'<div class="point"><h3><span>0'+(i+1)+'</span>'+t+'</h3><p>'+c+'</p></div>').join('')+'<button class="go">接着看　'+pages[(active+1)%pages.length][0]+'<i>→</i></button><div class="hint">方向键可切换章节。点击图片放大，再点一次查看原始像素。</div>';
+ let body='';
+ if(!active) body='<img data-src="court.svg" alt="等比例的庭院现状与校准参考" src="court.svg"><div class="cap"><a href="court.svg">打开矢量图</a><a href="refs/venue_plan.jpg">核对场地方原图</a></div>';
+ else if(active===1)body=switcher(['地面配准','原图'])+(sub?[6,7].map(i=>picture([i,'P'+i,[0,0,...dims[i]],[]])).join(''):'<div class="duo">'+plate(6)+plate(7)+'</div>')+'<div class="cap">只对齐地面。屋顶和塔楼存在视差，量尺寸请回到平面图。</div>';
+ else body=switcher(shots[active].map(a=>a[0]))+shots[active][sub].slice(1).map(picture).join('');
+ $pic.className=marked?'':'hidden';$pic.innerHTML=body+'<p class="hint">'+desc+'</p>';sync()
+}
+function go(i){active=(i+pages.length)%pages.length;sub=0;location.hash='part-'+(active+1);draw();if(nav.getBoundingClientRect().top<0)nav.scrollIntoView()}
+document.addEventListener('click',e=>{
+ let a=e.target.closest('[data-tab]'),b=e.target.closest('[data-sub]'),im=e.target.closest('[data-src]');
+ if(a)go(+a.dataset.tab);else if(b){sub=+b.dataset.sub;draw()}else if(e.target.closest('.go'))go(active+1);
+ else if(e.target.id==='mark'){marked=!marked;draw()}
+ else if(im){let i=zoom.querySelector('img');i.src=im.dataset.src;i.className='';zoom.showModal()}
+ else if(e.target===zoom||e.target.closest('dialog button'))zoom.close();
+ else if(e.target.closest('dialog img'))e.target.classList.toggle('big')
+});
+addEventListener('keydown',e=>{if(!zoom.open&&['ArrowRight','ArrowLeft'].includes(e.key))go(active+(e.key==='ArrowRight'?1:-1))})
+addEventListener('resize',sync);
+function hash(){active=Math.max(0,Math.min(pages.length-1,(Number(location.hash.split('-')[1])||1)-1));sub=0;draw()}
+addEventListener('hashchange',hash);hash()
+$('#originals').innerHTML=[1,2,3,4,5,6,7].map(i=>'<a href="'+original(i)+'">P'+i+' 原图</a>').join('')+'<a href="top.png">正投影白模</a>';
+</script></body></html>
