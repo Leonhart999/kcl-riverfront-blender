@@ -1,7 +1,8 @@
-"""Unified Mac1-Mac6 farm controller for R263 (affected segments) + R262 (confirmed-clean segments)."""
+"""Unified Mac1-Mac7 farm controller for R263 (affected segments) + R262 (confirmed-clean segments)."""
 from pathlib import Path
 import concurrent.futures as cf
 import hashlib
+import re
 import subprocess as sp
 import sys
 import time
@@ -14,20 +15,21 @@ OUT_R263 = ROOT / "renders" / "somerset_r263" / "sequence"
 OUT_R262 = ROOT / "renders" / "after_rain_r262" / "sequence"
 RC = "D:/AI/scratch/rc-win-preview/remote-control.exe"
 
-# Active assignments across all 6 Macs:
-#   Mac1, Mac2 -> R263 (1-300, 301-450)
+# Active assignments across all 7 Macs:
+#   Mac1, Mac2, Mac7 -> R263 (1-300, 301-450, 1071-1350)
 #   Mac3, Mac4, Mac5, Mac6 -> R262 confirmed-clean segments (601-712, 901-1070, 451-600, 751-900)
-# After Mac3-6 finish their clean R262 segments, they will roll onto R263 (713-729, 730-750, 1071-1800).
+# After Mac3-6 finish their clean R262 segments, they will roll onto R263 (713-750, 1351-1800).
 JOBS = {
-    "Mac1": ("KCL_R263", "R263", 1, 300),
-    "Mac2": ("KCL_R263", "R263", 301, 450),
-    "Mac3": ("KCL_R262", "R262", 601, 712),
-    "Mac4": ("KCL_R262", "R262", 901, 1070),
-    "Mac5": ("KCL_R262", "R262", 451, 600),
-    "Mac6": ("KCL_R262", "R262", 751, 900),
+    "Mac1": ("KCL_R263", "R263", 1, 270),
+    "Mac2": ("KCL_R263", "R263", 271, 277),
+    "Mac3": ("KCL_R263", "R263", 1321, 1350),
+    "Mac4": ("KCL_R263", "R263", 1272, 1295),
+    "Mac5": ("KCL_R263", "R263", 278, 300),
+    "Mac6": ("KCL_R263", "R263", 1296, 1320),
+    "Mac7": ("KCL_R263", "R263", 1071, 1271),
 }
 
-ALL_NODES = ["Mac1", "Mac2", "Mac3", "Mac4", "Mac5", "Mac6"]
+ALL_NODES = ["Mac1", "Mac2", "Mac3", "Mac4", "Mac5", "Mac6", "Mac7"]
 
 
 def log(*args):
@@ -82,7 +84,8 @@ def upload_verified(node: str, remote_dir: str, local_path: Path, remote_name: s
 def find_blender_cmd() -> str:
     return (
         'B=""\n'
-        'for p in "$HOME/KCL_R262/mnt/Blender.app/Contents/MacOS/Blender" '
+        'for p in "$HOME/KCL_R263/mnt/Blender.app/Contents/MacOS/Blender" '
+        '"$HOME/KCL_R262/mnt/Blender.app/Contents/MacOS/Blender" '
         '"$HOME/KCL_RenderTest_259c/mnt/Blender.app/Contents/MacOS/Blender" '
         '"/Applications/Blender.app/Contents/MacOS/Blender"; do\n'
         '  if [ -x "$p" ]; then B="$p"; break; fi\n'
@@ -156,24 +159,63 @@ def status(nodes):
 def pull(nodes):
     OUT_R263.mkdir(parents=True, exist_ok=True)
     OUT_R262.mkdir(parents=True, exist_ok=True)
-    for node in nodes:
-        remote_dir, prefix, _, _ = JOBS[node]
+
+    def worker(node):
+        remote_dir, prefix, start_f, end_f = JOBS[node]
         out_dir = OUT_R263 if prefix == "R263" else OUT_R262
+        pat = re.compile(rf"^{re.escape(prefix)}_(\d{{4}})\.png$")
         try:
-            listing = sh(node, f'ls -1 "$HOME/{remote_dir}/frames"/{prefix}_*.png 2>/dev/null || true', timeout=30).splitlines()
-            pulled = 0
+            listing = sh(
+                node,
+                f'ls -1 "$HOME/{remote_dir}/frames"/{prefix}_*.png 2>/dev/null || true',
+                timeout=30,
+            ).splitlines()
+            in_range = []
             for remote_path in listing:
                 name = Path(remote_path).name
+                m = pat.match(name)
+                if not m:
+                    continue
+                fnum = int(m.group(1))
+                if start_f <= fnum <= end_f:
+                    in_range.append(name)
+            pulled = 0
+            failed = 0
+            for name in in_range:
                 dst = out_dir / name
                 if dst.exists() and dst.stat().st_size > 100000:
                     continue
-                tmp = out_dir / f"{name}.part"
-                run_rc("cp", f"{node}:{remote_dir}/frames/{name}", str(tmp.resolve()), timeout=300)
-                tmp.replace(dst)
-                pulled += 1
-            log(node, f"pulled {pulled} new {prefix} frames (total remote: {len(listing)})")
+                tmp = out_dir / f"{name}.{node}.part"
+                ok = False
+                for attempt in range(2):
+                    try:
+                        if tmp.exists():
+                            tmp.unlink()
+                        run_rc("cp", f"{node}:{remote_dir}/frames/{name}", str(tmp.resolve()), timeout=90)
+                        if tmp.exists() and tmp.stat().st_size > 100000:
+                            tmp.replace(dst)
+                            pulled += 1
+                            ok = True
+                            break
+                    except Exception:
+                        if tmp.exists():
+                            tmp.unlink()
+                        if attempt == 0:
+                            time.sleep(2)
+                if not ok:
+                    failed += 1
+            msg = f"pulled {pulled} new {prefix} frames (in-range remote: {len(in_range)})"
+            if failed:
+                msg += f", failed={failed}"
+            log(node, msg)
         except Exception as e:
             log(node, f"pull ERR: {e}")
+
+    with cf.ThreadPoolExecutor(max_workers=min(len(nodes), 2)) as pool:
+        list(pool.map(worker, nodes))
+    r263_cnt = len(list(OUT_R263.glob("R263_*.png")))
+    r262_cnt = len(list(OUT_R262.glob("R262_*.png")))
+    log(f"LOCAL TOTAL: R263={r263_cnt}, R262={r262_cnt}, combined={r263_cnt + r262_cnt}")
 
 
 if __name__ == "__main__":
